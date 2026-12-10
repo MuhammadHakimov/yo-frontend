@@ -1,12 +1,16 @@
+
 import { Link, useLocation } from "react-router-dom";
 import { useSelector } from "react-redux";
 import { User, UserLock, Menu, X, ChevronDown } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
+import { useTranslation } from "react-i18next";
 import LOP from "../../assets/LOP.png";
+import LanguageSwitcher from "../../components/LanguageSwitcher";
 
 function Header() {
   const user = useSelector((state) => state.registr.login);
   const location = useLocation();
+  const { t } = useTranslation();
 
   const [menuOpen, setMenuOpen] = useState(false);
   const [moreOpen, setMoreOpen] = useState(false);
@@ -41,34 +45,13 @@ function Header() {
   }, [location.pathname]);
 
   const moreLinks = [
-    {
-      name: "Макетҳо аз Figma",
-      path: "/figma",
-    },
-    {
-      name: "Каналҳо",
-      path: "/channels",
-    },
-    {
-      name: "Таърих",
-      path: "/history",
-    },
-    {
-      name: "Имкониятҳо",
-      path: "/posibles",
-    },
-    {
-      name: "Схема",
-      path: "/architecture",
-    },
-    {
-      name: "Оянда",
-      path: "/future",
-    },
-    {
-      name: "Дар бораи мо",
-      path: "/about",
-    },
+    { name: t("header.figma"), path: "/figma" },
+    { name: t("header.channels"), path: "/channels" },
+    { name: t("header.history"), path: "/history" },
+    { name: t("header.possibilities"), path: "/posibles" },
+    { name: t("header.architecture"), path: "/architecture" },
+    { name: t("header.future"), path: "/future" },
+    { name: t("header.about"), path: "/about" },
   ];
 
   const isMoreActive = moreLinks.some(
@@ -76,26 +59,11 @@ function Header() {
   );
 
   const mainLinks = [
-    {
-      name: "Асосӣ",
-      path: "/",
-    },
-    {
-      name: "Дарсҳо",
-      path: "/lessons",
-    },
-    {
-      name: "Роҳнамо",
-      path: "/guides",
-    },
-    {
-      name: "Тестҳо",
-      path: "/tests",
-    },
-    {
-      name: "Масъалаҳо",
-      path: "/tasks",
-    },
+    { name: t("header.home"), path: "/" },
+    { name: t("header.lessons"), path: "/lessons" },
+    { name: t("header.guides"), path: "/guides" },
+    { name: t("header.tests"), path: "/tests" },
+    { name: t("header.tasks"), path: "/tasks" },
   ];
 
   return (
@@ -144,7 +112,7 @@ function Header() {
                   : "text-slate-600 hover:text-blue-600"
               }`}
             >
-              Бештар
+              {t("header.more")}
               <ChevronDown
                 size={17}
                 className={`transition-transform ${
@@ -186,12 +154,14 @@ function Header() {
               AI
             </span>
           </Link>
+
+          <LanguageSwitcher />
         </nav>
 
         <div className="flex shrink-0 items-center gap-2">
           <Link
             to={user ? "/profile" : "/login"}
-            title={user ? "Профили ман" : "Ворид шудан"}
+            title={user ? t("header.myProfile") : t("header.login")}
             className="flex h-10 w-10 items-center justify-center rounded-full border-2 border-blue-500 bg-blue-50 text-blue-600 transition hover:scale-105 hover:bg-blue-100 sm:h-11 sm:w-11"
           >
             {user ? (
@@ -207,7 +177,7 @@ function Header() {
               setMoreOpen(false);
             }}
             className="flex h-10 w-10 items-center justify-center rounded-xl border border-slate-200 bg-white text-slate-700 transition hover:bg-slate-50 lg:hidden"
-            aria-label="Меню"
+            aria-label={t("header.menu")}
           >
             {menuOpen ? <X size={23} /> : <Menu size={23} />}
           </button>
@@ -241,8 +211,7 @@ function Header() {
                   : "text-slate-700 hover:bg-blue-50 hover:text-blue-600"
               }`}
             >
-              <span>Бештар</span>
-
+              <span>{t("header.more")}</span>
               <ChevronDown
                 size={18}
                 className={`transition-transform ${
@@ -284,6 +253,10 @@ function Header() {
                 AI
               </span>
             </Link>
+
+            <div className="px-4 py-3">
+              <LanguageSwitcher />
+            </div>
           </nav>
         </div>
       )}
