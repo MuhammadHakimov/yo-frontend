@@ -1,4 +1,3 @@
-
 import i18n from "i18next";
 import { initReactI18next } from "react-i18next";
 
@@ -197,6 +196,228 @@ const resources = {
         date: "Сана",
         time: "Соат",
       },
+
+      futurePlans: {
+        hero: {
+          badge: "Нақшаҳои ояндаи Ё-Барномасоз",
+          title: "Платформае, ки ба ҳар корбар мувофиқ мешавад",
+          description: "Дар оянда мехоҳем зеҳни сунъиро илова кунем, то платформа танҳо дарс нишон надиҳад, балки натиҷаҳои корбарро таҳлил карда, барои ӯ омӯзиши шахсӣ созад.",
+        },
+        firstPlan: {
+          label: "Нақшаи якум",
+          title: "Илова кардани зеҳни сунъӣ ҳамчун ассистент.",
+          description: "Зеҳни сунъӣ метавонад ҳамчун ёвари омӯзишӣ кор кунад: дарсҳо омода созад, хатогиҳоро таҳлил кунад, вазифаҳои хонагиро санҷад ва ба корбар супоришҳои нав пешниҳод намояд.",
+        },
+        aiFeatures: {
+          lessons: {
+            title: "Тайёр кардани дарсҳо",
+            description: "Зеҳни сунъӣ метавонад аз рӯйи мавзӯъ ва сатҳи корбар дарсҳои нав омода кунад.",
+          },
+          mistakes: {
+            title: "Дарс аз рӯйи хатогиҳо",
+            description: "Система ҷавобҳои нодурусти корбарро таҳлил карда, мавзӯъҳои душворро муайян мекунад.",
+          },
+          extraLesson: {
+            title: "5 хатогӣ = 1 дарси иловагӣ",
+            description: "Пас аз ҷамъ шудани 5 хатогии вобаста ба мавзӯъҳои гуногун, зеҳни сунъӣ як дарси иловагӣ месозад.",
+          },
+          homework: {
+            title: "Санҷиши вазифаи хонагӣ",
+            description: "Зеҳни сунъӣ метавонад коди корбарро санҷад, хатоҳоро нишон диҳад ва барои беҳтар кардан маслиҳат диҳад.",
+          },
+          examples: {
+            title: "Мисолҳо ва супоришҳои шавқовар",
+            description: "Система мисолҳои нав, саволҳо, мини-лоиҳаҳо ва супоришҳои интерактивӣ генератсия мекунад.",
+          },
+          personal: {
+            title: "Омӯзиши шахсӣ",
+            description: "Мазмун ва душвории дарсҳо мувофиқи сатҳ, натиҷаҳо ва пешрафти ҳар корбар интихоб мешавад.",
+          },
+        },
+        mistakeSystem: {
+          title: "Чӣ гуна системаи хатогиҳо кор мекунад?",
+          description: "Агар корбар дар тест ба саволҳои марбут ба якчанд элемент ҷавоби нодуруст диҳад, платформа хатогиҳоро ҷамъ мекунад ва барои бартараф кардани камбудиҳо дарси иловагӣ месозад.",
+          steps: {
+            test: {
+              title: "Тест",
+              description: "Корбар ба саволҳо ҷавоб медиҳад.",
+            },
+            analysis: {
+              title: "Таҳлил",
+              description: "Система ҷавобҳои нодурустро муайян мекунад.",
+            },
+            fiveMistakes: {
+              title: "5 хатогӣ",
+              description: "Панҷ хатои муҳим ҷамъ карда мешавад.",
+            },
+            newLesson: {
+              title: "Дарси нав",
+              description: "Барои корбар дарси иловагӣ сохта мешавад.",
+            },
+          },
+        },
+        secondPlan: {
+          label: "Нақшаи дуюм",
+          title: "Васеъ кардани қисмҳои платформа",
+          description: "Ҳоло қисми Frontend таҳия шуда истодааст. Дар оянда мехоҳем ҳамин системаро барои Python, C# ва дигар забонҳои барномасозӣ истифода барем.",
+        },
+        platform: {
+          current: "Қисми ҷорӣ",
+          future: "Нақшаи оянда",
+          frontend: "HTML, CSS, Tailwind CSS, JavaScript ва React. Дар ин қисм дарсҳо, тестҳо, вазифаҳо ва XP сохта мешаванд.",
+          python: "Сохтани бахши алоҳидаи Python бо дарсҳо, тестҳо, супоришҳо ва лоиҳаҳои амалӣ.",
+          csharp: "Илова кардани омӯзиши C# аз сатҳи Beginner то сатҳҳои пешрафта.",
+          otherTitle: "Технологияҳои дигар",
+          other: "Дар оянда технологияҳо ва забонҳои дигари барномасозӣ низ ба платформа илова карда мешаванд.",
+        },
+        goal: {
+          title: "Ҳадафи асосии мо",
+          description: "Сохтани платформаи ягонаи омӯзишӣ ва хизматрасонӣ, ки маводҳои лозима дар як муҳит ба корбар дастрас бошад.",
+        },
+      },
+
+      guide: {
+        hero: {
+          badge: "Хуш омадед ба Ё-Барномасоз",
+          title: "Роҳи омӯзиши худро",
+          highlight: "аз ҳамин ҷо оғоз кун!",
+          description: "Ин роҳнамо ба ту кӯмак мекунад, ки бо имкониятҳои платформа шинос шавӣ, самти омӯзишро интихоб кунӣ ва қадам ба қадам барномасозиро омӯзӣ.",
+          start: "Оғози омӯзиш",
+          howToUse: "Чӣ тавр истифода бурдан?",
+          stepByStep: "Омӯзиш қадам ба қадам",
+          devices: "Барои телефон ва компютер",
+        },
+        about: {
+          label: "Дар бораи платформа",
+          title: "Ё-Барномасоз чист?",
+          description1: "Ё-Барномасоз платформаи омӯзишии барномасозӣ мебошад. Ҳадафи он фароҳам овардани муҳити фаҳмо ва дастрас барои омӯзиши технологияҳои муосир аст.",
+          description2: "Дар платформа корбар метавонад самти омӯзишро интихоб кунад, дарсҳоро омӯзад, донишашро тавассути тестҳо бисанҷад, супоришҳоро иҷро намояд ва пешравии худро пайгирӣ кунад.",
+          cardTitle: "Омӯзиш. Амал. Пешравӣ.",
+          cardDescription: "Ҳар қадам туро ба дониши нав наздик мекунад. Аз сатҳи ибтидоӣ оғоз намо ва бо таҷриба малакаҳои худро инкишоф деҳ.",
+          tags: {
+            learning: "Омӯзиш",
+            practice: "Машқ",
+            testing: "Санҷиш",
+            progress: "Пешравӣ",
+          },
+        },
+        tracks: {
+          label: "Самтҳои омӯзиш",
+          title: "Самти худро интихоб намо",
+          description: "Ё-Барномасоз барои омӯзиши якчанд самти барномасозӣ пешбинӣ шудааст. Самтҳои ҳоло дастрас ва самтҳои дар нақша бударо дар поён мебинӣ.",
+          frontend: "Омӯзиши сохтани намуди зоҳирии вебсайтҳо ва интерфейсҳои корбар.",
+          backend: "Омӯзиши сервер, API, пойгоҳи додаҳо ва мантиқи дохилии барномаҳо.",
+          python: "Омӯзиши забони Python ва истифодаи он барои сохтани барномаҳо.",
+          cpp: "Омӯзиши асосҳои барномасозӣ ва ҳалли масъалаҳо бо C++.",
+          csharp: "Омӯзиши барномасозӣ бо забони C#.",
+          available: "Дастрас",
+          soon: "Ба наздикӣ",
+        },
+        steps: {
+          label: "Роҳнамои корбар",
+          title: "Омӯзишро чӣ тавр оғоз кунӣ?",
+          description: "Барои истифодаи дурусти платформа ин панҷ қадамро иҷро намо.",
+          choose: {
+            title: "Самти омӯзишро интихоб кун",
+            description: "Самти барномасозиро интихоб намо. Ҳар самт барои омӯзиши технологияҳои муайян пешбинӣ шудааст.",
+          },
+          lessons: {
+            title: "Дарсҳоро омӯз",
+            description: "Мавзӯъҳоро пайдарпай омӯз. Аз асосҳо оғоз карда, тадриҷан ба мавзӯъҳои мураккабтар гузар.",
+          },
+          tests: {
+            title: "Донишатро санҷ",
+            description: "Тестҳоро иҷро намо, ба саволҳо ҷавоб деҳ ва фаҳмиши худро мустаҳкам кун.",
+          },
+          tasks: {
+            title: "Супоришҳоро иҷро кун",
+            description: "Дониши назариявиро дар амал истифода бар ва малакаи барномасозии худро инкишоф деҳ.",
+          },
+          xp: {
+            title: "XP ҷамъ кун ва пешравӣ намо",
+            description: "Барои фаъолияти омӯзишӣ холҳои XP гир, сатҳи худро баланд бардор ва натиҷаҳоятро пайгирӣ кун.",
+          },
+        },
+        features: {
+          label: "Имкониятҳо",
+          title: "Дар платформа чӣ ҳаст?",
+          lessons: {
+            title: "Дарсҳои омӯзишӣ",
+            description: "Маводҳои омӯзишӣ барои аз худ кардани технологияҳо.",
+          },
+          tests: {
+            title: "Тестҳо",
+            description: "Санҷиши дониш ва муайян кардани сатҳи фаҳмиш.",
+          },
+          tasks: {
+            title: "Супоришҳои амалӣ",
+            description: "Мустаҳкам кардани дониш тавассути иҷрои супоришҳо.",
+          },
+          xp: {
+            title: "XP ва сатҳҳо",
+            description: "Пайгирии пешравӣ ва баланд бардоштани сатҳи омӯзиш.",
+          },
+          ai: {
+            description: "Ёрдамчии зеҳни сунъӣ барои саволҳо ва кӯмак дар омӯзиш.",
+          },
+          profile: {
+            title: "Профили шахсӣ",
+            description: "Дидани маълумот ва натиҷаҳои омӯзиши худ.",
+          },
+        },
+        xp: {
+          title: "Пешравии худро пайгирӣ кун!",
+          description: "XP холҳои таҷриба мебошанд. Бо иҷрои фаъолиятҳои омӯзишӣ пешравии худро нишон деҳ ва ба сатҳҳои нав бирас.",
+          level: "Сатҳи {{number}}",
+        },
+        ai: {
+          label: "Ёрдамчии зеҳни сунъӣ",
+          title: "Бо Ё-Aql шинос шав!",
+          description: "Ё-Aql ёрдамчии зеҳни сунъии платформа мебошад. Ҳангоми омӯзиш савол пайдо шуд? Мавзӯъро нафаҳмидӣ? Метавонӣ ба Ё-Aql муроҷиат кунӣ ва шарҳу роҳнамоӣ гирӣ.",
+          button: "Ба Ё-Aql гузаштан",
+          assistant: "Ёрдамчии омӯзишӣ",
+          greeting: "Салом! Ман Ё-Aql ҳастам. Дар омӯзиши барномасозӣ ба ту кӯмак мекунам. Саволатро навис!",
+          placeholder: "Саволи худро навис...",
+        },
+        faq: {
+          label: "Саволҳои маъмул",
+          title: "Ҷавоб ба саволҳои ту",
+          platform: {
+            question: "Ё-Барномасоз чист?",
+            answer: "Ё-Барномасоз платформаи омӯзиши барномасозӣ мебошад, ки ба корбарон барои аз худ кардани технологияҳои гуногун тавассути дарсҳо, тестҳо ва супоришҳои амалӣ кӯмак мекунад.",
+          },
+          experience: {
+            question: "Оё барои истифодаи платформа таҷрибаи барномасозӣ лозим аст?",
+            answer: "Не. Омӯзиш метавонад аз асосҳо оғоз шавад. Муҳим он аст, ки дарсҳоро пайдарпай омӯзед ва супоришҳоро иҷро кунед.",
+          },
+          xp: {
+            question: "XP чист?",
+            answer: "XP холҳои таҷриба мебошанд. Корбар тавассути фаъолияти омӯзишӣ XP ҷамъ мекунад ва метавонад сатҳи худро баланд бардорад.",
+          },
+          ai: {
+            question: "Ё-Aql барои чӣ лозим аст?",
+            answer: "Ё-Aql ёрдамчии зеҳни сунъӣ мебошад. Шумо метавонед аз он барои фаҳмидани мавзӯъҳо, гирифтани шарҳ ва роҳнамоӣ дар омӯзиш истифода баред.",
+          },
+          phone: {
+            question: "Оё метавонам аз телефон истифода барам?",
+            answer: "Бале. Саҳифаҳои платформа барои экранҳои телефон, планшет ва компютер мутобиқ карда мешаванд.",
+          },
+        },
+        final: {
+          title: "Омодаӣ ба оғоз?",
+          description: "Қадами аввалро гузор. Самти омӯзишро интихоб намо ва саёҳати худро дар ҷаҳони барномасозӣ оғоз кун!",
+          button: "Оғози омӯзиш",
+        },
+      },
+
+      mistakes: {
+        loading: "Бор шуда истодааст...",
+        title: "Хатогиҳои ман",
+        testButton: "Тест аз хатогиҳо",
+        empty: "Ҳоло ягон хатогӣ сабт нашудааст.",
+        yourAnswer: "Ҷавоби шумо:",
+        correctAnswer: "Ҷавоби дуруст:",
+      },
     },
   },
 
@@ -393,6 +614,228 @@ const resources = {
         result: "Результат",
         date: "Дата",
         time: "Время",
+      },
+
+      futurePlans: {
+        hero: {
+          badge: "Будущие планы Ё-Барномасоз",
+          title: "Платформа, которая адаптируется под каждого пользователя",
+          description: "В будущем мы хотим добавить искусственный интеллект, чтобы платформа не только показывала уроки, но и анализировала результаты пользователя, создавая для него индивидуальную программу обучения.",
+        },
+        firstPlan: {
+          label: "Первый план",
+          title: "Добавление искусственного интеллекта в качестве ассистента.",
+          description: "Искусственный интеллект сможет работать как учебный помощник: создавать уроки, анализировать ошибки, проверять домашние задания и предлагать пользователям новые упражнения.",
+        },
+        aiFeatures: {
+          lessons: {
+            title: "Подготовка уроков",
+            description: "Искусственный интеллект сможет создавать новые уроки с учётом темы и уровня пользователя.",
+          },
+          mistakes: {
+            title: "Уроки на основе ошибок",
+            description: "Система анализирует неправильные ответы пользователя и определяет сложные темы.",
+          },
+          extraLesson: {
+            title: "5 ошибок = 1 дополнительный урок",
+            description: "После накопления 5 ошибок по разным темам искусственный интеллект создаёт дополнительный урок.",
+          },
+          homework: {
+            title: "Проверка домашнего задания",
+            description: "Искусственный интеллект сможет проверять код пользователя, находить ошибки и давать советы по его улучшению.",
+          },
+          examples: {
+            title: "Интересные примеры и задания",
+            description: "Система будет генерировать новые примеры, вопросы, мини-проекты и интерактивные задания.",
+          },
+          personal: {
+            title: "Персональное обучение",
+            description: "Содержание и сложность уроков будут подбираться с учётом уровня, результатов и прогресса каждого пользователя.",
+          },
+        },
+        mistakeSystem: {
+          title: "Как работает система ошибок?",
+          description: "Если пользователь неправильно отвечает на вопросы по нескольким темам, платформа сохраняет ошибки и создаёт дополнительный урок для устранения пробелов в знаниях.",
+          steps: {
+            test: {
+              title: "Тест",
+              description: "Пользователь отвечает на вопросы.",
+            },
+            analysis: {
+              title: "Анализ",
+              description: "Система определяет неправильные ответы.",
+            },
+            fiveMistakes: {
+              title: "5 ошибок",
+              description: "Собираются пять важных ошибок.",
+            },
+            newLesson: {
+              title: "Новый урок",
+              description: "Для пользователя создаётся дополнительный урок.",
+            },
+          },
+        },
+        secondPlan: {
+          label: "Второй план",
+          title: "Расширение разделов платформы",
+          description: "Сейчас разрабатывается раздел Frontend. В будущем мы хотим использовать эту систему для Python, C# и других языков программирования.",
+        },
+        platform: {
+          current: "Текущий раздел",
+          future: "Будущий план",
+          frontend: "HTML, CSS, Tailwind CSS, JavaScript и React. В этом разделе создаются уроки, тесты, задания и система XP.",
+          python: "Создание отдельного раздела Python с уроками, тестами, заданиями и практическими проектами.",
+          csharp: "Добавление обучения C# от уровня Beginner до продвинутых уровней.",
+          otherTitle: "Другие технологии",
+          other: "В будущем на платформу будут добавлены и другие технологии и языки программирования.",
+        },
+        goal: {
+          title: "Наша главная цель",
+          description: "Создать единую образовательную платформу с необходимыми материалами и услугами в одном удобном пространстве.",
+        },
+      },
+
+      guide: {
+        hero: {
+          badge: "Добро пожаловать в Ё-Барномасоз",
+          title: "Начни свой путь обучения",
+          highlight: "прямо здесь!",
+          description: "Это руководство поможет познакомиться с возможностями платформы, выбрать направление обучения и шаг за шагом освоить программирование.",
+          start: "Начать обучение",
+          howToUse: "Как пользоваться?",
+          stepByStep: "Пошаговое обучение",
+          devices: "Для телефона и компьютера",
+        },
+        about: {
+          label: "О платформе",
+          title: "Что такое Ё-Барномасоз?",
+          description1: "Ё-Барномасоз — это образовательная платформа для изучения программирования. Её цель — создать понятную и доступную среду для изучения современных технологий.",
+          description2: "На платформе пользователь может выбрать направление обучения, изучать уроки, проверять знания с помощью тестов, выполнять задания и отслеживать свой прогресс.",
+          cardTitle: "Обучение. Практика. Прогресс.",
+          cardDescription: "Каждый шаг приближает тебя к новым знаниям. Начни с основ и развивай свои навыки с помощью практики.",
+          tags: {
+            learning: "Обучение",
+            practice: "Практика",
+            testing: "Проверка",
+            progress: "Прогресс",
+          },
+        },
+        tracks: {
+          label: "Направления обучения",
+          title: "Выбери своё направление",
+          description: "Ё-Барномасоз предназначен для изучения нескольких направлений программирования. Ниже представлены доступные направления и те, которые находятся в планах.",
+          frontend: "Изучение создания внешнего вида веб-сайтов и пользовательских интерфейсов.",
+          backend: "Изучение серверов, API, баз данных и внутренней логики приложений.",
+          python: "Изучение языка Python и его применение для создания программ.",
+          cpp: "Изучение основ программирования и решения задач с помощью C++.",
+          csharp: "Изучение программирования на языке C#.",
+          available: "Доступно",
+          soon: "Скоро",
+        },
+        steps: {
+          label: "Руководство пользователя",
+          title: "Как начать обучение?",
+          description: "Для правильного использования платформы выполни эти пять шагов.",
+          choose: {
+            title: "Выбери направление обучения",
+            description: "Выбери направление программирования. Каждое направление предназначено для изучения определённых технологий.",
+          },
+          lessons: {
+            title: "Изучай уроки",
+            description: "Изучай темы последовательно. Начни с основ и постепенно переходи к более сложным темам.",
+          },
+          tests: {
+            title: "Проверь свои знания",
+            description: "Проходи тесты, отвечай на вопросы и закрепляй свои знания.",
+          },
+          tasks: {
+            title: "Выполняй задания",
+            description: "Применяй теоретические знания на практике и развивай навыки программирования.",
+          },
+          xp: {
+            title: "Зарабатывай XP и развивайся",
+            description: "Получай XP за учебную активность, повышай свой уровень и отслеживай результаты.",
+          },
+        },
+        features: {
+          label: "Возможности",
+          title: "Что есть на платформе?",
+          lessons: {
+            title: "Обучающие уроки",
+            description: "Учебные материалы для освоения технологий.",
+          },
+          tests: {
+            title: "Тесты",
+            description: "Проверка знаний и определение уровня понимания.",
+          },
+          tasks: {
+            title: "Практические задания",
+            description: "Закрепление знаний с помощью выполнения заданий.",
+          },
+          xp: {
+            title: "XP и уровни",
+            description: "Отслеживание прогресса и повышение уровня обучения.",
+          },
+          ai: {
+            description: "Помощник на основе искусственного интеллекта для вопросов и помощи в обучении.",
+          },
+          profile: {
+            title: "Личный профиль",
+            description: "Просмотр личной информации и результатов обучения.",
+          },
+        },
+        xp: {
+          title: "Отслеживай свой прогресс!",
+          description: "XP — это очки опыта. Выполняй учебные задания, показывай свой прогресс и достигай новых уровней.",
+          level: "Уровень {{number}}",
+        },
+        ai: {
+          label: "Помощник на основе ИИ",
+          title: "Познакомься с Ё-Aql!",
+          description: "Ё-Aql — интеллектуальный помощник платформы. Возник вопрос во время обучения? Не понял тему? Обратись к Ё-Aql, чтобы получить объяснение и рекомендации.",
+          button: "Перейти к Ё-Aql",
+          assistant: "Учебный помощник",
+          greeting: "Привет! Я Ё-Aql. Я помогу тебе в изучении программирования. Напиши свой вопрос!",
+          placeholder: "Напиши свой вопрос...",
+        },
+        faq: {
+          label: "Часто задаваемые вопросы",
+          title: "Ответы на твои вопросы",
+          platform: {
+            question: "Что такое Ё-Барномасоз?",
+            answer: "Ё-Барномасоз — это платформа для изучения программирования, которая помогает осваивать различные технологии с помощью уроков, тестов и практических заданий.",
+          },
+          experience: {
+            question: "Нужен ли опыт программирования для использования платформы?",
+            answer: "Нет. Обучение можно начать с основ. Главное — последовательно изучать уроки и выполнять задания.",
+          },
+          xp: {
+            question: "Что такое XP?",
+            answer: "XP — это очки опыта. Пользователь получает XP за учебную активность и может повышать свой уровень.",
+          },
+          ai: {
+            question: "Для чего нужен Ё-Aql?",
+            answer: "Ё-Aql — это помощник на основе искусственного интеллекта. Его можно использовать для понимания тем, получения объяснений и рекомендаций по обучению.",
+          },
+          phone: {
+            question: "Можно ли пользоваться платформой с телефона?",
+            answer: "Да. Страницы платформы адаптированы для экранов телефонов, планшетов и компьютеров.",
+          },
+        },
+        final: {
+          title: "Готов начать?",
+          description: "Сделай первый шаг. Выбери направление обучения и начни своё путешествие в мире программирования!",
+          button: "Начать обучение",
+        },
+      },
+
+      mistakes: {
+        loading: "Загрузка...",
+        title: "Мои ошибки",
+        testButton: "Тест по ошибкам",
+        empty: "Пока не сохранено ни одной ошибки.",
+        yourAnswer: "Ваш ответ:",
+        correctAnswer: "Правильный ответ:",
       },
     },
   },
@@ -591,6 +1034,228 @@ const resources = {
         date: "Date",
         time: "Time",
       },
+
+      futurePlans: {
+        hero: {
+          badge: "Future plans of Ё-Барномасоз",
+          title: "A platform that adapts to every user",
+          description: "In the future, we want to add artificial intelligence so the platform can do more than display lessons. It will analyze user results and create personalized learning experiences.",
+        },
+        firstPlan: {
+          label: "First plan",
+          title: "Adding artificial intelligence as an assistant.",
+          description: "Artificial intelligence can work as a learning assistant: preparing lessons, analyzing mistakes, checking homework, and suggesting new exercises to users.",
+        },
+        aiFeatures: {
+          lessons: {
+            title: "Preparing lessons",
+            description: "Artificial intelligence can prepare new lessons based on the topic and the user's skill level.",
+          },
+          mistakes: {
+            title: "Lessons based on mistakes",
+            description: "The system analyzes incorrect user answers and identifies difficult topics.",
+          },
+          extraLesson: {
+            title: "5 mistakes = 1 extra lesson",
+            description: "After collecting 5 mistakes related to different topics, artificial intelligence creates an additional lesson.",
+          },
+          homework: {
+            title: "Homework checking",
+            description: "Artificial intelligence can check the user's code, identify errors, and provide suggestions for improvement.",
+          },
+          examples: {
+            title: "Interesting examples and tasks",
+            description: "The system generates new examples, questions, mini-projects, and interactive exercises.",
+          },
+          personal: {
+            title: "Personalized learning",
+            description: "Lesson content and difficulty are selected according to each user's level, results, and progress.",
+          },
+        },
+        mistakeSystem: {
+          title: "How does the mistake system work?",
+          description: "If a user answers questions about several topics incorrectly, the platform collects the mistakes and creates an additional lesson to address learning gaps.",
+          steps: {
+            test: {
+              title: "Test",
+              description: "The user answers questions.",
+            },
+            analysis: {
+              title: "Analysis",
+              description: "The system identifies incorrect answers.",
+            },
+            fiveMistakes: {
+              title: "5 mistakes",
+              description: "Five important mistakes are collected.",
+            },
+            newLesson: {
+              title: "New lesson",
+              description: "An additional lesson is created for the user.",
+            },
+          },
+        },
+        secondPlan: {
+          label: "Second plan",
+          title: "Expanding platform sections",
+          description: "The Frontend section is currently being developed. In the future, we want to use the same system for Python, C#, and other programming languages.",
+        },
+        platform: {
+          current: "Current section",
+          future: "Future plan",
+          frontend: "HTML, CSS, Tailwind CSS, JavaScript, and React. This section includes lessons, tests, tasks, and XP.",
+          python: "Creating a separate Python section with lessons, tests, exercises, and practical projects.",
+          csharp: "Adding C# learning from Beginner level to advanced levels.",
+          otherTitle: "Other technologies",
+          other: "Other technologies and programming languages will also be added to the platform in the future.",
+        },
+        goal: {
+          title: "Our main goal",
+          description: "To build a unified learning and service platform where users can access all the necessary materials in one environment.",
+        },
+      },
+
+      guide: {
+        hero: {
+          badge: "Welcome to Ё-Барномасоз",
+          title: "Start your learning journey",
+          highlight: "right here!",
+          description: "This guide will help you explore the platform, choose a learning direction, and learn programming step by step.",
+          start: "Start learning",
+          howToUse: "How to use it?",
+          stepByStep: "Step-by-step learning",
+          devices: "For phones and computers",
+        },
+        about: {
+          label: "About the platform",
+          title: "What is Ё-Барномасоз?",
+          description1: "Ё-Барномасоз is an educational platform for learning programming. Its goal is to provide an accessible and easy-to-understand environment for learning modern technologies.",
+          description2: "Users can choose a learning direction, study lessons, test their knowledge, complete tasks, and track their progress.",
+          cardTitle: "Learn. Practice. Progress.",
+          cardDescription: "Every step brings you closer to new knowledge. Start with the basics and develop your skills through practice.",
+          tags: {
+            learning: "Learning",
+            practice: "Practice",
+            testing: "Testing",
+            progress: "Progress",
+          },
+        },
+        tracks: {
+          label: "Learning directions",
+          title: "Choose your direction",
+          description: "Ё-Барномасоз is designed for learning several programming directions. Available and planned directions are listed below.",
+          frontend: "Learn to build the appearance of websites and user interfaces.",
+          backend: "Learn about servers, APIs, databases, and application logic.",
+          python: "Learn the Python language and use it to build applications.",
+          cpp: "Learn programming fundamentals and solve problems using C++.",
+          csharp: "Learn programming with C#.",
+          available: "Available",
+          soon: "Coming soon",
+        },
+        steps: {
+          label: "User guide",
+          title: "How do you start learning?",
+          description: "Follow these five steps to use the platform effectively.",
+          choose: {
+            title: "Choose a learning direction",
+            description: "Choose a programming direction. Each direction focuses on specific technologies.",
+          },
+          lessons: {
+            title: "Study the lessons",
+            description: "Study topics in order. Start with the basics and gradually move on to more complex topics.",
+          },
+          tests: {
+            title: "Test your knowledge",
+            description: "Take tests, answer questions, and strengthen your understanding.",
+          },
+          tasks: {
+            title: "Complete tasks",
+            description: "Apply theoretical knowledge in practice and develop your programming skills.",
+          },
+          xp: {
+            title: "Earn XP and make progress",
+            description: "Earn XP through learning activities, increase your level, and track your results.",
+          },
+        },
+        features: {
+          label: "Features",
+          title: "What does the platform offer?",
+          lessons: {
+            title: "Learning lessons",
+            description: "Learning materials to help you master technologies.",
+          },
+          tests: {
+            title: "Tests",
+            description: "Check your knowledge and measure your understanding.",
+          },
+          tasks: {
+            title: "Practical tasks",
+            description: "Strengthen your knowledge by completing exercises.",
+          },
+          xp: {
+            title: "XP and levels",
+            description: "Track your progress and advance your learning level.",
+          },
+          ai: {
+            description: "An artificial intelligence assistant for questions and learning support.",
+          },
+          profile: {
+            title: "Personal profile",
+            description: "View your personal information and learning results.",
+          },
+        },
+        xp: {
+          title: "Track your progress!",
+          description: "XP means experience points. Complete learning activities, show your progress, and reach new levels.",
+          level: "Level {{number}}",
+        },
+        ai: {
+          label: "Artificial intelligence assistant",
+          title: "Meet Ё-Aql!",
+          description: "Ё-Aql is the platform's AI assistant. Have a question while learning? Don't understand a topic? Ask Ё-Aql for explanations and guidance.",
+          button: "Go to Ё-Aql",
+          assistant: "Learning assistant",
+          greeting: "Hello! I'm Ё-Aql. I'll help you learn programming. Write your question!",
+          placeholder: "Write your question...",
+        },
+        faq: {
+          label: "Frequently asked questions",
+          title: "Answers to your questions",
+          platform: {
+            question: "What is Ё-Барномасоз?",
+            answer: "Ё-Барномасоз is a programming education platform that helps users learn different technologies through lessons, tests, and practical tasks.",
+          },
+          experience: {
+            question: "Do I need programming experience to use the platform?",
+            answer: "No. You can start learning from the basics. The important thing is to study lessons in order and complete the tasks.",
+          },
+          xp: {
+            question: "What is XP?",
+            answer: "XP means experience points. Users earn XP through learning activities and can increase their level.",
+          },
+          ai: {
+            question: "What is Ё-Aql used for?",
+            answer: "Ё-Aql is an artificial intelligence assistant. You can use it to understand topics, get explanations, and receive learning guidance.",
+          },
+          phone: {
+            question: "Can I use the platform on my phone?",
+            answer: "Yes. The platform pages are adapted for phone, tablet, and computer screens.",
+          },
+        },
+        final: {
+          title: "Ready to get started?",
+          description: "Take the first step. Choose a learning direction and begin your journey into the world of programming!",
+          button: "Start learning",
+        },
+      },
+
+      mistakes: {
+        loading: "Loading...",
+        title: "My mistakes",
+        testButton: "Mistake test",
+        empty: "No mistakes have been saved yet.",
+        yourAnswer: "Your answer:",
+        correctAnswer: "Correct answer:",
+      },
     },
   },
 };
@@ -618,5 +1283,3 @@ i18n.on("languageChanged", (language) => {
 });
 
 export default i18n;
-
-
