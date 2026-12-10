@@ -9,6 +9,169 @@ const resources = {
         ru: "Русӣ",
         en: "Англисӣ",
       },
+      aboutPlatform: {
+        badge: "Дар бораи лоиҳаи Ё-Барномасоз",
+        subtitle: "Платформаи ягона барои омӯзиш, таҷриба ва рушди барномасозон",
+        introduction:
+          "Номи «Ё-Барномасоз» аз ду маъно иборат аст: «Ё» ҳамчун кӯтоҳшудаи калимаи «ёрдамчӣ» ва «барномасоз» ҳамчун шахсе, ки барномаҳо месозад. Яъне, Ё-Барномасоз маънои «ёрдамчии барномасоз»-ро дорад.",
+        directionsCount: "5 самти барномасозӣ",
+        accessCount: "4 шакли дастрасӣ",
+        learningAndPractice: "Омӯзиш + Амалия",
+
+        reasonTitle: "Сабаби сохтани платформа",
+        reasonFirst:
+          "1. Ё-Барномасоз барои он сохта мешавад, ки омӯзиши барномасозӣ барои навомӯзон осонтар, фаҳмотар ва амалӣ гардад. Бисёр омӯзандагон танҳо видео тамошо мекунанд, аммо имконияти санҷидани дониш, иҷрои масъала ва дидани натиҷаи кори худро надоранд.",
+        reasonSecond:
+          "2. Ё-Барномасоз барои он сохта мешавад, ки ҳамаи маводҳо дар як муҳит барои истифодабарандагон дастрас бошад.",
+        reasonThird:
+          "Ҳадафи платформа пешниҳод кардани дарсҳо, тестҳо, масъалаҳои амалӣ, макетҳо, каналҳо, кумаки зеҳни сунъӣ ва манбаъҳои муфид мебошад, то корбар аз омӯзиш ба амалия гузарад.",
+
+        goals: {
+          simpleLearning: "Омӯзиши содда ва марҳилавӣ",
+          knowledgeTesting: "Санҷиши дониши корбар",
+          practicalTasks: "Вазифаҳои амалӣ",
+          progressAndXp: "Пешрафт ва гирифтани XP",
+        },
+
+        creatorTitle: "Созандаи платформа",
+        creatorDescription:
+          "Ё-Барномасоз ҳамчун лоиҳаи омӯзишӣ ва технологӣ аз ҷониби Ҳакимов Муҳаммад таҳия шудааст. Мақсади созанда сохтани муҳити ягона барои омӯзиши барномасозӣ, рушди малакаҳои амалӣ ва дастрасӣ ба маводҳо мебошад.",
+        mainIdeaTitle: "Идеяи асосӣ",
+        mainIdea:
+          "Омӯзиш бояд танҳо хондани дарс набошад. Омӯзиш бояд ба навиштани код, иҷрои масъала ва сохтани лоиҳаҳои ҳақиқӣ оварда расонад.",
+
+        structureLabel: "Сохтори платформа",
+        structureTitle: "Ё-Барномасоз аз 5 қисм иборат аст",
+        structureDescription:
+          "Ҳар қисм барои як самти барномасозӣ ҳамчун ёрдамчии алоҳида фаъолият мекунад.",
+
+        status: {
+          built: "Сохта шудааст",
+          planned: "Дар нақша",
+        },
+
+        parts: {
+          frontend: "Ё-Фронтенд",
+          frontendTitle: "Ёрдамчии Frontend",
+          frontendDescription:
+            "Қисми асосии ҳозираи платформа барои омӯзиши сохтани интерфейс ва вебсайтҳо.",
+
+          backend: "Ё-Бекенд",
+          backendTitle: "Ёрдамчии Backend",
+          backendDescription:
+            "Қисми ояндаи платформа барои омӯзиши сервер, API, базаи маълумот ва мантиқи барномаҳо.",
+
+          python: "Ё-Python",
+          pythonTitle: "Ёрдамчии Python",
+          pythonDescription:
+            "Қисми оянда барои омӯзиши Python, алгоритмҳо, автоматизатсия ва сохтани барномаҳо.",
+
+          csharp: "Ё-C#",
+          csharpTitle: "Ёрдамчии C#",
+          csharpDescription:
+            "Қисми оянда барои омӯзиши C#, .NET ва сохтани барномаҳои муосир.",
+
+          cpp: "Ё-C++",
+          cppTitle: "Ёрдамчии C++",
+          cppDescription:
+            "Қисми оянда барои омӯзиши алгоритмҳо, сохтори маълумот ва барномасозии сатҳи паст.",
+        },
+
+        currentStatusLabel: "Ҳолати ҳозира",
+        currentStatusTitle: "Ҳоло Ё-Фронтенд сохта шудааст",
+        currentStatusDescription:
+          "Дар марҳилаи аввал қисми Ё-Фронтенд таҳия шудааст. Ин қисм ҳамчун ёрдамчии Frontend ба корбарон дар омӯзиши HTML, CSS, Tailwind, JavaScript ва React кӯмак мерасонад.",
+        completedParts: "Қисмҳои таҳияшуда",
+
+        accessLabel: "Дастрасӣ",
+        accessTitle: "Платформа дар 4 шакл дастрас мешавад",
+
+        access: {
+          telegram: "Telegram Bot",
+          telegramDescription: "Омӯзиш ва гирифтани вазифаҳо тавассути бот.",
+          web: "Web Platform",
+          webDescription: "Версияи вебӣ бо интерфейси пурра ва замонавӣ.",
+          desktop: "Desktop",
+          desktopDescription:
+            "Версияи компютерӣ барои истифода дар Windows ва дигар системаҳо.",
+          mobile: "Mobile",
+          mobileDescription: "Версияи мобилӣ барои омӯзиш аз телефон.",
+        },
+
+        functionsLabel: "Функсияҳои асосӣ",
+        functionsTitle: "Ё-Фронтенд аз якчанд функсия иборат аст",
+        functionsDescription:
+          "Ҳамаи функсияҳо барои он сохта шудаанд, ки корбар ҳам дониш гирад ва ҳам онро дар амал истифода барад.",
+
+        functions: {
+          lessons: "Дарсҳо",
+          lessonsDescription:
+            "Дарсҳои марҳила ба марҳила барои омӯзиши технологияҳои Frontend.",
+          tests: "Тестҳо",
+          testsDescription:
+            "Саволҳои сатҳбандӣ барои санҷиши дониш ва гирифтани XP.",
+          tasks: "Масъалаҳо",
+          tasksDescription:
+            "Вазифаҳои амалӣ барои навиштани код ва мустаҳкам кардани дониш.",
+          figma: "Пешниҳоди макетҳо",
+          figmaDescription:
+            "Макетҳои Figma барои табдил додани дизайн ба HTML, CSS ва React.",
+          lectures: "Пешниҳоди лексияҳо",
+          lecturesDescription:
+            "Маводи иловагӣ барои мавзӯъҳое, ки корбар бояд бештар омӯзад.",
+          nicknames: "Никнейми барномасозон",
+          nicknamesDescription:
+            "Имконияти шиносоӣ ва муошират бо барномасозон тавассути никнейм.",
+          channels: "Каналҳои Frontend",
+          channelsDescription:
+            "Пешниҳоди каналҳои муфид аз Telegram, Instagram, YouTube ва Facebook.",
+          youtubeSearch: "Ҷустуҷӯи элемент аз YouTube",
+          youtubeSearchDescription:
+            "Ёфтани видеоҳо ва шарҳҳо дар бораи элемент ё мавзӯи мушаххаси Frontend.",
+        },
+
+        finalTitle:
+          "Аз як қисми Frontend то экосистемаи пурраи барномасозӣ",
+        finalDescription:
+          "Ё-Барномасоз бо Ё-Фронтенд оғоз шудааст, аммо ҳадафи ниҳоӣ сохтани платформаест, ки дар он омӯзандагон метавонанд якчанд самти барномасозиро аз як ҷой омӯзанд ва малакаҳои худро бо амалия инкишоф диҳанд.",
+      },
+
+      channels: {
+        title: "Каналҳои омӯзишӣ",
+        description:
+          "Каналҳои муфид барои омӯзиши Frontend аз платформаҳои гуногун.",
+        technology: "Технология",
+        loading: "Каналҳо бор шуда истодаанд...",
+        notFound: "Канал ёфт нашуд",
+        emptyDescription:
+          "Барои ин технология ва платформа ҳоло канал мавҷуд нест.",
+        viewChannel: "Дидани канал",
+
+        platforms: {
+          allChannels: "Ҳамаи каналҳо",
+          youtube: "YouTube",
+          telegram: "Telegram",
+          instagram: "Instagram",
+          facebook: "Facebook",
+        },
+      },
+
+      chatbot: {
+        welcome:
+          "Салом! Ман **Ё-Aql** ҳастам.\n\nДар бораи HTML, CSS, JavaScript, React, Tailwind, Python, C#, C++ ё дигар мавзӯъҳои барномасозӣ саволатро навис.",
+        subtitle: "Ёвари зеҳнии барномасозӣ",
+        forLearning: "Барои омӯзиш",
+        greetingTitle: "Чӣ тавр метавонам кӯмак кунам?",
+        greetingDescription:
+          "Саволи худро дар бораи барномасозӣ нависед ва Ё-Aql ба шумо кӯмак мекунад.",
+        placeholder: "Саволатонро нависед...",
+        send: "Фиристодан",
+        error:
+          "Ҳангоми пайваст шудан ба Ё-Aql хато шуд. Серверро санҷед.",
+        disclaimer:
+          "Ё-Aql метавонад баъзан хато кунад. Маълумоти муҳимро санҷед.",
+      },
+    
 
       header: {
         home: "Асосӣ",
@@ -428,7 +591,170 @@ const resources = {
         ru: "Русский",
         en: "Английский",
       },
+      aboutPlatform: {
+        badge: "О проекте Ё-Барномасоз",
+        subtitle:
+          "Единая платформа для обучения, практики и развития программистов",
+        introduction:
+          "Название «Ё-Барномасоз» состоит из двух значений: «Ё» — сокращение слова «помощник», а «барномасоз» означает человека, который создаёт программы. Таким образом, Ё-Барномасоз означает «помощник программиста».",
+        directionsCount: "5 направлений программирования",
+        accessCount: "4 способа доступа",
+        learningAndPractice: "Обучение + Практика",
 
+        reasonTitle: "Причина создания платформы",
+        reasonFirst:
+          "1. Ё-Барномасоз создаётся для того, чтобы сделать обучение программированию более простым, понятным и практическим для начинающих. Многие ученики только смотрят видео, но не имеют возможности проверить знания, решить задачи и увидеть результаты своей работы.",
+        reasonSecond:
+          "2. Ё-Барномасоз создаётся для того, чтобы все учебные материалы были доступны пользователям в одной среде.",
+        reasonThird:
+          "Цель платформы — предоставить уроки, тесты, практические задачи, макеты, каналы, помощь искусственного интеллекта и полезные ресурсы, чтобы пользователь мог перейти от обучения к практике.",
+
+        goals: {
+          simpleLearning: "Простое и поэтапное обучение",
+          knowledgeTesting: "Проверка знаний пользователя",
+          practicalTasks: "Практические задания",
+          progressAndXp: "Прогресс и получение XP",
+        },
+
+        creatorTitle: "Создатель платформы",
+        creatorDescription:
+          "Ё-Барномасоз разработан Ҳакимовым Муҳаммадом как образовательный и технологический проект. Цель создателя — создать единую среду для изучения программирования, развития практических навыков и доступа к учебным материалам.",
+        mainIdeaTitle: "Главная идея",
+        mainIdea:
+          "Обучение не должно ограничиваться чтением уроков. Оно должно приводить к написанию кода, решению задач и созданию настоящих проектов.",
+
+        structureLabel: "Структура платформы",
+        structureTitle: "Ё-Барномасоз состоит из 5 частей",
+        structureDescription:
+          "Каждая часть работает как отдельный помощник для своего направления программирования.",
+
+        status: {
+          built: "Разработано",
+          planned: "В планах",
+        },
+
+        parts: {
+          frontend: "Ё-Фронтенд",
+          frontendTitle: "Помощник Frontend",
+          frontendDescription:
+            "Основная текущая часть платформы для изучения создания интерфейсов и веб-сайтов.",
+
+          backend: "Ё-Бекенд",
+          backendTitle: "Помощник Backend",
+          backendDescription:
+            "Будущая часть платформы для изучения серверов, API, баз данных и логики приложений.",
+
+          python: "Ё-Python",
+          pythonTitle: "Помощник Python",
+          pythonDescription:
+            "Будущая часть для изучения Python, алгоритмов, автоматизации и создания программ.",
+
+          csharp: "Ё-C#",
+          csharpTitle: "Помощник C#",
+          csharpDescription:
+            "Будущая часть для изучения C#, .NET и создания современных приложений.",
+
+          cpp: "Ё-C++",
+          cppTitle: "Помощник C++",
+          cppDescription:
+            "Будущая часть для изучения алгоритмов, структур данных и низкоуровневого программирования.",
+        },
+
+        currentStatusLabel: "Текущее состояние",
+        currentStatusTitle: "На данный момент разработан Ё-Фронтенд",
+        currentStatusDescription:
+          "На первом этапе разработана часть Ё-Фронтенд. Она помогает пользователям изучать HTML, CSS, Tailwind, JavaScript и React.",
+        completedParts: "Разработанные части",
+
+        accessLabel: "Доступ",
+        accessTitle: "Платформа будет доступна в 4 форматах",
+
+        access: {
+          telegram: "Telegram Bot",
+          telegramDescription: "Обучение и получение заданий через бота.",
+          web: "Web Platform",
+          webDescription:
+            "Веб-версия с полноценным современным интерфейсом.",
+          desktop: "Desktop",
+          desktopDescription:
+            "Компьютерная версия для Windows и других операционных систем.",
+          mobile: "Mobile",
+          mobileDescription: "Мобильная версия для обучения с телефона.",
+        },
+
+        functionsLabel: "Основные функции",
+        functionsTitle: "Ё-Фронтенд включает несколько функций",
+        functionsDescription:
+          "Все функции созданы для того, чтобы пользователь не только получал знания, но и применял их на практике.",
+
+        functions: {
+          lessons: "Уроки",
+          lessonsDescription:
+            "Пошаговые уроки для изучения технологий Frontend.",
+          tests: "Тесты",
+          testsDescription:
+            "Вопросы для проверки знаний и получения XP.",
+          tasks: "Задачи",
+          tasksDescription:
+            "Практические задания для написания кода и закрепления знаний.",
+          figma: "Макеты",
+          figmaDescription:
+            "Макеты Figma для преобразования дизайна в HTML, CSS и React.",
+          lectures: "Дополнительные лекции",
+          lecturesDescription:
+            "Дополнительные материалы по темам, которые пользователю нужно изучить глубже.",
+          nicknames: "Никнеймы программистов",
+          nicknamesDescription:
+            "Возможность знакомиться и общаться с программистами по никнейму.",
+          channels: "Каналы Frontend",
+          channelsDescription:
+            "Полезные каналы из Telegram, Instagram, YouTube и Facebook.",
+          youtubeSearch: "Поиск элементов на YouTube",
+          youtubeSearchDescription:
+            "Поиск видео и объяснений по конкретным элементам и темам Frontend.",
+        },
+
+        finalTitle:
+          "От одного направления Frontend до полноценной экосистемы программирования",
+        finalDescription:
+          "Ё-Барномасоз начался с Ё-Фронтенд, но конечная цель — создать платформу, на которой учащиеся смогут изучать несколько направлений программирования в одном месте и развивать свои навыки с помощью практики.",
+      },
+
+      channels: {
+        title: "Обучающие каналы",
+        description:
+          "Полезные каналы для изучения Frontend с разных платформ.",
+        technology: "Технология",
+        loading: "Каналы загружаются...",
+        notFound: "Канал не найден",
+        emptyDescription:
+          "Для этой технологии и платформы пока нет доступных каналов.",
+        viewChannel: "Открыть канал",
+
+        platforms: {
+          allChannels: "Все каналы",
+          youtube: "YouTube",
+          telegram: "Telegram",
+          instagram: "Instagram",
+          facebook: "Facebook",
+        },
+      },
+
+      chatbot: {
+        welcome:
+          "Здравствуйте! Я **Ё-Aql**.\n\nЗадайте вопрос об HTML, CSS, JavaScript, React, Tailwind, Python, C#, C++ или других темах программирования.",
+        subtitle: "Интеллектуальный помощник программиста",
+        forLearning: "Для обучения",
+        greetingTitle: "Чем я могу помочь?",
+        greetingDescription:
+          "Напишите свой вопрос о программировании, и Ё-Aql постарается вам помочь.",
+        placeholder: "Напишите свой вопрос...",
+        send: "Отправить",
+        error:
+          "Произошла ошибка при подключении к Ё-Aql. Проверьте сервер.",
+        disclaimer:
+          "Ё-Aql иногда может ошибаться. Проверяйте важную информацию.",
+      },
       header: {
         home: "Главная",
         lessons: "Уроки",
@@ -847,6 +1173,171 @@ const resources = {
         ru: "Russian",
         en: "English",
       },
+      aboutPlatform: {
+        badge: "About Ё-Барномасоз",
+        subtitle:
+          "A unified platform for learning, practice, and programmer development",
+        introduction:
+          "The name Ё-Барномасоз has two meanings: Ё is a shortened form of the word 'assistant', while 'барномасоз' means a person who creates programs. Therefore, Ё-Барномасоз means 'programmer's assistant'.",
+        directionsCount: "5 programming directions",
+        accessCount: "4 access formats",
+        learningAndPractice: "Learning + Practice",
+
+        reasonTitle: "Why the platform was created",
+        reasonFirst:
+          "1. Ё-Барномасоз is designed to make programming easier, clearer, and more practical for beginners. Many learners only watch videos but do not have enough opportunities to test their knowledge, solve problems, and see the results of their work.",
+        reasonSecond:
+          "2. Ё-Барномасоз is designed to make all learning materials available to users in one environment.",
+        reasonThird:
+          "The platform aims to provide lessons, tests, practical tasks, design templates, channels, AI assistance, and useful resources so users can move from learning to practice.",
+
+        goals: {
+          simpleLearning: "Simple, step-by-step learning",
+          knowledgeTesting: "Knowledge assessment",
+          practicalTasks: "Practical assignments",
+          progressAndXp: "Progress and XP rewards",
+        },
+
+        creatorTitle: "Platform creator",
+        creatorDescription:
+          "Ё-Барномасоз was developed by Ҳакимов Муҳаммад as an educational and technology project. The creator's goal is to build a unified environment for learning programming, developing practical skills, and accessing learning materials.",
+        mainIdeaTitle: "Main idea",
+        mainIdea:
+          "Learning should be more than reading lessons. It should lead to writing code, solving problems, and building real projects.",
+
+        structureLabel: "Platform structure",
+        structureTitle: "Ё-Барномасоз consists of 5 parts",
+        structureDescription:
+          "Each part works as a separate assistant for its programming direction.",
+
+        status: {
+          built: "Developed",
+          planned: "Planned",
+        },
+
+        parts: {
+          frontend: "Ё-Frontend",
+          frontendTitle: "Frontend Assistant",
+          frontendDescription:
+            "The main current part of the platform for learning how to build interfaces and websites.",
+
+          backend: "Ё-Backend",
+          backendTitle: "Backend Assistant",
+          backendDescription:
+            "A future part of the platform for learning servers, APIs, databases, and application logic.",
+
+          python: "Ё-Python",
+          pythonTitle: "Python Assistant",
+          pythonDescription:
+            "A future part for learning Python, algorithms, automation, and software development.",
+
+          csharp: "Ё-C#",
+          csharpTitle: "C# Assistant",
+          csharpDescription:
+            "A future part for learning C#, .NET, and building modern applications.",
+
+          cpp: "Ё-C++",
+          cppTitle: "C++ Assistant",
+          cppDescription:
+            "A future part for learning algorithms, data structures, and low-level programming.",
+        },
+
+        currentStatusLabel: "Current status",
+        currentStatusTitle: "Ё-Frontend has been developed",
+        currentStatusDescription:
+          "The Ё-Frontend section was developed in the first stage. It helps users learn HTML, CSS, Tailwind, JavaScript, and React.",
+        completedParts: "Developed parts",
+
+        accessLabel: "Access",
+        accessTitle: "The platform will be available in 4 formats",
+
+        access: {
+          telegram: "Telegram Bot",
+          telegramDescription: "Learning and receiving tasks through a bot.",
+          web: "Web Platform",
+          webDescription:
+            "A web version with a complete and modern interface.",
+          desktop: "Desktop",
+          desktopDescription:
+            "A computer version for Windows and other operating systems.",
+          mobile: "Mobile",
+          mobileDescription: "A mobile version for learning from a phone.",
+        },
+
+        functionsLabel: "Main features",
+        functionsTitle: "Ё-Frontend includes several features",
+        functionsDescription:
+          "All features are designed to help users gain knowledge and apply it in practice.",
+
+        functions: {
+          lessons: "Lessons",
+          lessonsDescription:
+            "Step-by-step lessons for learning Frontend technologies.",
+          tests: "Tests",
+          testsDescription:
+            "Questions for checking knowledge and earning XP.",
+          tasks: "Tasks",
+          tasksDescription:
+            "Practical assignments for writing code and strengthening knowledge.",
+          figma: "Design templates",
+          figmaDescription:
+            "Figma designs for turning layouts into HTML, CSS, and React.",
+          lectures: "Additional lectures",
+          lecturesDescription:
+            "Extra learning materials for topics users need to study in more depth.",
+          nicknames: "Programmer nicknames",
+          nicknamesDescription:
+            "An opportunity to connect and communicate with programmers using nicknames.",
+          channels: "Frontend channels",
+          channelsDescription:
+            "Useful channels from Telegram, Instagram, YouTube, and Facebook.",
+          youtubeSearch: "YouTube element search",
+          youtubeSearchDescription:
+            "Find videos and explanations about specific Frontend elements and topics.",
+        },
+
+        finalTitle:
+          "From one Frontend section to a complete programming ecosystem",
+        finalDescription:
+          "Ё-Барномасоз started with Ё-Frontend, but its ultimate goal is to create a platform where learners can study multiple programming directions in one place and develop their skills through practice.",
+      },
+
+      channels: {
+        title: "Learning channels",
+        description:
+          "Useful channels for learning Frontend from different platforms.",
+        technology: "Technology",
+        loading: "Loading channels...",
+        notFound: "No channel found",
+        emptyDescription:
+          "There are currently no channels available for this technology and platform.",
+        viewChannel: "View channel",
+
+        platforms: {
+          allChannels: "All channels",
+          youtube: "YouTube",
+          telegram: "Telegram",
+          instagram: "Instagram",
+          facebook: "Facebook",
+        },
+      },
+
+      chatbot: {
+        welcome:
+          "Hello! I am **Ё-Aql**.\n\nAsk me anything about HTML, CSS, JavaScript, React, Tailwind, Python, C#, C++, or other programming topics.",
+        subtitle: "Intelligent programming assistant",
+        forLearning: "For learning",
+        greetingTitle: "How can I help you?",
+        greetingDescription:
+          "Write your programming question, and Ё-Aql will try to help you.",
+        placeholder: "Write your question...",
+        send: "Send",
+        error:
+          "An error occurred while connecting to Ё-Aql. Please check the server.",
+        disclaimer:
+          "Ё-Aql can sometimes make mistakes. Verify important information.",
+      },
+    },
 
       header: {
         home: "Home",
@@ -1255,7 +1746,6 @@ const resources = {
         empty: "No mistakes have been saved yet.",
         yourAnswer: "Your answer:",
         correctAnswer: "Correct answer:",
-      },
     },
   },
 };
