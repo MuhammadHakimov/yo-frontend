@@ -101,12 +101,14 @@ const resources = {
       },
 
       historyHeader: {
-        title: "Таърих",
-        description: "Бо таърих ва дастовардҳои ҷаҳони мо шинос шавед.",
-        people: "Шахсиятҳо",
+        history: "Таърих",
+        programmers: "Барномасозон",
         tajikistan: "Тоҷикистон",
         facts: "Далелҳо",
         architecture: "Меъморӣ",
+        title: "Таърих",
+        description: "Бо таърих ва дастовардҳои ҷаҳони мо шинос шавед.",
+        people: "Шахсиятҳо",
       },
 
       levelTest: {
@@ -148,6 +150,10 @@ const resources = {
       chatbot: {
         title: "Ё-Aql",
         subtitle: "Ёрдамчии зеҳни сунъии шумо",
+        purpose: "Ёрдамчии зеҳнӣ барои омӯзиш ва ҳалли саволҳои шумо.",
+        welcomeTitle: "Ба Ё-Aql хуш омадед!",
+        welcomeDescription: "Ман омодаам ба шумо дар омӯзиши барномасозӣ ва технологияҳои муосир кӯмак расонам.",
+        initialMessage: "Салом! Ман Ё-Aql ҳастам. Саволи худро нависед, ман бо камоли майл кӯмак мекунам.",
         greeting: "Салом! Ман Ё-Aql ҳастам. Чӣ гуна метавонам ба шумо кӯмак кунам?",
         placeholder: "Паёми худро нависед...",
         send: "Фиристодан",
@@ -168,7 +174,7 @@ const resources = {
       },
 
       footer: {
-        description: "Ё-Барномасоз — платформаи омӯзиши барномасозӣ ва технологияҳои муосир.",
+        description: "Ё-Барномасоз — платформаи рақамии омӯзиши барномасозӣ ва технологияҳои муосир.",
         navigation: "Пайвандҳо",
         home: "Асосӣ",
         lessons: "Дарсҳо",
@@ -192,6 +198,36 @@ const resources = {
         tests: "Санҷиши дониш",
         tasks: "Масъалаҳои амалӣ",
         progress: "Назорати пешрафт",
+
+        hero: {
+          badge: "Платформаи омӯзишӣ",
+          subtitle: "Омӯзиши барномасозӣ барои ҳама",
+          description: "Ё-Барномасоз платформаи рақамӣ барои омӯзиши барномасозӣ, технологияҳои муосири IT ва малакаҳои рақамӣ мебошад.",
+          directions: "Самтҳои омӯзиш",
+          accessTypes: "Дастрасӣ ба маводи омӯзишӣ",
+          learningPractice: "Омӯзиш ва амалия",
+        },
+
+        purpose: {
+          title: "Ҳадафи платформа",
+          paragraph1: "Ҳадафи Ё-Барномасоз фароҳам овардани муҳити ягона ва қулай барои омӯзиши барномасозӣ мебошад.",
+          paragraph2: "Истифодабарандагон метавонанд назария омӯзанд, тест супоранд ва масъалаҳои амалиро иҷро кунанд.",
+          paragraph3: "Мо мехоҳем омӯзиши технологияҳои муосирро барои ҳар як хоҳишманд дастрас гардонем.",
+        },
+
+        benefits: {
+          simple: "Омӯзиши осон ва фаҳмо",
+          check: "Санҷиши дониши гирифташуда",
+          practice: "Иҷрои масъалаҳои амалӣ",
+          progress: "Назорат ва рушди пешрафт",
+        },
+
+        creator: {
+          title: "Муаллифи лоиҳа",
+          description: "Лоиҳаи Ё-Барномасоз аз ҷониби Ҳакимов Муҳаммад таҳия шудааст.",
+          ideaLabel: "Ғояи асосӣ",
+          idea: "Таъсис додани платформаи муосири омӯзишӣ, ки ба ҷавонон барои аз худ кардани барномасозӣ ва технологияҳои рақамӣ кӯмак мекунад.",
+        },
       },
 
       channels: {
@@ -201,6 +237,10 @@ const resources = {
         youtube: "Канали YouTube",
         join: "Ҳамроҳ шудан",
         subscribe: "Обуна шудан",
+
+        filters: {
+          technology: "Технология",
+        },
       },
 
       futurePlans: {
@@ -391,7 +431,7 @@ const resources = {
         },
         cta: {
           title: "Омӯзишро имрӯз оғоз кунед",
-          description: "Қадамҳои аввалини худро ба ҷаҳони барномасозӣ гузоред.",
+          description: "Қадамҳои аввалини худро ба сӯи ҷаҳони барномасозӣ гузоред.",
           button: "Оғози омӯзиш",
         },
       },
@@ -507,12 +547,14 @@ const resources = {
       },
 
       historyHeader: {
-        title: "История",
-        description: "Познакомьтесь с историей и достижениями нашего мира.",
-        people: "Личности",
+        history: "История",
+        programmers: "Программисты",
         tajikistan: "Таджикистан",
         facts: "Факты",
         architecture: "Архитектура",
+        title: "История",
+        description: "Познакомьтесь с историей и достижениями нашего мира.",
+        people: "Личности",
       },
 
       levelTest: {
@@ -554,6 +596,10 @@ const resources = {
       chatbot: {
         title: "Ё-Aql",
         subtitle: "Ваш помощник на основе искусственного интеллекта",
+        purpose: "Интеллектуальный помощник для обучения и ответов на ваши вопросы.",
+        welcomeTitle: "Добро пожаловать в Ё-Aql!",
+        welcomeDescription: "Я готов помочь вам в изучении программирования и современных технологий.",
+        initialMessage: "Здравствуйте! Я Ё-Aql. Напишите свой вопрос, и я с удовольствием помогу.",
         greeting: "Здравствуйте! Я Ё-Aql. Чем могу вам помочь?",
         placeholder: "Введите сообщение...",
         send: "Отправить",
@@ -598,6 +644,36 @@ const resources = {
         tests: "Проверка знаний",
         tasks: "Практические задачи",
         progress: "Отслеживание прогресса",
+
+        hero: {
+          badge: "Образовательная платформа",
+          subtitle: "Изучение программирования для каждого",
+          description: "Ё-Барномасоз — цифровая платформа для изучения программирования, современных IT-технологий и цифровых навыков.",
+          directions: "Направления обучения",
+          accessTypes: "Доступ к учебным материалам",
+          learningPractice: "Обучение и практика",
+        },
+
+        purpose: {
+          title: "Цель платформы",
+          paragraph1: "Цель Ё-Барномасоз — создать единую и удобную среду для изучения программирования.",
+          paragraph2: "Пользователи могут изучать теорию, проходить тесты и выполнять практические задания.",
+          paragraph3: "Мы стремимся сделать изучение современных технологий доступным для каждого желающего.",
+        },
+
+        benefits: {
+          simple: "Простое и понятное обучение",
+          check: "Проверка полученных знаний",
+          practice: "Выполнение практических задач",
+          progress: "Отслеживание и развитие прогресса",
+        },
+
+        creator: {
+          title: "Автор проекта",
+          description: "Проект Ё-Барномасоз разработан Ҳакимовым Муҳаммадом.",
+          ideaLabel: "Основная идея",
+          idea: "Создание современной образовательной платформы, которая поможет молодёжи освоить программирование и цифровые технологии.",
+        },
       },
 
       channels: {
@@ -607,6 +683,10 @@ const resources = {
         youtube: "Канал YouTube",
         join: "Присоединиться",
         subscribe: "Подписаться",
+
+        filters: {
+          technology: "Технология",
+        },
       },
 
       futurePlans: {
@@ -913,12 +993,14 @@ const resources = {
       },
 
       historyHeader: {
-        title: "History",
-        description: "Explore the history and achievements of our world.",
-        people: "People",
+        history: "History",
+        programmers: "Programmers",
         tajikistan: "Tajikistan",
         facts: "Facts",
         architecture: "Architecture",
+        title: "History",
+        description: "Explore the history and achievements of our world.",
+        people: "People",
       },
 
       levelTest: {
@@ -960,6 +1042,10 @@ const resources = {
       chatbot: {
         title: "Ё-Aql",
         subtitle: "Your AI assistant",
+        purpose: "An intelligent assistant for learning and answering your questions.",
+        welcomeTitle: "Welcome to Ё-Aql!",
+        welcomeDescription: "I am ready to help you learn programming and modern technologies.",
+        initialMessage: "Hello! I am Ё-Aql. Send me your question, and I will be happy to help.",
         greeting: "Hello! I am Ё-Aql. How can I help you?",
         placeholder: "Type your message...",
         send: "Send",
@@ -1004,6 +1090,36 @@ const resources = {
         tests: "Knowledge assessment",
         tasks: "Practical tasks",
         progress: "Progress tracking",
+
+        hero: {
+          badge: "Educational Platform",
+          subtitle: "Learn programming for everyone",
+          description: "Ё-Барномасоз is a digital platform for learning programming, modern IT technologies, and digital skills.",
+          directions: "Learning Tracks",
+          accessTypes: "Access to Learning Materials",
+          learningPractice: "Learning and Practice",
+        },
+
+        purpose: {
+          title: "Platform Purpose",
+          paragraph1: "The purpose of Ё-Барномасоз is to provide a unified and convenient environment for learning programming.",
+          paragraph2: "Users can study theory, take tests, and complete practical tasks.",
+          paragraph3: "We aim to make learning modern technologies accessible to everyone.",
+        },
+
+        benefits: {
+          simple: "Simple and easy-to-understand learning",
+          check: "Knowledge assessment",
+          practice: "Practical exercises",
+          progress: "Progress tracking and development",
+        },
+
+        creator: {
+          title: "Project Author",
+          description: "The Ё-Барномасоз project was developed by Ҳакимов Муҳаммад.",
+          ideaLabel: "Main Idea",
+          idea: "To create a modern educational platform that helps young people learn programming and digital technologies.",
+        },
       },
 
       channels: {
@@ -1013,6 +1129,10 @@ const resources = {
         youtube: "YouTube Channel",
         join: "Join",
         subscribe: "Subscribe",
+
+        filters: {
+          technology: "Technology",
+        },
       },
 
       futurePlans: {
