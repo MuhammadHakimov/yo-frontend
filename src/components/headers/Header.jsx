@@ -1,7 +1,13 @@
 
 import { Link, useLocation } from "react-router-dom";
 import { useSelector } from "react-redux";
-import { User, UserLock, Menu, X, ChevronDown } from "lucide-react";
+import {
+  User,
+  UserLock,
+  Menu,
+  X,
+  ChevronDown,
+} from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 import { useTranslation } from "react-i18next";
 import LOP from "../../assets/LOP.png";
@@ -10,7 +16,7 @@ import LanguageSwitcher from "../../components/LanguageSwitcher";
 function Header() {
   const user = useSelector((state) => state.registr.login);
   const location = useLocation();
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
 
   const [menuOpen, setMenuOpen] = useState(false);
   const [moreOpen, setMoreOpen] = useState(false);
@@ -41,33 +47,68 @@ function Header() {
   }, []);
 
   useEffect(() => {
-    setMoreOpen(false);
+    closeMenu();
   }, [location.pathname]);
 
+  const mainLinks = [
+    { key: "home", path: "/" },
+    { key: "lessons", path: "/lessons" },
+    { key: "guides", path: "/guides" },
+    { key: "tests", path: "/tests" },
+    { key: "tasks", path: "/tasks" },
+  ];
+
   const moreLinks = [
-    { name: t("header.figma"), path: "/figma" },
-    { name: t("header.channels"), path: "/channels" },
-    { name: t("header.history"), path: "/history" },
-    { name: t("header.possibilities"), path: "/posibles" },
-    { name: t("header.architecture"), path: "/architecture" },
-    { name: t("header.future"), path: "/future" },
-    { name: t("header.about"), path: "/about" },
+    { key: "figma", path: "/figma" },
+    { key: "channels", path: "/channels" },
+    { key: "history", path: "/history" },
+    { key: "possibilities", path: "/posibles" },
+    { key: "architecture", path: "/architecture" },
+    { key: "future", path: "/future" },
+    { key: "about", path: "/about" },
   ];
 
   const isMoreActive = moreLinks.some(
-    (link) => location.pathname === link.path,
+    (link) => location.pathname === link.path
   );
 
-  const mainLinks = [
-    { name: t("header.home"), path: "/" },
-    { name: t("header.lessons"), path: "/lessons" },
-    { name: t("header.guides"), path: "/guides" },
-    { name: t("header.tests"), path: "/tests" },
-    { name: t("header.tasks"), path: "/tasks" },
-  ];
+  const renderMainLinks = () =>
+    mainLinks.map((link) => (
+      <Link
+        key={link.path}
+        to={link.path}
+        onClick={closeMenu}
+        className={`text-sm font-medium transition ${
+          location.pathname === link.path
+            ? "text-blue-600"
+            : "text-slate-600 hover:text-blue-600"
+        }`}
+      >
+        {t(`header.${link.key}`)}
+      </Link>
+    ));
+
+  const renderMoreLinks = () =>
+    moreLinks.map((link) => (
+      <Link
+        key={link.path}
+        to={link.path}
+        onClick={closeMenu}
+        className={`block rounded-xl px-4 py-3 text-sm font-medium transition ${
+          location.pathname === link.path
+            ? "bg-blue-50 text-blue-600"
+            : "text-slate-700 hover:bg-slate-50 hover:text-blue-600"
+        }`}
+      >
+        {t(`header.${link.key}`)}
+      </Link>
+    ));
 
   return (
-    <header className="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur-md">
+    <header
+      key={i18n.language}
+      className="sticky top-0 z-50 border-b border-slate-200 bg-white/95 backdrop-blur-md"
+    >
       <div className="mx-auto flex min-h-16 w-[94%] max-w-7xl items-center justify-between gap-3 sm:min-h-20">
         <Link
           to="/"
@@ -88,19 +129,7 @@ function Header() {
         </Link>
 
         <nav className="hidden items-center gap-5 lg:flex xl:gap-7">
-          {mainLinks.map((link) => (
-            <Link
-              key={link.path}
-              to={link.path}
-              className={`text-sm font-medium transition ${
-                location.pathname === link.path
-                  ? "text-blue-600"
-                  : "text-slate-600 hover:text-blue-600"
-              }`}
-            >
-              {link.name}
-            </Link>
-          ))}
+          {renderMainLinks()}
 
           <div ref={moreRef} className="relative">
             <button
@@ -113,6 +142,7 @@ function Header() {
               }`}
             >
               {t("header.more")}
+
               <ChevronDown
                 size={17}
                 className={`transition-transform ${
@@ -123,20 +153,7 @@ function Header() {
 
             {moreOpen && (
               <div className="absolute right-0 top-full z-50 mt-3 w-56 overflow-hidden rounded-2xl border border-slate-200 bg-white p-2 shadow-xl">
-                {moreLinks.map((link) => (
-                  <Link
-                    key={link.path}
-                    to={link.path}
-                    onClick={() => setMoreOpen(false)}
-                    className={`block rounded-xl px-4 py-3 text-sm font-medium transition ${
-                      location.pathname === link.path
-                        ? "bg-blue-50 text-blue-600"
-                        : "text-slate-700 hover:bg-slate-50 hover:text-blue-600"
-                    }`}
-                  >
-                    {link.name}
-                  </Link>
-                ))}
+                {renderMoreLinks()}
               </div>
             )}
           </div>
@@ -172,6 +189,7 @@ function Header() {
           </Link>
 
           <button
+            type="button"
             onClick={() => {
               setMenuOpen((prev) => !prev);
               setMoreOpen(false);
@@ -198,7 +216,7 @@ function Header() {
                     : "text-slate-700 hover:bg-blue-50 hover:text-blue-600"
                 }`}
               >
-                {link.name}
+                {t(`header.${link.key}`)}
               </Link>
             ))}
 
@@ -212,6 +230,7 @@ function Header() {
               }`}
             >
               <span>{t("header.more")}</span>
+
               <ChevronDown
                 size={18}
                 className={`transition-transform ${
@@ -233,7 +252,7 @@ function Header() {
                         : "text-slate-600 hover:bg-blue-50 hover:text-blue-600"
                     }`}
                   >
-                    {link.name}
+                    {t(`header.${link.key}`)}
                   </Link>
                 ))}
               </div>

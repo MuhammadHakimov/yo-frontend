@@ -296,11 +296,17 @@ const savedLanguage = localStorage.getItem("language") || "tj";
 
 i18n.use(initReactI18next).init({
   resources,
-  lng: savedLanguage,
+  lng: ["tj", "ru", "en"].includes(savedLanguage)
+    ? savedLanguage
+    : "tj",
   fallbackLng: "tj",
   supportedLngs: ["tj", "ru", "en"],
+  load: "languageOnly",
   interpolation: {
     escapeValue: false,
+  },
+  react: {
+    useSuspense: false,
   },
 });
 
