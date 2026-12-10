@@ -1,6 +1,6 @@
-
 import { useState } from "react";
 import { Link } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 import {
   BookOpen,
   Code2,
@@ -19,154 +19,142 @@ import {
   Monitor,
   Smartphone,
   CircleHelp,
-  Play,
   Rocket,
-  LockKeyhole,
 } from "lucide-react";
 
-const tracks = [
-  {
-    name: "Ё-Frontend",
-    description: "Омӯзиши сохтани намуди зоҳирии вебсайтҳо ва интерфейсҳои корбар.",
-    technologies: "HTML, CSS, Tailwind, JavaScript, React",
-    icon: Monitor,
-    available: true,
-  },
-  {
-    name: "Ё-Backend",
-    description: "Омӯзиши сервер, API, пойгоҳи додаҳо ва мантиқи дохилии барномаҳо.",
-    technologies: "Node.js, Express, PostgreSQL",
-    icon: Layers,
-    available: false,
-  },
-  {
-    name: "Ё-Python",
-    description: "Омӯзиши забони Python ва истифодаи он барои сохтани барномаҳо.",
-    technologies: "Python",
-    icon: Code2,
-    available: false,
-  },
-  {
-    name: "Ё-C++",
-    description: "Омӯзиши асосҳои барномасозӣ ва ҳалли масъалаҳо бо C++.",
-    technologies: "C++",
-    icon: Code2,
-    available: false,
-  },
-  {
-    name: "Ё-C#",
-    description: "Омӯзиши барномасозӣ бо забони C#.",
-    technologies: "C#",
-    icon: Code2,
-    available: false,
-  },
-];
-
-const steps = [
-  {
-    number: "01",
-    title: "Самти омӯзишро интихоб кун",
-    description:
-      "Самти барномасозиро интихоб намо. Ҳар самт барои омӯзиши технологияҳои муайян пешбинӣ шудааст.",
-    icon: Target,
-  },
-  {
-    number: "02",
-    title: "Дарсҳоро омӯз",
-    description:
-      "Мавзӯъҳоро пайдарпай омӯз. Аз асосҳо оғоз карда, тадриҷан ба мавзӯъҳои мураккабтар гузар.",
-    icon: BookOpen,
-  },
-  {
-    number: "03",
-    title: "Донишатро санҷ",
-    description:
-      "Тестҳоро иҷро намо, ба саволҳо ҷавоб деҳ ва фаҳмиши худро мустаҳкам кун.",
-    icon: CheckCircle2,
-  },
-  {
-    number: "04",
-    title: "Супоришҳоро иҷро кун",
-    description:
-      "Дониши назариявиро дар амал истифода бар ва малакаи барномасозии худро инкишоф деҳ.",
-    icon: Code2,
-  },
-  {
-    number: "05",
-    title: "XP ҷамъ кун ва пешравӣ намо",
-    description:
-      "Барои фаъолияти омӯзишӣ холҳои XP гир, сатҳи худро баланд бардор ва натиҷаҳоятро пайгирӣ кун.",
-    icon: Trophy,
-  },
-];
-
-const features = [
-  {
-    icon: BookOpen,
-    title: "Дарсҳои омӯзишӣ",
-    description: "Маводҳои омӯзишӣ барои аз худ кардани технологияҳо.",
-  },
-  {
-    icon: CheckCircle2,
-    title: "Тестҳо",
-    description: "Санҷиши дониш ва муайян кардани сатҳи фаҳмиш.",
-  },
-  {
-    icon: Code2,
-    title: "Супоришҳои амалӣ",
-    description: "Мустаҳкам кардани дониш тавассути иҷрои супоришҳо.",
-  },
-  {
-    icon: Trophy,
-    title: "XP ва сатҳҳо",
-    description: "Пайгирии пешравӣ ва баланд бардоштани сатҳи омӯзиш.",
-  },
-  {
-    icon: BrainCircuit,
-    title: "Ё-Aql",
-    description: "Ёрдамчии зеҳни сунъӣ барои саволҳо ва кӯмак дар омӯзиш.",
-  },
-  {
-    icon: UserRound,
-    title: "Профили шахсӣ",
-    description: "Дидани маълумот ва натиҷаҳои омӯзиши худ.",
-  },
-];
-
-const faqs = [
-  {
-    question: "Ё-FullStack чист?",
-    answer:
-      "Ё-FullStack платформаи омӯзиши барномасозӣ мебошад, ки ба корбарон барои аз худ кардани технологияҳои гуногун тавассути дарсҳо, тестҳо ва супоришҳои амалӣ кӯмак мекунад.",
-  },
-  {
-    question: "Оё барои истифодаи платформа таҷрибаи барномасозӣ лозим аст?",
-    answer:
-      "Не. Омӯзиш метавонад аз асосҳо оғоз шавад. Муҳим он аст, ки дарсҳоро пайдарпай омӯзед ва супоришҳоро иҷро кунед.",
-  },
-  {
-    question: "XP чист?",
-    answer:
-      "XP холҳои таҷриба мебошанд. Корбар тавассути фаъолияти омӯзишӣ XP ҷамъ мекунад ва метавонад сатҳи худро баланд бардорад.",
-  },
-  {
-    question: "Ё-Aql барои чӣ лозим аст?",
-    answer:
-      "Ё-Aql ёрдамчии зеҳни сунъӣ мебошад. Шумо метавонед аз он барои фаҳмидани мавзӯъҳо, гирифтани шарҳ ва роҳнамоӣ дар омӯзиш истифода баред.",
-  },
-  {
-    question: "Оё метавонам аз телефон истифода барам?",
-    answer:
-      "Бале. Саҳифаҳои платформа барои экранҳои телефон, планшет ва компютер мутобиқ карда мешаванд.",
-  },
-];
-
 export default function Guide() {
+  const { t } = useTranslation();
   const [openFaq, setOpenFaq] = useState(0);
+
+  const tracks = [
+    {
+      name: "Ё-Frontend",
+      description: t("guide.tracks.frontend"),
+      technologies: "HTML, CSS, Tailwind, JavaScript, React",
+      icon: Monitor,
+      available: true,
+    },
+    {
+      name: "Ё-Backend",
+      description: t("guide.tracks.backend"),
+      technologies: "Node.js, Express, PostgreSQL",
+      icon: Layers,
+      available: false,
+    },
+    {
+      name: "Ё-Python",
+      description: t("guide.tracks.python"),
+      technologies: "Python",
+      icon: Code2,
+      available: false,
+    },
+    {
+      name: "Ё-C++",
+      description: t("guide.tracks.cpp"),
+      technologies: "C++",
+      icon: Code2,
+      available: false,
+    },
+    {
+      name: "Ё-C#",
+      description: t("guide.tracks.csharp"),
+      technologies: "C#",
+      icon: Code2,
+      available: false,
+    },
+  ];
+
+  const steps = [
+    {
+      number: "01",
+      title: t("guide.steps.choose.title"),
+      description: t("guide.steps.choose.description"),
+      icon: Target,
+    },
+    {
+      number: "02",
+      title: t("guide.steps.lessons.title"),
+      description: t("guide.steps.lessons.description"),
+      icon: BookOpen,
+    },
+    {
+      number: "03",
+      title: t("guide.steps.tests.title"),
+      description: t("guide.steps.tests.description"),
+      icon: CheckCircle2,
+    },
+    {
+      number: "04",
+      title: t("guide.steps.tasks.title"),
+      description: t("guide.steps.tasks.description"),
+      icon: Code2,
+    },
+    {
+      number: "05",
+      title: t("guide.steps.xp.title"),
+      description: t("guide.steps.xp.description"),
+      icon: Trophy,
+    },
+  ];
+
+  const features = [
+    {
+      icon: BookOpen,
+      title: t("guide.features.lessons.title"),
+      description: t("guide.features.lessons.description"),
+    },
+    {
+      icon: CheckCircle2,
+      title: t("guide.features.tests.title"),
+      description: t("guide.features.tests.description"),
+    },
+    {
+      icon: Code2,
+      title: t("guide.features.tasks.title"),
+      description: t("guide.features.tasks.description"),
+    },
+    {
+      icon: Trophy,
+      title: t("guide.features.xp.title"),
+      description: t("guide.features.xp.description"),
+    },
+    {
+      icon: BrainCircuit,
+      title: "Ё-Aql",
+      description: t("guide.features.ai.description"),
+    },
+    {
+      icon: UserRound,
+      title: t("guide.features.profile.title"),
+      description: t("guide.features.profile.description"),
+    },
+  ];
+
+  const faqs = [
+    {
+      question: t("guide.faq.platform.question"),
+      answer: t("guide.faq.platform.answer"),
+    },
+    {
+      question: t("guide.faq.experience.question"),
+      answer: t("guide.faq.experience.answer"),
+    },
+    {
+      question: t("guide.faq.xp.question"),
+      answer: t("guide.faq.xp.answer"),
+    },
+    {
+      question: t("guide.faq.ai.question"),
+      answer: t("guide.faq.ai.answer"),
+    },
+    {
+      question: t("guide.faq.phone.question"),
+      answer: t("guide.faq.phone.answer"),
+    },
+  ];
 
   return (
     <main className="min-h-screen bg-slate-50 text-slate-800">
-      {/* Hero */}
       <section className="relative overflow-hidden border-b border-slate-200 bg-white">
         <div className="pointer-events-none absolute -right-24 -top-28 h-80 w-80 rounded-full bg-indigo-100/70 blur-3xl" />
         <div className="pointer-events-none absolute -bottom-32 -left-20 h-72 w-72 rounded-full bg-blue-100/60 blur-3xl" />
@@ -175,18 +163,18 @@ export default function Guide() {
           <div className="max-w-3xl">
             <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-indigo-100 bg-indigo-50 px-4 py-2 text-sm font-medium text-indigo-700">
               <Sparkles size={16} />
-              Хуш омадед ба Ё-FullStack
+              {t("guide.hero.badge")}
             </div>
 
             <h1 className="text-3xl font-extrabold leading-tight tracking-tight text-slate-900 sm:text-4xl lg:text-5xl">
-              Роҳи омӯзиши худро
-              <span className="block text-indigo-600">аз ҳамин ҷо оғоз кун!</span>
+              {t("guide.hero.title")}
+              <span className="block text-indigo-600">
+                {t("guide.hero.highlight")}
+              </span>
             </h1>
 
             <p className="mt-5 max-w-2xl text-base leading-7 text-slate-600 sm:text-lg">
-              Ин роҳнамо ба ту кӯмак мекунад, ки бо имкониятҳои платформа
-              шинос шавӣ, самти омӯзишро интихоб кунӣ ва қадам ба қадам
-              барномасозиро омӯзӣ.
+              {t("guide.hero.description")}
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
@@ -194,7 +182,7 @@ export default function Guide() {
                 to="/lessons"
                 className="inline-flex items-center justify-center gap-2 rounded-xl bg-indigo-600 px-6 py-3.5 font-semibold text-white shadow-lg shadow-indigo-200 transition hover:bg-indigo-700"
               >
-                Оғози омӯзиш
+                {t("guide.hero.start")}
                 <ArrowRight size={19} />
               </Link>
 
@@ -202,7 +190,7 @@ export default function Guide() {
                 href="#how-it-works"
                 className="inline-flex items-center justify-center gap-2 rounded-xl border border-slate-200 bg-white px-6 py-3.5 font-semibold text-slate-700 transition hover:border-indigo-200 hover:bg-indigo-50"
               >
-                Чӣ тавр истифода бурдан?
+                {t("guide.hero.howToUse")}
                 <CircleHelp size={19} />
               </a>
             </div>
@@ -210,36 +198,31 @@ export default function Guide() {
             <div className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm text-slate-500">
               <span className="flex items-center gap-2">
                 <CheckCircle2 size={17} className="text-green-600" />
-                Омӯзиш қадам ба қадам
+                {t("guide.hero.stepByStep")}
               </span>
               <span className="flex items-center gap-2">
                 <Smartphone size={17} className="text-indigo-600" />
-                Барои телефон ва компютер
+                {t("guide.hero.devices")}
               </span>
             </div>
           </div>
         </div>
       </section>
 
-      {/* About */}
       <section className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
         <div className="grid gap-8 lg:grid-cols-2 lg:items-center">
           <div>
             <p className="mb-3 text-sm font-bold uppercase tracking-wider text-indigo-600">
-              Дар бораи платформа
+              {t("guide.about.label")}
             </p>
             <h2 className="text-2xl font-bold text-slate-900 sm:text-3xl">
-              Ё-FullStack чист?
+              {t("guide.about.title")}
             </h2>
             <p className="mt-5 leading-8 text-slate-600">
-              Ё-FullStack платформаи омӯзишии барномасозӣ мебошад. Ҳадафи он
-              фароҳам овардани муҳити фаҳмо ва дастрас барои омӯзиши
-              технологияҳои муосир аст.
+              {t("guide.about.description1")}
             </p>
             <p className="mt-3 leading-8 text-slate-600">
-              Дар платформа корбар метавонад самти омӯзишро интихоб кунад,
-              дарсҳоро омӯзад, донишашро тавассути тестҳо бисанҷад, супоришҳоро
-              иҷро намояд ва пешравии худро пайгирӣ кунад.
+              {t("guide.about.description2")}
             </p>
           </div>
 
@@ -248,14 +231,18 @@ export default function Guide() {
               <GraduationCap size={29} />
             </div>
             <h3 className="mt-5 text-xl font-bold text-slate-900">
-              Омӯзиш. Амал. Пешравӣ.
+              {t("guide.about.cardTitle")}
             </h3>
             <p className="mt-3 leading-7 text-slate-600">
-              Ҳар қадам туро ба дониши нав наздик мекунад. Аз сатҳи ибтидоӣ
-              оғоз намо ва бо таҷриба малакаҳои худро инкишоф деҳ.
+              {t("guide.about.cardDescription")}
             </p>
             <div className="mt-6 flex flex-wrap gap-2">
-              {["Омӯзиш", "Машқ", "Санҷиш", "Пешравӣ"].map((item) => (
+              {[
+                t("guide.about.tags.learning"),
+                t("guide.about.tags.practice"),
+                t("guide.about.tags.testing"),
+                t("guide.about.tags.progress"),
+              ].map((item) => (
                 <span
                   key={item}
                   className="rounded-lg border border-indigo-100 bg-white px-3 py-2 text-sm font-medium text-indigo-700"
@@ -268,20 +255,17 @@ export default function Guide() {
         </div>
       </section>
 
-      {/* Tracks */}
       <section id="tracks" className="border-y border-slate-200 bg-white">
         <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
           <div className="mb-8 max-w-2xl">
             <p className="mb-3 text-sm font-bold uppercase tracking-wider text-indigo-600">
-              Самтҳои омӯзиш
+              {t("guide.tracks.label")}
             </p>
             <h2 className="text-2xl font-bold text-slate-900 sm:text-3xl">
-              Самти худро интихоб намо
+              {t("guide.tracks.title")}
             </h2>
             <p className="mt-3 leading-7 text-slate-600">
-              Ё-FullStack барои омӯзиши якчанд самти барномасозӣ пешбинӣ
-              шудааст. Самтҳои ҳоло дастрас ва самтҳои дар нақша бударо дар
-              поён мебинӣ.
+              {t("guide.tracks.description")}
             </p>
           </div>
 
@@ -305,11 +289,11 @@ export default function Guide() {
 
                     {track.available ? (
                       <span className="rounded-full bg-green-100 px-3 py-1 text-xs font-semibold text-green-700">
-                        Дастрас
+                        {t("guide.tracks.available")}
                       </span>
                     ) : (
                       <span className="rounded-full bg-slate-200 px-3 py-1 text-xs font-semibold text-slate-600">
-                        Ба наздикӣ
+                        {t("guide.tracks.soon")}
                       </span>
                     )}
                   </div>
@@ -330,20 +314,19 @@ export default function Guide() {
         </div>
       </section>
 
-      {/* How it works */}
       <section
         id="how-it-works"
         className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8"
       >
         <div className="mb-10 max-w-2xl">
           <p className="mb-3 text-sm font-bold uppercase tracking-wider text-indigo-600">
-            Роҳнамои корбар
+            {t("guide.steps.label")}
           </p>
           <h2 className="text-2xl font-bold text-slate-900 sm:text-3xl">
-            Омӯзишро чӣ тавр оғоз кунӣ?
+            {t("guide.steps.title")}
           </h2>
           <p className="mt-3 leading-7 text-slate-600">
-            Барои истифодаи дурусти платформа ин панҷ қадамро иҷро намо.
+            {t("guide.steps.description")}
           </p>
         </div>
 
@@ -377,25 +360,24 @@ export default function Guide() {
         </div>
       </section>
 
-      {/* Features */}
       <section className="border-y border-slate-200 bg-white">
         <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
           <div className="mb-8">
             <p className="mb-3 text-sm font-bold uppercase tracking-wider text-indigo-600">
-              Имкониятҳо
+              {t("guide.features.label")}
             </p>
             <h2 className="text-2xl font-bold text-slate-900 sm:text-3xl">
-              Дар платформа чӣ ҳаст?
+              {t("guide.features.title")}
             </h2>
           </div>
 
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {features.map((feature) => {
+            {features.map((feature, index) => {
               const Icon = feature.icon;
 
               return (
                 <div
-                  key={feature.title}
+                  key={index}
                   className="flex gap-4 rounded-2xl border border-slate-200 p-5 transition hover:border-indigo-200 hover:bg-indigo-50/40"
                 >
                   <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-indigo-50 text-indigo-600">
@@ -416,7 +398,6 @@ export default function Guide() {
         </div>
       </section>
 
-      {/* XP */}
       <section className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
         <div className="overflow-hidden rounded-3xl bg-indigo-600 p-7 text-white sm:p-10">
           <div className="grid gap-8 md:grid-cols-2 md:items-center">
@@ -425,11 +406,10 @@ export default function Guide() {
                 <Trophy size={25} />
               </div>
               <h2 className="text-2xl font-bold sm:text-3xl">
-                Пешравии худро пайгирӣ кун!
+                {t("guide.xp.title")}
               </h2>
               <p className="mt-4 leading-7 text-indigo-100">
-                XP холҳои таҷриба мебошанд. Бо иҷрои фаъолиятҳои омӯзишӣ
-                пешравии худро нишон деҳ ва ба сатҳҳои нав бирас.
+                {t("guide.xp.description")}
               </p>
             </div>
 
@@ -441,18 +421,17 @@ export default function Guide() {
                     className="rounded-xl border border-white/15 bg-white/10 p-4"
                   >
                     <div className="text-xs text-indigo-100">
-                      Сатҳи {index + 1}
+                      {t("guide.xp.level", { number: index + 1 })}
                     </div>
                     <div className="mt-1 font-bold">{level}</div>
                   </div>
-                )
+                ),
               )}
             </div>
           </div>
         </div>
       </section>
 
-      {/* AI Assistant */}
       <section className="border-y border-slate-200 bg-white">
         <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
           <div className="grid gap-8 rounded-3xl border border-indigo-100 bg-indigo-50/60 p-6 sm:p-8 md:grid-cols-2 md:items-center">
@@ -461,22 +440,20 @@ export default function Guide() {
                 <Bot size={30} />
               </div>
               <p className="mt-5 text-sm font-bold uppercase tracking-wider text-indigo-600">
-                Ёрдамчии зеҳни сунъӣ
+                {t("guide.ai.label")}
               </p>
               <h2 className="mt-2 text-2xl font-bold text-slate-900 sm:text-3xl">
-                Бо Ё-Aql шинос шав!
+                {t("guide.ai.title")}
               </h2>
               <p className="mt-4 leading-7 text-slate-600">
-                Ё-Aql ёрдамчии зеҳни сунъии платформа мебошад. Ҳангоми
-                омӯзиш савол пайдо шуд? Мавзӯъро нафаҳмидӣ? Метавонӣ ба
-                Ё-Aql муроҷиат кунӣ ва шарҳу роҳнамоӣ гирӣ.
+                {t("guide.ai.description")}
               </p>
               <Link
                 to="/chatbot"
                 className="mt-6 inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-5 py-3 font-semibold text-white transition hover:bg-indigo-700"
               >
                 <Bot size={19} />
-                Ба Ё-Aql гузаштан
+                {t("guide.ai.button")}
                 <ArrowRight size={18} />
               </Link>
             </div>
@@ -489,16 +466,15 @@ export default function Guide() {
                 <div>
                   <div className="font-bold text-slate-900">Ё-Aql</div>
                   <div className="text-xs text-green-600">
-                    Ёрдамчии омӯзишӣ
+                    {t("guide.ai.assistant")}
                   </div>
                 </div>
               </div>
               <div className="mt-5 rounded-2xl rounded-tl-none bg-slate-100 p-4 text-sm leading-6 text-slate-700">
-                Салом! Ман Ё-Aql ҳастам. Дар омӯзиши барномасозӣ ба ту кӯмак
-                мекунам. Саволатро навис!
+                {t("guide.ai.greeting")}
               </div>
               <div className="mt-4 flex items-center gap-2 rounded-xl border border-slate-200 px-4 py-3 text-sm text-slate-400">
-                Саволи худро навис...
+                {t("guide.ai.placeholder")}
                 <Sparkles size={17} className="ml-auto text-indigo-500" />
               </div>
             </div>
@@ -506,14 +482,13 @@ export default function Guide() {
         </div>
       </section>
 
-      {/* FAQ */}
       <section className="mx-auto max-w-4xl px-4 py-14 sm:px-6 lg:px-8">
         <div className="mb-8 text-center">
           <p className="mb-3 text-sm font-bold uppercase tracking-wider text-indigo-600">
-            Саволҳои маъмул
+            {t("guide.faq.label")}
           </p>
           <h2 className="text-2xl font-bold text-slate-900 sm:text-3xl">
-            Ҷавоб ба саволҳои ту
+            {t("guide.faq.title")}
           </h2>
         </div>
 
@@ -523,7 +498,7 @@ export default function Guide() {
 
             return (
               <div
-                key={faq.question}
+                key={index}
                 className="overflow-hidden rounded-2xl border border-slate-200 bg-white"
               >
                 <button
@@ -559,24 +534,22 @@ export default function Guide() {
         </div>
       </section>
 
-      {/* Final CTA */}
       <section className="px-4 pb-14 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-7xl rounded-3xl border border-slate-200 bg-white px-6 py-10 text-center sm:px-10">
           <div className="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl bg-indigo-50 text-indigo-600">
             <Rocket size={28} />
           </div>
           <h2 className="mt-5 text-2xl font-bold text-slate-900 sm:text-3xl">
-            Омодаӣ ба оғоз?
+            {t("guide.final.title")}
           </h2>
           <p className="mx-auto mt-3 max-w-xl leading-7 text-slate-600">
-            Қадами аввалро гузор. Самти омӯзишро интихоб намо ва саёҳати худро
-            дар ҷаҳони барномасозӣ оғоз кун!
+            {t("guide.final.description")}
           </p>
           <Link
             to="/lessons"
             className="mt-7 inline-flex items-center justify-center gap-2 rounded-xl bg-indigo-600 px-7 py-3.5 font-semibold text-white transition hover:bg-indigo-700"
           >
-            Оғози омӯзиш
+            {t("guide.final.button")}
             <ArrowRight size={19} />
           </Link>
         </div>

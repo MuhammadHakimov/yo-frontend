@@ -1,9 +1,13 @@
+
 import { useEffect, useMemo, useState } from "react";
+import { useTranslation } from "react-i18next";
 import { ExternalLink, Search } from "lucide-react";
 import H2 from "./../Typography/H2";
 import { API_URL } from "../config/api";
 
 function FigmaDesigns() {
+  const { t } = useTranslation();
+
   const [figmaDesigns, setFigmaDesigns] = useState([]);
   const [searchValue, setSearchValue] = useState("");
   const [selectedCategory, setSelectedCategory] = useState("All");
@@ -21,14 +25,18 @@ function FigmaDesigns() {
         });
 
         if (!response.ok) {
-          throw new Error("Хатогӣ ҳангоми гирифтани макетҳо");
+          throw new Error("figmaDesigns.loadError");
         }
 
         const data = await response.json();
 
         setFigmaDesigns(Array.isArray(data) ? data : []);
       } catch (err) {
-        setError(err.message || "Хатогӣ ҳангоми гирифтани макетҳо");
+        setError(
+          err.message === "figmaDesigns.loadError"
+            ? t("figmaDesigns.loadError")
+            : t("figmaDesigns.loadError")
+        );
         setFigmaDesigns([]);
       } finally {
         setLoading(false);
@@ -36,7 +44,7 @@ function FigmaDesigns() {
     };
 
     loadFigmaDesigns();
-  }, []);
+  }, [t]);
 
   const categories = useMemo(() => {
     return [
@@ -73,7 +81,7 @@ function FigmaDesigns() {
       <main className="min-h-screen bg-slate-100 px-4 py-12">
         <div className="mx-auto max-w-3xl text-center">
           <p className="text-slate-500">
-            Макетҳо бор шуда истодаанд...
+            {t("figmaDesigns.loading")}
           </p>
         </div>
       </main>
@@ -95,12 +103,11 @@ function FigmaDesigns() {
       <section className="mx-auto max-w-7xl">
         <div className="mb-10 text-center">
           <H2 className="text-4xl font-bold tracking-tight text-slate-900 md:text-5xl">
-            Макетҳо аз Figma
+            {t("figmaDesigns.title")}
           </H2>
 
           <p className="mx-auto mt-4 max-w-2xl text-slate-600">
-            Макетҳоро интихоб кун, сохтори онҳоро омӯз ва баъд бо HTML,
-            CSS, JavaScript ё React ба код табдил деҳ.
+            {t("figmaDesigns.description")}
           </p>
         </div>
 
@@ -113,7 +120,7 @@ function FigmaDesigns() {
 
             <input
               type="text"
-              placeholder="Ҷустуҷӯи макет..."
+              placeholder={t("figmaDesigns.searchPlaceholder")}
               value={searchValue}
               onChange={(event) => setSearchValue(event.target.value)}
               className="w-full rounded-xl border border-slate-200 py-3 pl-10 pr-4 outline-none transition focus:border-violet-500 focus:ring-2 focus:ring-violet-100"
@@ -128,7 +135,7 @@ function FigmaDesigns() {
             {categories.map((category) => (
               <option key={category} value={category}>
                 {category === "All"
-                  ? "Ҳамаи категорияҳо"
+                  ? t("figmaDesigns.allCategories")
                   : category}
               </option>
             ))}
@@ -138,11 +145,11 @@ function FigmaDesigns() {
         {filteredDesigns.length === 0 ? (
           <div className="rounded-2xl bg-white p-10 text-center">
             <h2 className="text-xl font-bold text-slate-800">
-              Макет ёфт нашуд
+              {t("figmaDesigns.notFound")}
             </h2>
 
             <p className="mt-2 text-slate-500">
-              Калимаи ҷустуҷӯро дигар кун.
+              {t("figmaDesigns.changeSearch")}
             </p>
           </div>
         ) : (
@@ -171,7 +178,7 @@ function FigmaDesigns() {
                     </span>
 
                     <span className="text-sm font-bold text-amber-600">
-                      +{design.xp} XУ
+                      +{design.xp} {t("figmaDesigns.xp")}
                     </span>
                   </div>
 
@@ -200,7 +207,7 @@ function FigmaDesigns() {
                     rel="noreferrer"
                     className="mt-6 flex items-center justify-center gap-2 rounded-xl bg-violet-600 px-4 py-3 font-semibold text-white transition hover:bg-violet-700"
                   >
-                    Кушодани макет дар Figma
+                    {t("figmaDesigns.openFigma")}
                     <ExternalLink size={18} />
                   </a>
                 </div>

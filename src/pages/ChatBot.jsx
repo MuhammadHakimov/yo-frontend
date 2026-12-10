@@ -1,9 +1,12 @@
 import { useEffect, useRef, useState } from "react";
 import { Send, Bot, User, Sparkles } from "lucide-react";
 import ReactMarkdown from "react-markdown";
+import { useTranslation } from "react-i18next";
 import { API_URL } from "../config/api";
 
 function ChatBot() {
+  const { t } = useTranslation();
+
   const [message, setMessage] = useState("");
   const [loading, setLoading] = useState(false);
 
@@ -13,7 +16,7 @@ function ChatBot() {
   const [messages, setMessages] = useState([
     {
       role: "bot",
-      text: "Салом! Ман **Ё-Aql** ҳастам.\n\nДар бораи HTML, CSS, JavaScript, React, Tailwind, Python, C#, C++ ё дигар мавзӯъҳои барномасозӣ саволатро навис.",
+      text: t("chatbot.initialMessage"),
     },
   ]);
 
@@ -24,6 +27,21 @@ function ChatBot() {
 
     container.scrollTop = container.scrollHeight;
   }, [messages, loading]);
+
+  useEffect(() => {
+    setMessages((prev) => {
+      if (prev.length === 1 && prev[0].role === "bot") {
+        return [
+          {
+            role: "bot",
+            text: t("chatbot.initialMessage"),
+          },
+        ];
+      }
+
+      return prev;
+    });
+  }, [t]);
 
   const handleSend = async () => {
     if (!message.trim() || loading) return;
@@ -55,7 +73,7 @@ function ChatBot() {
       const data = await response.json();
 
       if (!response.ok) {
-        throw new Error(data.message || "Хатогӣ");
+        throw new Error(data.message || "Error");
       }
 
       setMessages((prev) => [
@@ -72,7 +90,7 @@ function ChatBot() {
         ...prev,
         {
           role: "bot",
-          text: "Ҳангоми пайваст шудан ба Ё-Устод хато шуд. Серверро санҷед.",
+          text: t("chatbot.error"),
         },
       ]);
     } finally {
@@ -114,14 +132,14 @@ function ChatBot() {
               </div>
 
               <p className="text-[11px] text-slate-400 sm:text-xs">
-                Ёвари зеҳнии барномасозӣ
+                {t("chatbot.subtitle")}
               </p>
             </div>
           </div>
 
           <div className="hidden items-center gap-2 rounded-lg border border-slate-200 bg-slate-50 px-3 py-1.5 text-xs text-slate-500 sm:flex">
             <Sparkles size={13} className="text-blue-500" />
-            Барои омӯзиш
+            {t("chatbot.purpose")}
           </div>
         </div>
       </header>
@@ -138,12 +156,11 @@ function ChatBot() {
               </div>
 
               <h2 className="text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">
-                Чӣ тавр метавонам кӯмак кунам?
+                {t("chatbot.welcomeTitle")}
               </h2>
 
               <p className="mx-auto mt-2 max-w-lg text-sm leading-6 text-slate-500">
-                Саволи худро дар бораи барномасозӣ нависед ва Ё-Aql ба шумо
-                кӯмак мекунад.
+                {t("chatbot.welcomeDescription")}
               </p>
             </div>
           )}
@@ -244,7 +261,7 @@ function ChatBot() {
               value={message}
               onChange={(e) => setMessage(e.target.value)}
               onKeyDown={handleKeyDown}
-              placeholder="Саволатонро нависед..."
+              placeholder={t("chatbot.placeholder")}
               disabled={loading}
               rows={1}
               className="max-h-40 min-h-[54px] w-full resize-none bg-transparent px-4 py-4 pr-14 text-sm text-slate-700 outline-none placeholder:text-slate-400 disabled:opacity-50"
@@ -253,7 +270,7 @@ function ChatBot() {
             <button
               onClick={handleSend}
               disabled={loading || !message.trim()}
-              aria-label="Фиристодан"
+              aria-label={t("chatbot.send")}
               className="absolute bottom-2.5 right-2.5 flex h-9 w-9 items-center justify-center rounded-xl bg-slate-900 text-white transition-all hover:bg-blue-600 active:scale-95 disabled:cursor-not-allowed disabled:bg-slate-200 disabled:text-slate-400"
             >
               <Send size={16} />
@@ -261,7 +278,7 @@ function ChatBot() {
           </div>
 
           <p className="mt-2 text-center text-[10px] text-slate-400 sm:text-xs">
-            Ё-Aql метавонад баъзан хато кунад. Маълумоти муҳимро санҷед.
+            {t("chatbot.disclaimer")}
           </p>
         </div>
       </footer>

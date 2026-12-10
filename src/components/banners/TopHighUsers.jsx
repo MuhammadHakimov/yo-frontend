@@ -1,10 +1,13 @@
+
 import { useCallback, useMemo } from "react";
 import { ArrowLeft, ArrowRight, Trophy, User } from "lucide-react";
 import useEmblaCarousel from "embla-carousel-react";
 import Autoplay from "embla-carousel-autoplay";
 import { useGetUsersQuery } from "../../store/admin/adminApi";
+import { useTranslation } from "react-i18next";
 
 function TopHighUsers() {
+  const { t } = useTranslation();
   const { data, isLoading, error } = useGetUsersQuery();
 
   const autoplayOptions = {
@@ -51,9 +54,19 @@ function TopHighUsers() {
     if (value >= 4700) return "Senior";
     if (value >= 3100) return "Middle";
     if (value >= 1500) return "Junior";
-    if (value < 1500) return "Beginner";
 
     return "Beginner";
+  };
+
+  const translateLevel = (level) => {
+    const levels = {
+      Beginner: "topUsers.levels.beginner",
+      Junior: "topUsers.levels.junior",
+      Middle: "topUsers.levels.middle",
+      Senior: "topUsers.levels.senior",
+    };
+
+    return levels[level] ? t(levels[level]) : level;
   };
 
   if (isLoading) {
@@ -90,15 +103,15 @@ function TopHighUsers() {
           <div>
             <div className="mb-3 inline-flex items-center gap-2 rounded-full bg-amber-50 px-3 py-1.5 text-xs font-bold text-amber-600">
               <Trophy size={15} />
-              Рейтинг
+              {t("topUsers.rating")}
             </div>
 
             <h2 className="text-2xl font-extrabold tracking-tight text-slate-900 sm:text-3xl md:text-4xl">
-              Top корбарон
+              {t("topUsers.title")}
             </h2>
 
             <p className="mt-2 max-w-xl text-sm leading-6 text-slate-500 sm:text-base">
-              Корбароне, ки аз рӯи XP натиҷаи баландтарин доранд.
+              {t("topUsers.description")}
             </p>
           </div>
 
@@ -158,19 +171,19 @@ function TopHighUsers() {
 
                       <div className="min-w-0 pr-7">
                         <h3 className="truncate text-base font-extrabold text-slate-900">
-                          {user.name || "Корбар"}
+                          {user.name || t("topUsers.user")}
                           {user.surename ? ` ${user.surename}` : ""}
                         </h3>
 
                         <p className="mt-1 text-xs font-semibold text-blue-600">
-                          {level}
+                          {translateLevel(level)}
                         </p>
                       </div>
                     </div>
 
                     <div className="mt-6 rounded-xl bg-slate-50 p-4">
                       <p className="text-xs font-medium text-slate-400">
-                        XP умумӣ
+                        {t("topUsers.totalXp")}
                       </p>
 
                       <div className="mt-1 flex items-end justify-between">
@@ -195,7 +208,7 @@ function TopHighUsers() {
 
                     <div className="mt-3 flex items-center justify-between text-xs">
                       <span className="text-slate-400">
-                        Сатҳ: {level}
+                        {t("topUsers.level")}: {translateLevel(level)}
                       </span>
 
                       <span className="font-bold text-slate-600">

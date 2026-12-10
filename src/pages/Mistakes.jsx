@@ -1,9 +1,11 @@
 import { useEffect, useState } from "react";
 import { useSelector } from "react-redux";
 import { useNavigate } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 import { API_URL } from "../config/api";
 
 function Mistakes() {
+  const { t, i18n } = useTranslation();
   const user = useSelector((state) => state.registr.login);
 
   const [mistakes, setMistakes] = useState([]);
@@ -11,14 +13,14 @@ function Mistakes() {
   const navigate = useNavigate();
 
   useEffect(() => {
-    if (mistakes.length === 0) {
-      const timer = setTimeout(() => {
-        navigate("/tests");
-      }, 5000);
+    if (loading || mistakes.length > 0) return;
 
-      return () => clearTimeout(timer);
-    }
-  }, [mistakes.length, navigate]);
+    const timer = setTimeout(() => {
+      navigate("/tests");
+    }, 5000);
+
+    return () => clearTimeout(timer);
+  }, [mistakes.length, loading, navigate]);
 
   useEffect(() => {
     if (!user?.id) {
@@ -44,25 +46,38 @@ function Mistakes() {
     loadMistakes();
   }, [user?.id]);
 
+  const locale =
+    i18n.language === "ru"
+      ? "ru-RU"
+      : i18n.language === "en"
+        ? "en-US"
+        : "tg-TJ";
+
   if (loading) {
-    return <div className="p-8 text-center">Бор шуда истодааст...</div>;
+    return (
+      <div className="p-8 text-center">
+        {t("mistakes.loading")}
+      </div>
+    );
   }
 
   return (
     <div className="max-w-5xl mx-auto p-6">
       <div className="flex justify-between items-center">
-        <h1 className="text-3xl font-bold mb-8">Хатогиҳои ман</h1>
+        <h1 className="text-3xl font-bold mb-8">
+          {t("mistakes.title")}
+        </h1>
         <button
           className="group inline-flex items-center justify-center gap-2 rounded-2xl bg-blue-600 px-7 py-4 text-sm font-bold text-white shadow-xl shadow-blue-600/20 transition duration-300 hover:-translate-y-1 hover:bg-blue-700"
           onClick={() => navigate("/mistakes/tests")}
         >
-          Тест аз хатогиҳо
+          {t("mistakes.testButton")}
         </button>
       </div>
 
       {mistakes.length === 0 ? (
         <div className="p-8 rounded-2xl bg-green-50">
-          Ҳоло ягон хатогӣ сабт нашудааст.
+          {t("mistakes.empty")}
         </div>
       ) : (
         <div className="space-y-6">
@@ -72,21 +87,25 @@ function Mistakes() {
               className="p-6 rounded-2xl border bg-white shadow-sm"
             >
               <div className="flex justify-between mb-4">
-                <span className="font-semibold">{mistake.technology}</span>
+                <span className="font-semibold">
+                  {mistake.technology}
+                </span>
 
                 <span className="text-gray-500 text-sm">
-                  {new Date(mistake.date).toLocaleDateString()}
+                  {new Date(mistake.date).toLocaleDateString(locale)}
                 </span>
               </div>
 
-              <h2 className="text-xl font-semibold mb-4">{mistake.question}</h2>
+              <h2 className="text-xl font-semibold mb-4">
+                {mistake.question}
+              </h2>
 
               <p className="text-red-600 mb-2">
-                Ҷавоби шумо: {mistake.selectedAnswer}
+                {t("mistakes.yourAnswer")} {mistake.selectedAnswer}
               </p>
 
               <p className="text-green-600">
-                Ҷавоби дуруст: {mistake.correctAnswer}
+                {t("mistakes.correctAnswer")} {mistake.correctAnswer}
               </p>
             </article>
           ))}

@@ -76,6 +76,52 @@ const resources = {
         start: "Оғози омӯзиш",
       },
 
+      mainBanner: {
+        titleLine1: "Барои барномасозон ва",
+        titleLine2: "ё нафароне, ки",
+        titleHighlight: "мехоҳанд барномасоз шаванд",
+        description: "Frontend-ро аз сифр омӯзед, тест супоред, вазифа иҷро кунед, XP гиред ва сатҳи худро баланд бардоред.",
+        startLearning: "Оғози омӯзиш",
+        technologies: "Технология",
+        lessonsAndTests: "Дарс ва тест",
+        levelSystem: "Системаи сатҳ",
+        learn: "Омӯзиш",
+        test: "Тест",
+        task: "Вазифа",
+      },
+
+      reklamma: {
+        badge: "Ҷой барои реклама",
+        title: "Бренди худро ба аудиторияи мо нишон диҳед",
+        description: "Агар шумо мехоҳед маҳсулот, хизматрасонӣ ё бренди худро ба корбарони платформаи Ё-Барномасоз муаррифӣ кунед, ин ҷой барои рекламаи шумост.",
+        placeAd: "Ҷойгир кардани реклама",
+        yourAd: "Рекламаи шумо",
+        companyInfo: "Логотип ва маълумоти ширкати шумо дар ин ҷо нишон дода мешавад",
+      },
+
+      telegramBanner: {
+        badge: "Ё-Барномасоз дар Telegram",
+        titleLine1: "Омӯзиши барномасозӣ",
+        titleLine2: "акнун дар Telegram!",
+        description: "Бо ёрии Telegram-боти мо барномасозиро омӯзед, донишатонро санҷед ва малакаҳои худро инкишоф диҳед.",
+        openTelegram: "Ба Telegram гузаштан",
+      },
+
+      topUsers: {
+        rating: "Рейтинг",
+        title: "Корбарони беҳтарин",
+        description: "Корбароне, ки аз рӯи XP натиҷаи баландтарин доранд.",
+        user: "Корбар",
+        totalXp: "XP умумӣ",
+        level: "Сатҳ",
+        levels: {
+          beginner: "Навкор",
+          junior: "Ҷуниор",
+          middle: "Мидл",
+          senior: "Сениор",
+        },
+      },
+
       tests: {
         loading: "Тестҳо бор шуда истодаанд...",
         fetchError: "Тестҳоро гирифтан нашуд",
@@ -225,6 +271,52 @@ const resources = {
         startLearning: "Начни обучение",
         becomeProgrammer: "Сделай сегодня ещё один шаг к профессии программиста.",
         start: "Начать обучение",
+      },
+
+      mainBanner: {
+        titleLine1: "Для программистов и",
+        titleLine2: "тех, кто",
+        titleHighlight: "хочет стать программистом",
+        description: "Изучайте Frontend с нуля, проходите тесты, выполняйте задания, получайте XP и повышайте свой уровень.",
+        startLearning: "Начать обучение",
+        technologies: "Технологии",
+        lessonsAndTests: "Уроки и тесты",
+        levelSystem: "Система уровней",
+        learn: "Обучение",
+        test: "Тест",
+        task: "Задание",
+      },
+
+      reklamma: {
+        badge: "Место для рекламы",
+        title: "Представьте свой бренд нашей аудитории",
+        description: "Если вы хотите представить свой продукт, услугу или бренд пользователям платформы Ё-Барномасоз, это место для вашей рекламы.",
+        placeAd: "Разместить рекламу",
+        yourAd: "Ваша реклама",
+        companyInfo: "Здесь будут отображаться логотип и информация вашей компании",
+      },
+
+      telegramBanner: {
+        badge: "Ё-Барномасоз в Telegram",
+        titleLine1: "Изучение программирования",
+        titleLine2: "теперь в Telegram!",
+        description: "С помощью нашего Telegram-бота изучайте программирование, проверяйте свои знания и развивайте навыки.",
+        openTelegram: "Перейти в Telegram",
+      },
+
+      topUsers: {
+        rating: "Рейтинг",
+        title: "Лучшие пользователи",
+        description: "Пользователи с наивысшими результатами по XP.",
+        user: "Пользователь",
+        totalXp: "Всего XP",
+        level: "Уровень",
+        levels: {
+          beginner: "Начинающий",
+          junior: "Джуниор",
+          middle: "Мидл",
+          senior: "Сеньор",
+        },
       },
 
       tests: {
@@ -378,6 +470,52 @@ const resources = {
         start: "Start learning",
       },
 
+      mainBanner: {
+        titleLine1: "For programmers and",
+        titleLine2: "those who",
+        titleHighlight: "want to become programmers",
+        description: "Learn Frontend from scratch, take tests, complete tasks, earn XP and level up.",
+        startLearning: "Start learning",
+        technologies: "Technologies",
+        lessonsAndTests: "Lessons and tests",
+        levelSystem: "Level system",
+        learn: "Learn",
+        test: "Test",
+        task: "Task",
+      },
+
+      reklamma: {
+        badge: "Advertising space",
+        title: "Show your brand to our audience",
+        description: "If you want to introduce your product, service or brand to users of the Ё-Барномасоз platform, this space is available for your advertisement.",
+        placeAd: "Place an advertisement",
+        yourAd: "Your advertisement",
+        companyInfo: "Your company logo and information will be displayed here",
+      },
+
+      telegramBanner: {
+        badge: "Ё-Барномасоз on Telegram",
+        titleLine1: "Learn programming",
+        titleLine2: "now on Telegram!",
+        description: "Use our Telegram bot to learn programming, test your knowledge and develop your skills.",
+        openTelegram: "Open Telegram",
+      },
+
+      topUsers: {
+        rating: "Ranking",
+        title: "Top users",
+        description: "Users with the highest XP scores.",
+        user: "User",
+        totalXp: "Total XP",
+        level: "Level",
+        levels: {
+          beginner: "Beginner",
+          junior: "Junior",
+          middle: "Middle",
+          senior: "Senior",
+        },
+      },
+
       tests: {
         loading: "Loading tests...",
         fetchError: "Failed to load tests",
@@ -480,3 +618,5 @@ i18n.on("languageChanged", (language) => {
 });
 
 export default i18n;
+
+
