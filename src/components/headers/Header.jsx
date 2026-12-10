@@ -115,7 +115,7 @@ function Header() {
           </span>
 
           <span className="whitespace-nowrap text-lg font-extrabold text-slate-900 sm:text-xl">
-            Ё<span className="text-blue-600">-</span>Frontend
+            Ё<span className="text-blue-600">-</span>Барномасоз
           </span>
         </Link>
 
