@@ -80,14 +80,14 @@ function AdminDashboard() {
       loading: lessonsLoading,
       error: lessonsError,
     },
-    {
-      title: "Тестҳо",
-      value: tests.length,
-      icon: ClipboardCheck,
-      path: "/admin/tests",
-      loading: testsLoading,
-      error: testsError,
-    },
+    // {
+    //   title: "Тестҳо",
+    //   value: tests.length,
+    //   icon: ClipboardCheck,
+    //   path: "/admin/tests",
+    //   loading: testsLoading,
+    //   error: testsError,
+    // },
     {
       title: "Масъалаҳо",
       value: tasks.length,
