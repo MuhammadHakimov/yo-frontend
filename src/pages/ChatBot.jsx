@@ -1,3 +1,4 @@
+
 import { useEffect, useRef, useState } from "react";
 import { Send, Bot, User, Sparkles } from "lucide-react";
 import ReactMarkdown from "react-markdown";
@@ -5,7 +6,7 @@ import { useTranslation } from "react-i18next";
 import { API_URL } from "../config/api";
 
 function ChatBot() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
 
   const [message, setMessage] = useState("");
   const [loading, setLoading] = useState(false);
@@ -13,19 +14,19 @@ function ChatBot() {
   const messagesContainerRef = useRef(null);
   const textareaRef = useRef(null);
 
-  const [messages, setMessages] = useState([
+  const [messages, setMessages] = useState(() => [
     {
       role: "bot",
-      text: t("chatbot.initialMessage"),
+      text: t("chatbot.welcome"),
     },
   ]);
 
   useEffect(() => {
     const container = messagesContainerRef.current;
 
-    if (!container) return;
-
-    container.scrollTop = container.scrollHeight;
+    if (container) {
+      container.scrollTop = container.scrollHeight;
+    }
   }, [messages, loading]);
 
   useEffect(() => {
@@ -34,14 +35,14 @@ function ChatBot() {
         return [
           {
             role: "bot",
-            text: t("chatbot.initialMessage"),
+            text: t("chatbot.welcome"),
           },
         ];
       }
 
       return prev;
     });
-  }, [t]);
+  }, [i18n.language, t]);
 
   const handleSend = async () => {
     if (!message.trim() || loading) return;
@@ -74,6 +75,10 @@ function ChatBot() {
 
       if (!response.ok) {
         throw new Error(data.message || "Error");
+      }
+
+      if (!data.answer) {
+        throw new Error("Empty response from server");
       }
 
       setMessages((prev) => [
@@ -156,11 +161,11 @@ function ChatBot() {
               </div>
 
               <h2 className="text-2xl font-semibold tracking-tight text-slate-900 sm:text-3xl">
-                {t("chatbot.welcomeTitle")}
+                {t("chatbot.greetingTitle")}
               </h2>
 
               <p className="mx-auto mt-2 max-w-lg text-sm leading-6 text-slate-500">
-                {t("chatbot.welcomeDescription")}
+                {t("chatbot.greetingDescription")}
               </p>
             </div>
           )}
@@ -210,10 +215,7 @@ function ChatBot() {
                                 </code>
                               ) : (
                                 <pre className="overflow-x-auto rounded-xl border border-slate-800 bg-slate-900 p-4 text-xs leading-6 text-slate-100 shadow-sm">
-                                  <code
-                                    className={className}
-                                    {...props}
-                                  >
+                                  <code className={className} {...props}>
                                     {children}
                                   </code>
                                 </pre>
