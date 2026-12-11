@@ -64,14 +64,14 @@ function AdminDashboard() {
   const tasks = getArray(tasksData, "tasks");
 
   const stats = [
-    {
-      title: "Корбарон",
-      value: users.length,
-      icon: Users,
-      path: "/admin/users",
-      loading: usersLoading,
-      error: usersError,
-    },
+    // {
+    //   title: "Корбарон",
+    //   value: users.length,
+    //   icon: Users,
+    //   path: "/admin/users",
+    //   loading: usersLoading,
+    //   error: usersError,
+    // },
     {
       title: "Дарсҳо",
       value: lessons.length,
