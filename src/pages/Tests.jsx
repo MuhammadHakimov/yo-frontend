@@ -1,3 +1,4 @@
+
 import { useCallback, useEffect, useState } from "react";
 import { useSelector } from "react-redux";
 import { useTranslation } from "react-i18next";
@@ -11,12 +12,13 @@ import {
   Target,
   Layers,
 } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 
 import TestHistory from "../components/TestHistory";
 import TestComponent from "../components/TestComponent";
 import H2 from "../Typography/H2";
 import { API_URL } from "../config/api";
-import { useNavigate } from "react-router-dom";
+import localTests from "./tests";
 
 function getLocalized(value, language) {
   if (value === null || value === undefined) {
@@ -43,13 +45,15 @@ function getLocalized(value, language) {
 function normalizeTests(data) {
   const groupedTests = {};
 
-  const payload = Array.isArray(data)
-    ? data
-    : Array.isArray(data?.tests)
-      ? data.tests
-      : data?.data && Array.isArray(data.data)
-        ? data.data
-        : data;
+  let payload = data;
+
+  if (payload?.data !== undefined) {
+    payload = payload.data;
+  }
+
+  if (payload?.tests !== undefined) {
+    payload = payload.tests;
+  }
 
   if (Array.isArray(payload)) {
     payload.forEach((test, index) => {
@@ -94,6 +98,18 @@ function normalizeTests(data) {
   return groupedTests;
 }
 
+function mergeTests(backendTests, fallbackTests) {
+  const merged = { ...fallbackTests };
+
+  Object.entries(backendTests).forEach(([technology, questions]) => {
+    if (Array.isArray(questions) && questions.length > 0) {
+      merged[technology] = questions;
+    }
+  });
+
+  return merged;
+}
+
 function Tests() {
   const { t, i18n } = useTranslation();
   const user = useSelector((state) => state.registr.login);
@@ -106,12 +122,17 @@ function Tests() {
   const [questionCount, setQuestionCount] = useState(10);
   const [retry, setRetry] = useState(0);
 
-  const currentLanguage =
-    i18n.resolvedLanguage || i18n.language || "tj";
+  const currentLanguage = (
+    i18n.resolvedLanguage ||
+    i18n.language ||
+    "tj"
+  ).split("-")[0];
 
   const loadTests = useCallback(async () => {
     setLoadingTests(true);
     setFetchError(false);
+
+    const fallbackTests = normalizeTests(localTests);
 
     try {
       const response = await fetch(
@@ -130,18 +151,31 @@ function Tests() {
 
       if (!response.ok) {
         console.error("BACKEND TEST ERROR:", data);
+
         throw new Error(
           data?.message || "Хатогӣ ҳангоми гирифтани тестҳо"
         );
       }
 
-      const groupedTests = normalizeTests(data);
+      const backendTests = normalizeTests(data);
+      const mergedTests = mergeTests(
+        backendTests,
+        fallbackTests
+      );
 
-      setTests(groupedTests);
+      setTests(mergedTests);
+
+      if (Object.keys(mergedTests).length === 0) {
+        setFetchError(true);
+      }
     } catch (error) {
       console.error("TESTS FETCH ERROR:", error);
-      setTests({});
-      setFetchError(true);
+
+      setTests(fallbackTests);
+
+      if (Object.keys(fallbackTests).length === 0) {
+        setFetchError(true);
+      }
     } finally {
       setLoadingTests(false);
     }
@@ -197,8 +231,14 @@ function Tests() {
     const localizedQuestions = Array.isArray(tests[technology])
       ? tests[technology].map((test) => ({
           ...test,
-          question: getLocalized(test.question, currentLanguage),
-          options: getLocalized(test.options, currentLanguage),
+          question: getLocalized(
+            test.question,
+            currentLanguage
+          ),
+          options: getLocalized(
+            test.options,
+            currentLanguage
+          ),
           explanation: getLocalized(
             test.explanation,
             currentLanguage
@@ -242,6 +282,7 @@ function Tests() {
             <div className="flex shrink-0 flex-col items-center gap-4 border-t border-slate-100 pt-4 md:items-end md:border-l md:border-t-0 md:pl-6 md:pt-0">
               <div className="flex items-center gap-2 text-xs font-medium text-slate-500">
                 <Layers className="h-4 w-4 text-slate-400" />
+
                 <span>
                   {technologyNames.length} {t("tests.technologies")}
                 </span>
