@@ -1,0 +1,513 @@
+{
+  "language": {
+    "tj": "Tajik",
+    "ru": "Russian",
+    "en": "English"
+  },
+  "aboutPlatform": {
+    "badge": "About Ё-Барномасоз",
+    "subtitle": "A unified platform for learning, practice, and programmer development",
+    "introduction": "The name Ё-Барномасоз has two meanings: Ё is a shortened form of the word 'assistant', while 'барномасоз' means a person who creates programs. Therefore, Ё-Барномасоз means 'programmer's assistant'.",
+    "directionsCount": "5 programming directions",
+    "accessCount": "4 access formats",
+    "learningAndPractice": "Learning + Practice",
+    "reasonTitle": "Why the platform was created",
+    "reasonFirst": "1. Ё-Барномасоз is designed to make programming easier, clearer, and more practical for beginners. Many learners only watch videos but do not have enough opportunities to test their knowledge, solve problems, and see the results of their work.",
+    "reasonSecond": "2. Ё-Барномасоз is designed to make all learning materials available to users in one environment.",
+    "reasonThird": "The platform aims to provide lessons, tests, practical tasks, design templates, channels, AI assistance, and useful resources so users can move from learning to practice.",
+    "goals": {
+      "simpleLearning": "Simple, step-by-step learning",
+      "knowledgeTesting": "Knowledge assessment",
+      "practicalTasks": "Practical assignments",
+      "progressAndXp": "Progress and XP rewards"
+    },
+    "creatorTitle": "Platform creator",
+    "creatorDescription": "Ё-Барномасоз was developed by Ҳакимов Муҳаммад as an educational and technology project. The creator's goal is to build a unified environment for learning programming, developing practical skills, and accessing learning materials.",
+    "mainIdeaTitle": "Main idea",
+    "mainIdea": "Learning should be more than reading lessons. It should lead to writing code, solving problems, and building real projects.",
+    "structureLabel": "Platform structure",
+    "structureTitle": "Ё-Барномасоз consists of 5 parts",
+    "structureDescription": "Each part works as a separate assistant for its programming direction.",
+    "status": {
+      "built": "Developed",
+      "planned": "Planned"
+    },
+    "parts": {
+      "frontend": "Ё-Frontend",
+      "frontendTitle": "Frontend Assistant",
+      "frontendDescription": "The main current part of the platform for learning how to build interfaces and websites.",
+      "backend": "Ё-Backend",
+      "backendTitle": "Backend Assistant",
+      "backendDescription": "A future part of the platform for learning servers, APIs, databases, and application logic.",
+      "python": "Ё-Python",
+      "pythonTitle": "Python Assistant",
+      "pythonDescription": "A future part for learning Python, algorithms, automation, and software development.",
+      "csharp": "Ё-C#",
+      "csharpTitle": "C# Assistant",
+      "csharpDescription": "A future part for learning C#, .NET, and building modern applications.",
+      "cpp": "Ё-C++",
+      "cppTitle": "C++ Assistant",
+      "cppDescription": "A future part for learning algorithms, data structures, and low-level programming."
+    },
+    "currentStatusLabel": "Current status",
+    "currentStatusTitle": "Ё-Frontend has been developed",
+    "currentStatusDescription": "The Ё-Frontend section was developed in the first stage. It helps users learn HTML, CSS, Tailwind, JavaScript, and React.",
+    "completedParts": "Developed parts",
+    "accessLabel": "Access",
+    "accessTitle": "The platform will be available in 4 formats",
+    "access": {
+      "telegram": "Telegram Bot",
+      "telegramDescription": "Learning and receiving tasks through a bot.",
+      "web": "Web Platform",
+      "webDescription": "A web version with a complete and modern interface.",
+      "desktop": "Desktop",
+      "desktopDescription": "A computer version for Windows and other operating systems.",
+      "mobile": "Mobile",
+      "mobileDescription": "A mobile version for learning from a phone."
+    },
+    "functionsLabel": "Main features",
+    "functionsTitle": "Ё-Frontend includes several features",
+    "functionsDescription": "All features are designed to help users gain knowledge and apply it in practice.",
+    "functions": {
+      "lessons": "Lessons",
+      "lessonsDescription": "Step-by-step lessons for learning Frontend technologies.",
+      "tests": "Tests",
+      "testsDescription": "Questions for checking knowledge and earning XP.",
+      "tasks": "Tasks",
+      "tasksDescription": "Practical assignments for writing code and strengthening knowledge.",
+      "figma": "Design templates",
+      "figmaDescription": "Figma designs for turning layouts into HTML, CSS, and React.",
+      "lectures": "Additional lectures",
+      "lecturesDescription": "Extra learning materials for topics users need to study in more depth.",
+      "nicknames": "Programmer nicknames",
+      "nicknamesDescription": "An opportunity to connect and communicate with programmers using nicknames.",
+      "channels": "Frontend channels",
+      "channelsDescription": "Useful channels from Telegram, Instagram, YouTube, and Facebook.",
+      "youtubeSearch": "YouTube element search",
+      "youtubeSearchDescription": "Find videos and explanations about specific Frontend elements and topics."
+    },
+    "finalTitle": "From one Frontend section to a complete programming ecosystem",
+    "finalDescription": "Ё-Барномасоз started with Ё-Frontend, but its ultimate goal is to create a platform where learners can study multiple programming directions in one place and develop their skills through practice."
+  },
+  "channels": {
+    "title": "Learning channels",
+    "description": "Useful channels for learning Frontend from different platforms.",
+    "technology": "Technology",
+    "loading": "Loading channels...",
+    "notFound": "No channel found",
+    "emptyDescription": "There are currently no channels available for this technology and platform.",
+    "viewChannel": "View channel",
+    "platforms": {
+      "allChannels": "All channels",
+      "youtube": "YouTube",
+      "telegram": "Telegram",
+      "instagram": "Instagram",
+      "facebook": "Facebook"
+    }
+  },
+  "chatbot": {
+    "welcome": "Hello! I am **Ё-Aql**.\n\nAsk me anything about HTML, CSS, JavaScript, React, Tailwind, Python, C#, C++, or other programming topics.",
+    "subtitle": "Intelligent programming assistant",
+    "forLearning": "For learning",
+    "greetingTitle": "How can I help you?",
+    "greetingDescription": "Write your programming question, and Ё-Aql will try to help you.",
+    "placeholder": "Write your question...",
+    "send": "Send",
+    "error": "An error occurred while connecting to Ё-Aql. Please check the server.",
+    "disclaimer": "Ё-Aql can sometimes make mistakes. Verify important information."
+  },
+  "header": {
+    "home": "Home",
+    "lessons": "Lessons",
+    "guides": "Guides",
+    "tests": "Tests",
+    "tasks": "Tasks",
+    "more": "More",
+    "figma": "Figma Designs",
+    "channels": "Channels",
+    "history": "History",
+    "possibilities": "Features",
+    "architecture": "Architecture",
+    "future": "Future",
+    "about": "About Us",
+    "myProfile": "My Profile",
+    "login": "Login",
+    "menu": "Menu"
+  },
+  "common": {
+    "loading": "Please wait...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "search": "Search",
+    "back": "Back",
+    "next": "Next",
+    "submit": "Submit",
+    "close": "Close",
+    "error": "Error"
+  },
+  "home": {
+    "technologies": "Technologies",
+    "whatWeLearn": "What will we learn?",
+    "technologyDescription": "From learning basic elements to building real-world projects.",
+    "htmlDescription": "Structure of web pages",
+    "cssDescription": "Website design and appearance",
+    "tailwindDescription": "Modern design system",
+    "javascriptDescription": "Logic and interactivity",
+    "reactDescription": "Building modern interfaces",
+    "learningMethod": "Learning method",
+    "stepByStep": "Learn step by step",
+    "lessons": "Lessons",
+    "lessonsDescription": "Clear learning materials and code examples for each technology.",
+    "tests": "Tests",
+    "testsDescription": "Test your knowledge and earn XP for correct answers.",
+    "tasks": "Tasks",
+    "tasksDescription": "Work with code and improve your skills through practical projects.",
+    "progress": "Progress",
+    "progressDescription": "Level up and track your learning progress.",
+    "channels": "Channels",
+    "channelsDescription": "Find educational channels and watch useful materials.",
+    "designs": "Designs",
+    "designsDescription": "Explore interface layouts and understand modern web design.",
+    "mistakes": "Mistakes",
+    "mistakesDescription": "Review your incorrect answers and strengthen your knowledge.",
+    "possibilities": "Opportunities",
+    "possibilitiesDescription": "Discover new learning opportunities and ways to grow in programming.",
+    "startLearning": "Start learning",
+    "becomeProgrammer": "Take another step towards becoming a programmer today.",
+    "start": "Start learning"
+  },
+  "mainBanner": {
+    "titleLine1": "For programmers and",
+    "titleLine2": "those who",
+    "titleHighlight": "want to become programmers",
+    "description": "Learn Frontend from scratch, take tests, complete tasks, earn XP and level up.",
+    "startLearning": "Start learning",
+    "technologies": "Technologies",
+    "lessonsAndTests": "Lessons and tests",
+    "levelSystem": "Level system",
+    "learn": "Learn",
+    "test": "Test",
+    "task": "Task"
+  },
+  "reklamma": {
+    "badge": "Advertising space",
+    "title": "Show your brand to our audience",
+    "description": "If you want to introduce your product, service or brand to users of the Ё-Барномасоз platform, this space is available for your advertisement.",
+    "placeAd": "Place an advertisement",
+    "yourAd": "Your advertisement",
+    "companyInfo": "Your company logo and information will be displayed here"
+  },
+  "telegramBanner": {
+    "badge": "Ё-Барномасоз on Telegram",
+    "titleLine1": "Learn programming",
+    "titleLine2": "now on Telegram!",
+    "description": "Use our Telegram bot to learn programming, test your knowledge and develop your skills.",
+    "openTelegram": "Open Telegram"
+  },
+  "topUsers": {
+    "rating": "Ranking",
+    "title": "Top users",
+    "description": "Users with the highest XP scores.",
+    "user": "User",
+    "totalXp": "Total XP",
+    "level": "Level",
+    "levels": {
+      "beginner": "Beginner",
+      "junior": "Junior",
+      "middle": "Middle",
+      "senior": "Senior"
+    }
+  },
+  "tests": {
+    "loading": "Loading tests...",
+    "fetchError": "Failed to load tests",
+    "assessment": "Knowledge assessment module",
+    "title": "Test your knowledge and track your progress.",
+    "description": "Each test shows what you know well and which topics need more practice.",
+    "technologies": "Technologies",
+    "myMistakes": "My mistakes",
+    "questionCount": "{{count}} questions",
+    "questions": "questions",
+    "startTest": "Start test",
+    "noTests": "No tests are available yet.",
+    "testName": "{{technology}} Test",
+    "options": {
+      "ten": "10 questions",
+      "fifteen": "15 questions",
+      "twenty": "20 questions",
+      "twentyFive": "25 questions",
+      "thirty": "30 questions"
+    }
+  },
+  "historyHeader": {
+    "history": "History",
+    "tajikistan": "Tajikistan",
+    "facts": "Facts",
+    "programmers": "Programmers"
+  },
+  "levelTest": {
+    "fetchError": "Failed to load tests",
+    "invalidData": "Invalid test data format",
+    "loginRequired": "User is not logged in. Please sign in first.",
+    "levelError": "Failed to determine your level",
+    "generalError": "An error occurred while determining your level",
+    "loading": "Loading tests...",
+    "requiredQuestions": "Level Test requires 40 questions",
+    "availableQuestions": "Only {{count}} questions are currently available.",
+    "resultTitle": "Your level has been determined",
+    "correctAnswers": "{{score}} out of {{total}} correct answers",
+    "percentage": "Result: {{percentage}}%",
+    "testName": "Frontend Level Assessment"
+  },
+  "testComponent": {
+    "defaultTest": "{{technology}} Test",
+    "questionCount": "{{count}} questions",
+    "start": "Start test",
+    "finished": "Test completed!",
+    "correct": "Correct",
+    "result": "Result",
+    "progress": "Progress",
+    "restart": "Try again",
+    "exit": "Exit",
+    "noQuestion": "No questions found.",
+    "technology": "Technology",
+    "testProgress": "Test progress",
+    "question": "Question",
+    "ofQuestions": "Out of {{count}} questions",
+    "showResult": "View result",
+    "nextQuestion": "Next question",
+    "correctAnswer": "Correct answer!",
+    "wrongAnswer": "Incorrect answer.",
+    "keyboardSelect": "A / B / C / D — select",
+    "keyboardNext": "Enter — next question"
+  },
+  "testHistory": {
+    "loading": "Loading test history...",
+    "title": "Test history",
+    "description": "All tests completed by the user",
+    "result": "Result",
+    "date": "Date",
+    "time": "Time"
+  },
+  "futurePlans": {
+    "hero": {
+      "badge": "Future plans of Ё-Барномасоз",
+      "title": "A platform that adapts to every user",
+      "description": "In the future, we want to add artificial intelligence so the platform can do more than display lessons. It will analyze user results and create personalized learning experiences."
+    },
+    "firstPlan": {
+      "label": "First plan",
+      "title": "Adding artificial intelligence as an assistant.",
+      "description": "Artificial intelligence can work as a learning assistant: preparing lessons, analyzing mistakes, checking homework, and suggesting new exercises to users."
+    },
+    "aiFeatures": {
+      "lessons": {
+        "title": "Preparing lessons",
+        "description": "Artificial intelligence can prepare new lessons based on the topic and the user's skill level."
+      },
+      "mistakes": {
+        "title": "Lessons based on mistakes",
+        "description": "The system analyzes incorrect user answers and identifies difficult topics."
+      },
+      "extraLesson": {
+        "title": "5 mistakes = 1 extra lesson",
+        "description": "After collecting 5 mistakes related to different topics, artificial intelligence creates an additional lesson."
+      },
+      "homework": {
+        "title": "Homework checking",
+        "description": "Artificial intelligence can check the user's code, identify errors, and provide suggestions for improvement."
+      },
+      "examples": {
+        "title": "Interesting examples and tasks",
+        "description": "The system generates new examples, questions, mini-projects, and interactive exercises."
+      },
+      "personal": {
+        "title": "Personalized learning",
+        "description": "Lesson content and difficulty are selected according to each user's level, results, and progress."
+      }
+    },
+    "mistakeSystem": {
+      "title": "How does the mistake system work?",
+      "description": "If a user answers questions about several topics incorrectly, the platform collects the mistakes and creates an additional lesson to address learning gaps.",
+      "steps": {
+        "test": {
+          "title": "Test",
+          "description": "The user answers questions."
+        },
+        "analysis": {
+          "title": "Analysis",
+          "description": "The system identifies incorrect answers."
+        },
+        "fiveMistakes": {
+          "title": "5 mistakes",
+          "description": "Five important mistakes are collected."
+        },
+        "newLesson": {
+          "title": "New lesson",
+          "description": "An additional lesson is created for the user."
+        }
+      }
+    },
+    "secondPlan": {
+      "label": "Second plan",
+      "title": "Expanding platform sections",
+      "description": "The Frontend section is currently being developed. In the future, we want to use the same system for Python, C#, and other programming languages."
+    },
+    "platform": {
+      "current": "Current section",
+      "future": "Future plan",
+      "frontend": "HTML, CSS, Tailwind CSS, JavaScript, and React. This section includes lessons, tests, tasks, and XP.",
+      "python": "Creating a separate Python section with lessons, tests, exercises, and practical projects.",
+      "csharp": "Adding C# learning from Beginner level to advanced levels.",
+      "otherTitle": "Other technologies",
+      "other": "Other technologies and programming languages will also be added to the platform in the future."
+    },
+    "goal": {
+      "title": "Our main goal",
+      "description": "To build a unified learning and service platform where users can access all the necessary materials in one environment."
+    }
+  },
+  "guide": {
+    "hero": {
+      "badge": "Welcome to Ё-Барномасоз",
+      "title": "Start your learning journey",
+      "highlight": "right here!",
+      "description": "This guide will help you explore the platform, choose a learning direction, and learn programming step by step.",
+      "start": "Start learning",
+      "howToUse": "How to use it?",
+      "stepByStep": "Step-by-step learning",
+      "devices": "For phones and computers"
+    },
+    "about": {
+      "label": "About the platform",
+      "title": "What is Ё-Барномасоз?",
+      "description1": "Ё-Барномасоз is an educational platform for learning programming. Its goal is to provide an accessible and easy-to-understand environment for learning modern technologies.",
+      "description2": "Users can choose a learning direction, study lessons, test their knowledge, complete tasks, and track their progress.",
+      "cardTitle": "Learn. Practice. Progress.",
+      "cardDescription": "Every step brings you closer to new knowledge. Start with the basics and develop your skills through practice.",
+      "tags": {
+        "learning": "Learning",
+        "practice": "Practice",
+        "testing": "Testing",
+        "progress": "Progress"
+      }
+    },
+    "tracks": {
+      "label": "Learning directions",
+      "title": "Choose your direction",
+      "description": "Ё-Барномасоз is designed for learning several programming directions. Available and planned directions are listed below.",
+      "frontend": "Learn to build the appearance of websites and user interfaces.",
+      "backend": "Learn about servers, APIs, databases, and application logic.",
+      "python": "Learn the Python language and use it to build applications.",
+      "cpp": "Learn programming fundamentals and solve problems using C++.",
+      "csharp": "Learn programming with C#.",
+      "available": "Available",
+      "soon": "Coming soon"
+    },
+    "steps": {
+      "label": "User guide",
+      "title": "How do you start learning?",
+      "description": "Follow these five steps to use the platform effectively.",
+      "choose": {
+        "title": "Choose a learning direction",
+        "description": "Choose a programming direction. Each direction focuses on specific technologies."
+      },
+      "lessons": {
+        "title": "Study the lessons",
+        "description": "Study topics in order. Start with the basics and gradually move on to more complex topics."
+      },
+      "tests": {
+        "title": "Test your knowledge",
+        "description": "Take tests, answer questions, and strengthen your understanding."
+      },
+      "tasks": {
+        "title": "Complete tasks",
+        "description": "Apply theoretical knowledge in practice and develop your programming skills."
+      },
+      "xp": {
+        "title": "Earn XP and make progress",
+        "description": "Earn XP through learning activities, increase your level, and track your results."
+      }
+    },
+    "features": {
+      "label": "Features",
+      "title": "What does the platform offer?",
+      "lessons": {
+        "title": "Learning lessons",
+        "description": "Learning materials to help you master technologies."
+      },
+      "tests": {
+        "title": "Tests",
+        "description": "Check your knowledge and measure your understanding."
+      },
+      "tasks": {
+        "title": "Practical tasks",
+        "description": "Strengthen your knowledge by completing exercises."
+      },
+      "xp": {
+        "title": "XP and levels",
+        "description": "Track your progress and advance your learning level."
+      },
+      "ai": {
+        "description": "An artificial intelligence assistant for questions and learning support."
+      },
+      "profile": {
+        "title": "Personal profile",
+        "description": "View your personal information and learning results."
+      }
+    },
+    "xp": {
+      "title": "Track your progress!",
+      "description": "XP means experience points. Complete learning activities, show your progress, and reach new levels.",
+      "level": "Level {{number}}"
+    },
+    "ai": {
+      "label": "Artificial intelligence assistant",
+      "title": "Meet Ё-Aql!",
+      "description": "Ё-Aql is the platform's AI assistant. Have a question while learning? Don't understand a topic? Ask Ё-Aql for explanations and guidance.",
+      "button": "Go to Ё-Aql",
+      "assistant": "Learning assistant",
+      "greeting": "Hello! I'm Ё-Aql. I'll help you learn programming. Write your question!",
+      "placeholder": "Write your question..."
+    },
+    "faq": {
+      "label": "Frequently asked questions",
+      "title": "Answers to your questions",
+      "platform": {
+        "question": "What is Ё-Барномасоз?",
+        "answer": "Ё-Барномасоз is a programming education platform that helps users learn different technologies through lessons, tests, and practical tasks."
+      },
+      "experience": {
+        "question": "Do I need programming experience to use the platform?",
+        "answer": "No. You can start learning from the basics. The important thing is to study lessons in order and complete the tasks."
+      },
+      "xp": {
+        "question": "What is XP?",
+        "answer": "XP means experience points. Users earn XP through learning activities and can increase their level."
+      },
+      "ai": {
+        "question": "What is Ё-Aql used for?",
+        "answer": "Ё-Aql is an artificial intelligence assistant. You can use it to understand topics, get explanations, and receive learning guidance."
+      },
+      "phone": {
+        "question": "Can I use the platform on my phone?",
+        "answer": "Yes. The platform pages are adapted for phone, tablet, and computer screens."
+      }
+    },
+    "final": {
+      "title": "Ready to get started?",
+      "description": "Take the first step. Choose a learning direction and begin your journey into the world of programming!",
+      "button": "Start learning"
+    }
+  },
+  "mistakes": {
+    "loading": "Loading...",
+    "title": "My mistakes",
+    "testButton": "Mistake test",
+    "empty": "No mistakes have been saved yet.",
+    "yourAnswer": "Your answer:",
+    "correctAnswer": "Correct answer:"
+  }
+}
