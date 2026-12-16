@@ -231,7 +231,11 @@ import {
 } from "lucide-react";
 
 function Home() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+
+const language = i18n.resolvedLanguage || i18n.language || "tj";
+console.log("Забони фаъол:", language);
+console.log("Тарҷумаи Home:", t("home.whatWeLearn"));
 
   const technologies = [
     {

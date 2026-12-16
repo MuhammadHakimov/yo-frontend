@@ -1,7 +1,7 @@
 
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-import { Code2, ArrowUpRight } from "lucide-react";
+import { Code2 } from "lucide-react";
 import LOP from "../assets/LOP.png";
 
 function Footer() {
@@ -10,9 +10,7 @@ function Footer() {
   return (
     <footer className="border-t border-slate-200 bg-white">
       <div className="mx-auto w-[92%] max-w-7xl py-6">
-
         <div className="flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
-
           <div className="flex items-center gap-3">
             <img
               src={LOP}
@@ -31,17 +29,11 @@ function Footer() {
           </div>
 
           <div className="flex flex-wrap items-center gap-5 text-sm text-slate-500">
-            <Link
-              to="/about"
-              className="transition hover:text-blue-600"
-            >
+            <Link to="/about" className="transition hover:text-blue-600">
               {t("footer.about")}
             </Link>
 
-            <Link
-              to="/guides"
-              className="transition hover:text-blue-600"
-            >
+            <Link to="/guides" className="transition hover:text-blue-600">
               {t("footer.guides")}
             </Link>
 
@@ -54,7 +46,6 @@ function Footer() {
             © 2026 Ё-Барномасоз. {t("footer.rights")}
           </p>
         </div>
-
       </div>
     </footer>
   );

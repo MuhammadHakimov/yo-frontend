@@ -32,11 +32,7 @@ function FigmaDesigns() {
 
         setFigmaDesigns(Array.isArray(data) ? data : []);
       } catch (err) {
-        setError(
-          err.message === "figmaDesigns.loadError"
-            ? t("figmaDesigns.loadError")
-            : t("figmaDesigns.loadError")
-        );
+        setError(t("figmaDesigns.loadError"));
         setFigmaDesigns([]);
       } finally {
         setLoading(false);

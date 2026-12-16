@@ -119,28 +119,28 @@ function AboutPlatform() {
     },
   ];
 
-  const accessTypes = [
-    {
-      title: "Telegram Bot",
-      description: t("aboutPlatform.access.telegram"),
-      icon: Bot,
-    },
-    {
-      title: "Web Platform",
-      description: t("aboutPlatform.access.web"),
-      icon: Globe,
-    },
-    {
-      title: "Desktop",
-      description: t("aboutPlatform.access.desktop"),
-      icon: Monitor,
-    },
-    {
-      title: "Mobile",
-      description: t("aboutPlatform.access.mobile"),
-      icon: Smartphone,
-    },
-  ];
+const accessTypes = [
+  {
+    title: t("aboutPlatform.access.telegramTitle"),
+    description: t("aboutPlatform.access.telegram"),
+    icon: Bot,
+  },
+  {
+    title: t("aboutPlatform.access.webTitle"),
+    description: t("aboutPlatform.access.web"),
+    icon: Globe,
+  },
+  {
+    title: t("aboutPlatform.access.desktopTitle"),
+    description: t("aboutPlatform.access.desktop"),
+    icon: Monitor,
+  },
+  {
+    title: t("aboutPlatform.access.mobileTitle"),
+    description: t("aboutPlatform.access.mobile"),
+    icon: Smartphone,
+  },
+];
 
   const benefits = [
     t("aboutPlatform.benefits.simple"),

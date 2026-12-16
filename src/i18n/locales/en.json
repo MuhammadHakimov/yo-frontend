@@ -89,21 +89,44 @@
     "finalTitle": "From one Frontend section to a complete programming ecosystem",
     "finalDescription": "Ё-Барномасоз started with Ё-Frontend, but its ultimate goal is to create a platform where learners can study multiple programming directions in one place and develop their skills through practice."
   },
-  "channels": {
-    "title": "Learning channels",
-    "description": "Useful channels for learning Frontend from different platforms.",
-    "technology": "Technology",
-    "loading": "Loading channels...",
-    "notFound": "No channel found",
-    "emptyDescription": "There are currently no channels available for this technology and platform.",
-    "viewChannel": "View channel",
-    "platforms": {
-      "allChannels": "All channels",
-      "youtube": "YouTube",
-      "telegram": "Telegram",
-      "instagram": "Instagram",
-      "facebook": "Facebook"
-    }
+  
+"channels": {
+  "title": "Learning Channels",
+  "description": "Useful channels for learning Frontend across different platforms.",
+  "technology": "Technology",
+  "loading": "Loading channels...",
+  "notFound": "Channel not found",
+  "emptyDescription": "No channels are currently available for this technology and platform.",
+  "viewChannel": "Open channel",
+  "open": "Open channel",
+  "filters": {
+    "all": "All platforms",
+    "technology": "Technology"
+  },
+  "empty": {
+    "title": "No channels found",
+    "description": "No channels are currently available for this technology and platform."
+  },
+  "platforms": {
+    "allChannels": "All channels",
+    "youtube": "YouTube",
+    "telegram": "Telegram",
+    "instagram": "Instagram",
+    "facebook": "Facebook"
+  }
+},
+
+  "figmaDesigns": {
+    "title": "Figma Designs",
+    "description": "Explore ready-made interface designs and develop your website-building skills.",
+    "loading": "Loading designs...",
+    "loadError": "Failed to load designs. Please try again later.",
+    "searchPlaceholder": "Search by title, description, or technology...",
+    "allCategories": "All categories",
+    "notFound": "No designs found",
+    "changeSearch": "Try changing your search query or category.",
+    "xp": "XP",
+    "openFigma": "Open design"
   },
   "chatbot": {
     "welcome": "Hello! I am **Ё-Aql**.\n\nAsk me anything about HTML, CSS, JavaScript, React, Tailwind, Python, C#, C++, or other programming topics.",
@@ -509,5 +532,352 @@
     "empty": "No mistakes have been saved yet.",
     "yourAnswer": "Your answer:",
     "correctAnswer": "Correct answer:"
+  },
+"features": {
+  "academy": {
+    "badge": "New opportunity",
+    "title": "From Learning to Certification",
+    "description": "After studying Frontend on the Ё-Frontend platform, you can test your knowledge at our partner academy and try to earn a certificate.",
+    "name": "Rushd Academy",
+    "subtitle": "Frontend knowledge assessment",
+    "steps": {
+      "complete": "Complete the Frontend learning program on the platform",
+      "finalTest": "Take the final test at the academy",
+      "results": "Consider the test results and overall scores"
+    }
+  },
+  "certificate": {
+    "title": "Certificate Based on Results",
+    "description": "The final test result and the total points earned by a student on the platform may be used as one of the assessment criteria. The final decision about issuing a certificate depends on the academy's requirements."
+  },
+  "opportunities": {
+    "label": "Features",
+    "title": "Everything a Programmer Needs to Grow",
+    "description": "From the beginner level to building real-world projects, all the tools are gathered in one platform."
+  },
+  "cards": {
+    "lessons": {
+      "title": "Interactive Lessons",
+      "description": "Learn HTML, CSS, JavaScript, Tailwind, and React through short and easy-to-understand lessons."
+    },
+    "tasks": {
+      "title": "Practical Tasks",
+      "description": "Test your knowledge with real-world tasks and study example solutions."
+    },
+    "smartLearning": {
+      "title": "Smart Learning",
+      "description": "Identify difficult topics and create a plan to improve your knowledge."
+    },
+    "xp": {
+      "title": "XP and Levels",
+      "description": "Earn XP by completing tests and tasks, and progress from Beginner to Senior."
+    },
+    "gamification": {
+      "title": "Gamified Learning",
+      "description": "Make learning more engaging with points, levels, badges, and achievements."
+    },
+    "community": {
+      "title": "Programmer Community",
+      "description": "Share experience with other learners and programmers."
+    },
+    "profile": {
+      "title": "Personal Profile",
+      "description": "View your XP, level, test results, and learning progress on one page."
+    },
+    "ai": {
+      "title": "AI Assistant",
+      "description": "Ask questions, understand mistakes, and get recommendations for learning."
+    }
+  },
+  "benefits": {
+    "stepByStep": "Step-by-step lessons",
+    "levelTests": "Level assessment tests",
+    "practicalTasks": "30+ practical tasks",
+    "xpSystem": "XP and level system",
+    "profile": "Personal profile",
+    "anytime": "Learn anytime"
+  },
+  "why": {
+    "label": "Why Ё-Frontend?",
+    "title": "Learning with a Plan, Results, and Progress",
+    "description": "The platform is designed to help users do more than just read information. They can apply what they learn in practice and track their results."
+  },
+  "levels": {
+    "title": "Level System",
+    "subtitle": "From Beginner to Senior",
+    "note": "Every task, test, and lesson brings you closer to the next level."
+  },
+  "final": {
+    "title": "Take Your First Step Today",
+    "description": "Make programming a daily habit and move forward a little more every day.",
+    "button": "Register"
   }
+},
+"architecture": {
+    "hero": {
+      "badge": "Platform Architecture",
+      "title": "Complete Structure of",
+      "brand": "Ё-Барномасоз",
+      "description": "The overall platform structure, learning directions, technologies, learning system, AI, and the main components of the Ё-Барномасоз ecosystem."
+    },
+    "platform": {
+      "description": "A unified platform for learning, practice, and programmer development"
+    },
+    "directions": {
+      "title": "Main Platform Directions",
+      "frontend": "Ё-Frontend",
+      "frontendDescription": "Building interfaces and web applications",
+      "backend": "Ё-Backend",
+      "backendDescription": "Servers, APIs, and data",
+      "python": "Ё-Python",
+      "pythonDescription": "Python programming",
+      "cpp": "Ё-C# / C++",
+      "cppDescription": "System programming"
+    },
+    "frontend": {
+      "title": "Ё-Frontend",
+      "description": "The currently active direction, where users progressively learn Frontend technologies."
+    },
+    "technologies": {
+      "html": "Web structure",
+      "css": "Interface styling",
+      "tailwind": "Modern UI",
+      "javascript": "Logic and interactivity",
+      "react": "Frontend library"
+    },
+    "learning": {
+      "title": "Learning System",
+      "lessons": "Lessons",
+      "lessonsDescription": "Educational materials and topics",
+      "tests": "Tests",
+      "testsDescription": "Knowledge assessment",
+      "tasks": "Tasks",
+      "tasksDescription": "Programming practice",
+      "xp": "XP and Level",
+      "xpDescription": "User progress and level"
+    },
+    "workflow": {
+      "platform": "Ё-Барномасоз",
+      "lesson": "Lesson",
+      "test": "Test",
+      "task": "Task",
+      "level": "Level",
+      "progress": "Progress",
+      "title": "Overall Workflow",
+      "description": "All platform components are connected into one unified system."
+    },
+    "parts": {
+      "title": "Platform Components",
+      "profile": "Profile",
+      "profileDescription": "User information and progress",
+      "history": "History",
+      "historyDescription": "The development of Frontend technologies",
+      "designs": "Designs",
+      "designsDescription": "Working with Figma and design",
+      "channels": "Channels",
+      "channelsDescription": "Resources and community",
+      "facts": "Facts",
+      "factsDescription": "Interesting technology facts",
+      "opportunities": "Opportunities",
+      "opportunitiesDescription": "Platform development opportunities"
+    },
+    "ai": {
+      "title": "The Intelligence Layer of Ё-Барномасоз",
+      "description": "The platform's AI module helps with learning, answer analysis, topic recommendations, and interactive user assistance.",
+      "assistant": "AI Assistant",
+      "lessons": "Learning material recommendations",
+      "evaluation": "Answer evaluation"
+    },
+    "environments": {
+      "title": "Platform Across Multiple Environments",
+      "web": "Main web version",
+      "desktop": "Desktop application",
+      "mobile": "Android / Mobile application",
+      "bot": "Bot assistant"
+    }
+  },
+   "aboutPlatform": {
+    "hero": {
+      "badge": "About the Platform",
+      "subtitle": "An educational platform for programming and modern technologies",
+      "description": "Ё-Барномасоз is a digital educational platform designed to teach programming, develop digital skills, and prepare future programmers.",
+      "directions": "5 Learning Directions",
+      "accessTypes": "Multiple Access Options",
+      "learningPractice": "Learning and Practice"
+    },
+    "purpose": {
+      "title": "Platform Purpose",
+      "paragraph1": "The main goal of Ё-Барномасоз is to create a unified environment for learning programming and information technologies.",
+      "paragraph2": "Users can study learning materials, take tests, complete practical tasks, and improve their knowledge.",
+      "paragraph3": "The platform is designed to make programming education more accessible and help users develop practical skills."
+    },
+    "benefits": {
+      "simple": "Simple and understandable learning",
+      "check": "Knowledge assessment through tests",
+      "practice": "Practical programming tasks",
+      "progress": "Progress and skill-level tracking"
+    },
+    "creator": {
+      "title": "Project Creator",
+      "description": "Ё-Барномасоз was created to support modern technology education and provide new learning opportunities.",
+      "ideaLabel": "Main Idea",
+      "idea": "Programming education should be accessible, understandable, and practical."
+    },
+    "status": {
+      "completed": "Completed",
+      "planned": "Planned"
+    },
+    "structure": {
+      "label": "Platform Structure",
+      "title": "Main Learning Directions",
+      "description": "The platform consists of five main directions. Each direction is designed to teach different technologies and programming languages."
+    },
+    "parts": {
+      "frontend": {
+        "name": "Ё-Frontend",
+        "title": "Interface Development",
+        "description": "Learn HTML, CSS, JavaScript, Tailwind CSS, and React to build modern web interfaces."
+      },
+      "backend": {
+        "name": "Ё-Backend",
+        "title": "Backend Development",
+        "description": "Learn servers, APIs, databases, and server-side logic."
+      },
+      "python": {
+        "name": "Ё-Python",
+        "title": "Python Programming",
+        "description": "Learn Python, algorithms, automation, and problem-solving."
+      },
+      "csharp": {
+        "name": "Ё-C#",
+        "title": "C# Programming",
+        "description": "Learn C#, the .NET platform, and object-oriented programming principles."
+      },
+      "cpp": {
+        "name": "Ё-C++",
+        "title": "C++ Programming",
+        "description": "Learn C++, algorithms, and data structures."
+      }
+    },
+    "currentStatus": {
+      "label": "Current Status",
+      "title": "Ё-Frontend — Active Direction",
+      "description": "The Frontend direction includes learning materials, tests, and practical tasks. The other directions are part of the platform's development roadmap.",
+      "counter": "Completed direction out of 5"
+    },
+    "access": {
+      "label": "Access",
+      "title": "Ways to Use the Platform",
+      "telegramTitle": "Telegram Bot",
+      "telegram": "Use the bot's features to access platform services.",
+      "webTitle": "Web Platform",
+      "web": "The main web version for learning and using platform features.",
+      "desktopTitle": "Desktop",
+      "desktop": "A desktop application is planned for future platform development.",
+      "mobileTitle": "Mobile",
+      "mobile": "A mobile application for phone access is planned for future development."
+    },
+    "functions": {
+      "label": "Platform Features",
+      "title": "Educational Services",
+      "description": "The platform provides various features for learning, knowledge assessment, and developing programming skills.",
+      "lessons": {
+        "title": "Lessons",
+        "description": "Theoretical materials and step-by-step technology learning."
+      },
+      "tests": {
+        "title": "Tests",
+        "description": "Knowledge assessment and skill-level evaluation."
+      },
+      "tasks": {
+        "title": "Practical Tasks",
+        "description": "Complete exercises to strengthen your knowledge."
+      },
+      "figmas": {
+        "title": "Figma Designs",
+        "description": "Learn to work with designs and turn layouts into interfaces."
+      },
+      "lectures": {
+        "title": "Learning Materials",
+        "description": "Additional resources and materials for independent learning."
+      },
+      "nicknames": {
+        "title": "Programmer Community",
+        "description": "Connect with other learners and programmers."
+      },
+      "channels": {
+        "title": "Channels",
+        "description": "Access useful educational channels and resources."
+      },
+      "youtube": {
+        "title": "YouTube",
+        "description": "Video materials to better understand programming topics."
+      }
+    },
+    "future": {
+      "title": "Future Platform Development",
+      "description": "New features, learning directions, and additional applications will be added to Ё-Барномасоз in the future."
+    }
+  },
+  "profile": {
+    "loading": "Loading...",
+    "notAuthorized": "You are not authorized",
+    "loginRequired": "Please log in to your account to view your profile.",
+    "login": "Log in",
+    "currentLevel": "Current level",
+    "logout": "Log out",
+    "admin": "Admin panel",
+    "myMistakes": "My mistakes",
+    "levelTest": "Determine your level",
+    "messageAdmin": "Message the admin",
+    "welcome": "Welcome to Ё-Барномасоз",
+    "title": "My profile",
+    "startTest": "Start test",
+    "totalXp": "Total points",
+    "level": "Level",
+    "learningProgress": "Learning progress",
+    "seniorMessage": "You have reached the Senior level. Keep learning and earning XP.",
+    "remainingXp": "{{xp}} XP remaining to reach the next level.",
+    "userInformation": "User information",
+    "name": "First name",
+    "surname": "Last name",
+    "notProvided": "Not provided",
+    "status": "Status",
+    "authorized": "Authorized",
+    "levels": {
+      "beginner": "Beginner",
+      "junior": "Junior",
+      "middle": "Middle",
+      "senior": "Senior"
+    }
+  },
+  "footer": {
+    "description": "A platform for learning programming and modern technologies",
+    "about": "About us",
+    "guides": "Our services",
+    "rights": "All rights reserved."
+  },
+  "lessons": {
+  "title": "Lessons",
+  "loading": "Loading lessons...",
+  "loadError": "Error while loading lessons. Please try again.",
+  "reactHooks": "React Hooks",
+  "technology": "Technology",
+  "lessons": "Lessons",
+  "lessonCount": "{{count}} lessons",
+  "topicCount": "{{count}} topics",
+  "noLessonsForTechnology": "No lessons are available for this technology yet.",
+  "notReady": "Lessons are not available yet",
+  "noLessonData": "There is no lesson data for this technology.",
+  "topics": "Lesson topics",
+  "topicNumber": "Topic {{number}}",
+  "information": "Information",
+  "explanation": "Explanation",
+  "example": "Example",
+  "practice": "Practice",
+  "watchVideo": "Watch video lesson",
+  "previous": "Previous",
+  "next": "Next",
+  "homework": "Homework"
+}
 }
