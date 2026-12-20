@@ -1,1 +1,1 @@
-export const API_URL = "https://back-end-production-dc1d.up.railway.app";
+export const API_URL = "https://back-end-production-dc1d.up.railway.app";  

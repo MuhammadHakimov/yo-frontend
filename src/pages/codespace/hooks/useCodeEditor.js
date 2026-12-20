@@ -1,11 +1,10 @@
 
 import { useMemo, useState } from "react";
-import { defaultFiles, getFrameworkResource } from "../utils/codeTemplates";
+import { createDefaultFiles } from "../utils/codeTemplates";
 
-export default function useCodeEditor() {
-  const [files, setFiles] = useState(defaultFiles);
+export default function useCodeEditor(framework = "css") {
+  const [files, setFiles] = useState(() => createDefaultFiles(framework));
   const [activeFile, setActiveFile] = useState("index.html");
-  const [framework, setFramework] = useState("css");
   const [device, setDevice] = useState("desktop");
 
   const updateFile = (name, value) => {
@@ -28,7 +27,10 @@ export default function useCodeEditor() {
   };
 
   const deleteFile = (name) => {
-    if (Object.keys(files).length <= 1) return;
+    if (!files[name] || Object.keys(files).length <= 1) return;
+
+    const names = Object.keys(files);
+    const nextActive = names.find((file) => file !== name);
 
     setFiles((current) => {
       const updated = { ...current };
@@ -37,59 +39,51 @@ export default function useCodeEditor() {
     });
 
     if (activeFile === name) {
-      setActiveFile(Object.keys(files).find((file) => file !== name));
+      setActiveFile(nextActive);
     }
   };
 
   const resetFiles = () => {
-    setFiles(defaultFiles);
+    setFiles(createDefaultFiles(framework));
     setActiveFile("index.html");
   };
 
   const previewDocument = useMemo(() => {
-    const html = files["index.html"] || "";
+    let html = files["index.html"] || "";
     const css = files["style.css"] || "";
     const js = files["script.js"] || "";
-    const resource = getFrameworkResource(framework);
 
-    const cssLink = resource.css
-      ? `<link rel="stylesheet" href="${resource.css}">`
+    const cssTag = framework === "css"
+      ? ""
+      : '<script src="https://cdn.tailwindcss.com"></script>';
+
+    const styleTag = css
+      ? `<style>${css.replace(/<\/style/gi, "<\\/style")}</style>`
       : "";
 
-    const tailwindScript = resource.script
-      ? `<script src="${resource.script}"></script>`
+    const scriptTag = js
+      ? `<script>${js.replace(/<\/script/gi, "<\\/script")}</script>`
       : "";
 
-    const styleTag = `<style>${css.replace(/<\/style/gi, "<\\/style")}</style>`;
-
-    const scriptTag = `<script>${js.replace(/<\/script/gi, "<\\/script")}</script>`;
-
-    let document = html;
-
-    if (document.includes("</head>")) {
-      document = document.replace(
-        "</head>",
-        `${cssLink}${styleTag}${tailwindScript}</head>`
-      );
+    if (html.includes("</head>")) {
+      html = html.replace("</head>", `${cssTag}${styleTag}</head>`);
     } else {
-      document = `${cssLink}${styleTag}${tailwindScript}${document}`;
+      html = `${cssTag}${styleTag}${html}`;
     }
 
-    if (document.includes("</body>")) {
-      document = document.replace("</body>", `${scriptTag}</body>`);
+    if (html.includes("</body>")) {
+      html = html.replace("</body>", `${scriptTag}</body>`);
     } else {
-      document += scriptTag;
+      html += scriptTag;
     }
 
-    return document;
+    return html;
   }, [files, framework]);
 
   return {
     files,
     activeFile,
     setActiveFile,
-    framework,
-    setFramework,
     device,
     setDevice,
     updateFile,

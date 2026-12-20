@@ -1,22 +1,26 @@
 
 import { useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useParams } from "react-router-dom";
 import { ArrowLeft } from "lucide-react";
 import useCodeEditor from "../hooks/useCodeEditor";
 import useCodeProjects from "../hooks/useCodeProjects";
 import CodeEditor from "../components/CodeEditor";
 import LivePreview from "../components/LivePreview";
 import CodeConsole from "../components/CodeConsole";
-import FrameworkSelector from "../components/FrameworkSelector";
 import DevicePreview from "../components/DevicePreview";
 import EditorToolbar from "../components/EditorToolbar";
 import { downloadProject } from "../utils/downloadProject";
 
 export default function Editor() {
-  const editor = useCodeEditor();
+  const { framework: routeFramework } = useParams();
+  const framework = routeFramework === "tailwind" ? "tailwind" : "css";
+
+  const editor = useCodeEditor(framework);
   const { saveProject } = useCodeProjects();
 
-  const [projectName, setProjectName] = useState("Лоиҳаи ман");
+  const [projectName, setProjectName] = useState(
+    framework === "tailwind" ? "Лоиҳаи Tailwind" : "Лоиҳаи CSS"
+  );
   const [messages, setMessages] = useState([]);
 
   const save = async () => {
@@ -24,36 +28,18 @@ export default function Editor() {
       await saveProject({
         name: projectName,
         type: "html",
-        framework: editor.framework,
+        framework,
         files: editor.files
       });
 
       setMessages((current) => [
         ...current,
-        "Лоиҳа бомуваффақият сабт карда шуд."
+        "Лоиҳа бомуваффақият сабт шуд."
       ]);
     } catch (error) {
       setMessages((current) => [
         ...current,
-        error.message || "Ҳангоми сабти лоиҳа хато рух дод."
-      ]);
-    }
-  };
-
-  const download = () => {
-    downloadProject(editor.files, projectName);
-  };
-
-  const reset = () => {
-    const confirmed = window.confirm(
-      "Оё мехоҳед файлҳои лоиҳаро ба ҳолати аввал баргардонед?"
-    );
-
-    if (confirmed) {
-      editor.resetFiles();
-      setMessages((current) => [
-        ...current,
-        "Файлҳо ба ҳолати аввал баргардонида шуданд."
+        error.message || "Хатои сабти лоиҳа."
       ]);
     }
   };
@@ -67,9 +53,15 @@ export default function Editor() {
 
       <div className="cs-page-title">
         <div>
-          <h1>HTML / CSS / JavaScript Editor</h1>
+          <h1>
+            {framework === "tailwind"
+              ? "Tailwind CSS Editor"
+              : "HTML / CSS / JavaScript Editor"}
+          </h1>
           <p>
-            Код нависед ва натиҷаи онро дар вақти воқеӣ бинед.
+            {framework === "tailwind"
+              ? "Лоиҳаҳои худро бо Tailwind CSS созед."
+              : "Бо HTML, CSS ва JavaScript код нависед."}
           </p>
         </div>
       </div>
@@ -78,16 +70,11 @@ export default function Editor() {
         projectName={projectName}
         setProjectName={setProjectName}
         onSave={save}
-        onDownload={download}
-        onReset={reset}
+        onDownload={() => downloadProject(editor.files, projectName)}
+        onReset={editor.resetFiles}
       />
 
       <div className="cs-editor-controls">
-        <FrameworkSelector
-          value={editor.framework}
-          onChange={editor.setFramework}
-        />
-
         <DevicePreview
           value={editor.device}
           onChange={editor.setDevice}
@@ -95,19 +82,11 @@ export default function Editor() {
       </div>
 
       <div className="cs-workspace">
-        <CodeEditor
-          files={editor.files}
-          activeFile={editor.activeFile}
-          setActiveFile={editor.setActiveFile}
-          updateFile={editor.updateFile}
-          addFile={editor.addFile}
-          deleteFile={editor.deleteFile}
-        />
+        <CodeEditor {...editor} />
 
         <LivePreview
           document={editor.previewDocument}
           device={editor.device}
-          framework={editor.framework}
         />
       </div>
 

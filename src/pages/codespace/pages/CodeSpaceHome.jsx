@@ -1,15 +1,27 @@
 
 import { Link } from "react-router-dom";
 import {
-  Code2, Atom, BookOpen, FolderKanban, ArrowRight, Terminal
+  Code2,
+  Atom,
+  BookOpen,
+  FolderKanban,
+  ArrowRight,
+  Wind,
+  Palette
 } from "lucide-react";
 
 const sections = [
   {
     title: "HTML / CSS / JavaScript",
-    description: "Код нависед ва натиҷаро фавран бинед.",
-    path: "/codespace/editor",
+    description: "Бо HTML, CSS ва JavaScript вебсайт созед.",
+    path: "/codespace/editor/css",
     Icon: Code2
+  },
+  {
+    title: "Tailwind CSS Editor",
+    description: "Лоиҳаҳои худро бо Tailwind CSS созед.",
+    path: "/codespace/editor/tailwind",
+    Icon: Wind
   },
   {
     title: "React Editor",
@@ -34,8 +46,6 @@ const sections = [
 export default function CodeSpaceHome() {
   return (
     <main className="cs-page">
-
-
       <section className="cs-section">
         <div className="cs-section-heading">
           <div>
@@ -46,11 +56,23 @@ export default function CodeSpaceHome() {
 
         <div className="cs-feature-grid">
           {sections.map(({ title, description, path, Icon }) => (
-            <Link to={path} className="cs-feature-card" key={path}>
-              <div className="cs-feature-icon"><Icon size={23} /></div>
+            <Link
+              to={path}
+              className="cs-feature-card"
+              key={path}
+            >
+              <div className="cs-feature-icon">
+                <Icon size={23} />
+              </div>
+
               <h3>{title}</h3>
+
               <p>{description}</p>
-              <span>Кушодан <ArrowRight size={15} /></span>
+
+              <span>
+                Кушодан
+                <ArrowRight size={15} />
+              </span>
             </Link>
           ))}
         </div>

@@ -11,10 +11,7 @@ export default function CodeEditor({
 }) {
   const handleAddFile = () => {
     const name = window.prompt("Номи файлро ворид кунед:");
-
-    if (name) {
-      addFile(name.trim());
-    }
+    if (name) addFile(name.trim());
   };
 
   return (
@@ -43,15 +40,13 @@ export default function CodeEditor({
               {name}
             </button>
 
-            {name !== "index.html" && (
-              <button
-                className="cs-icon-button"
-                onClick={() => deleteFile(name)}
-                title="Нест кардан"
-              >
-                <Trash2 size={14} />
-              </button>
-            )}
+            <button
+              className="cs-icon-button"
+              onClick={() => deleteFile(name)}
+              title="Нест кардан"
+            >
+              <Trash2 size={14} />
+            </button>
           </div>
         ))}
       </div>

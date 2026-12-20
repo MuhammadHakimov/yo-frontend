@@ -89,32 +89,32 @@
     "finalTitle": "From one Frontend section to a complete programming ecosystem",
     "finalDescription": "Ё-Барномасоз started with Ё-Frontend, but its ultimate goal is to create a platform where learners can study multiple programming directions in one place and develop their skills through practice."
   },
-  
-"channels": {
-  "title": "Learning Channels",
-  "description": "Useful channels for learning Frontend across different platforms.",
-  "technology": "Technology",
-  "loading": "Loading channels...",
-  "notFound": "Channel not found",
-  "emptyDescription": "No channels are currently available for this technology and platform.",
-  "viewChannel": "Open channel",
-  "open": "Open channel",
-  "filters": {
-    "all": "All platforms",
-    "technology": "Technology"
+
+  "channels": {
+    "title": "Learning Channels",
+    "description": "Useful channels for learning Frontend across different platforms.",
+    "technology": "Technology",
+    "loading": "Loading channels...",
+    "notFound": "Channel not found",
+    "emptyDescription": "No channels are currently available for this technology and platform.",
+    "viewChannel": "Open channel",
+    "open": "Open channel",
+    "filters": {
+      "all": "All platforms",
+      "technology": "Technology"
+    },
+    "empty": {
+      "title": "No channels found",
+      "description": "No channels are currently available for this technology and platform."
+    },
+    "platforms": {
+      "allChannels": "All channels",
+      "youtube": "YouTube",
+      "telegram": "Telegram",
+      "instagram": "Instagram",
+      "facebook": "Facebook"
+    }
   },
-  "empty": {
-    "title": "No channels found",
-    "description": "No channels are currently available for this technology and platform."
-  },
-  "platforms": {
-    "allChannels": "All channels",
-    "youtube": "YouTube",
-    "telegram": "Telegram",
-    "instagram": "Instagram",
-    "facebook": "Facebook"
-  }
-},
 
   "figmaDesigns": {
     "title": "Figma Designs",
@@ -533,87 +533,87 @@
     "yourAnswer": "Your answer:",
     "correctAnswer": "Correct answer:"
   },
-"features": {
-  "academy": {
-    "badge": "New opportunity",
-    "title": "From Learning to Certification",
-    "description": "After studying Frontend on the Ё-Frontend platform, you can test your knowledge at our partner academy and try to earn a certificate.",
-    "name": "Rushd Academy",
-    "subtitle": "Frontend knowledge assessment",
-    "steps": {
-      "complete": "Complete the Frontend learning program on the platform",
-      "finalTest": "Take the final test at the academy",
-      "results": "Consider the test results and overall scores"
+  "features": {
+    "academy": {
+      "badge": "New opportunity",
+      "title": "From Learning to Certification",
+      "description": "After studying Frontend on the Ё-Frontend platform, you can test your knowledge at our partner academy and try to earn a certificate.",
+      "name": "Rushd Academy",
+      "subtitle": "Frontend knowledge assessment",
+      "steps": {
+        "complete": "Complete the Frontend learning program on the platform",
+        "finalTest": "Take the final test at the academy",
+        "results": "Consider the test results and overall scores"
+      }
+    },
+    "certificate": {
+      "title": "Certificate Based on Results",
+      "description": "The final test result and the total points earned by a student on the platform may be used as one of the assessment criteria. The final decision about issuing a certificate depends on the academy's requirements."
+    },
+    "opportunities": {
+      "label": "Features",
+      "title": "Everything a Programmer Needs to Grow",
+      "description": "From the beginner level to building real-world projects, all the tools are gathered in one platform."
+    },
+    "cards": {
+      "lessons": {
+        "title": "Interactive Lessons",
+        "description": "Learn HTML, CSS, JavaScript, Tailwind, and React through short and easy-to-understand lessons."
+      },
+      "tasks": {
+        "title": "Practical Tasks",
+        "description": "Test your knowledge with real-world tasks and study example solutions."
+      },
+      "smartLearning": {
+        "title": "Smart Learning",
+        "description": "Identify difficult topics and create a plan to improve your knowledge."
+      },
+      "xp": {
+        "title": "XP and Levels",
+        "description": "Earn XP by completing tests and tasks, and progress from Beginner to Senior."
+      },
+      "gamification": {
+        "title": "Gamified Learning",
+        "description": "Make learning more engaging with points, levels, badges, and achievements."
+      },
+      "community": {
+        "title": "Programmer Community",
+        "description": "Share experience with other learners and programmers."
+      },
+      "profile": {
+        "title": "Personal Profile",
+        "description": "View your XP, level, test results, and learning progress on one page."
+      },
+      "ai": {
+        "title": "AI Assistant",
+        "description": "Ask questions, understand mistakes, and get recommendations for learning."
+      }
+    },
+    "benefits": {
+      "stepByStep": "Step-by-step lessons",
+      "levelTests": "Level assessment tests",
+      "practicalTasks": "30+ practical tasks",
+      "xpSystem": "XP and level system",
+      "profile": "Personal profile",
+      "anytime": "Learn anytime"
+    },
+    "why": {
+      "label": "Why Ё-Frontend?",
+      "title": "Learning with a Plan, Results, and Progress",
+      "description": "The platform is designed to help users do more than just read information. They can apply what they learn in practice and track their results."
+    },
+    "levels": {
+      "title": "Level System",
+      "subtitle": "From Beginner to Senior",
+      "note": "Every task, test, and lesson brings you closer to the next level."
+    },
+    "final": {
+      "title": "Take Your First Step Today",
+      "description": "Make programming a daily habit and move forward a little more every day.",
+      "button": "Register"
     }
   },
-  "certificate": {
-    "title": "Certificate Based on Results",
-    "description": "The final test result and the total points earned by a student on the platform may be used as one of the assessment criteria. The final decision about issuing a certificate depends on the academy's requirements."
-  },
-  "opportunities": {
-    "label": "Features",
-    "title": "Everything a Programmer Needs to Grow",
-    "description": "From the beginner level to building real-world projects, all the tools are gathered in one platform."
-  },
-  "cards": {
-    "lessons": {
-      "title": "Interactive Lessons",
-      "description": "Learn HTML, CSS, JavaScript, Tailwind, and React through short and easy-to-understand lessons."
-    },
-    "tasks": {
-      "title": "Practical Tasks",
-      "description": "Test your knowledge with real-world tasks and study example solutions."
-    },
-    "smartLearning": {
-      "title": "Smart Learning",
-      "description": "Identify difficult topics and create a plan to improve your knowledge."
-    },
-    "xp": {
-      "title": "XP and Levels",
-      "description": "Earn XP by completing tests and tasks, and progress from Beginner to Senior."
-    },
-    "gamification": {
-      "title": "Gamified Learning",
-      "description": "Make learning more engaging with points, levels, badges, and achievements."
-    },
-    "community": {
-      "title": "Programmer Community",
-      "description": "Share experience with other learners and programmers."
-    },
-    "profile": {
-      "title": "Personal Profile",
-      "description": "View your XP, level, test results, and learning progress on one page."
-    },
-    "ai": {
-      "title": "AI Assistant",
-      "description": "Ask questions, understand mistakes, and get recommendations for learning."
-    }
-  },
-  "benefits": {
-    "stepByStep": "Step-by-step lessons",
-    "levelTests": "Level assessment tests",
-    "practicalTasks": "30+ practical tasks",
-    "xpSystem": "XP and level system",
-    "profile": "Personal profile",
-    "anytime": "Learn anytime"
-  },
-  "why": {
-    "label": "Why Ё-Frontend?",
-    "title": "Learning with a Plan, Results, and Progress",
-    "description": "The platform is designed to help users do more than just read information. They can apply what they learn in practice and track their results."
-  },
-  "levels": {
-    "title": "Level System",
-    "subtitle": "From Beginner to Senior",
-    "note": "Every task, test, and lesson brings you closer to the next level."
-  },
-  "final": {
-    "title": "Take Your First Step Today",
-    "description": "Make programming a daily habit and move forward a little more every day.",
-    "button": "Register"
-  }
-},
-"architecture": {
+  "architecture": {
     "hero": {
       "badge": "Platform Architecture",
       "title": "Complete Structure of",
@@ -696,7 +696,7 @@
       "bot": "Bot assistant"
     }
   },
-   "aboutPlatform": {
+  "aboutPlatform": {
     "hero": {
       "badge": "About the Platform",
       "subtitle": "An educational platform for programming and modern technologies",
@@ -858,28 +858,28 @@
     "rights": "All rights reserved."
   },
   "lessons": {
-  "title": "Lessons",
-  "loading": "Loading lessons...",
-  "loadError": "Error while loading lessons. Please try again.",
-  "reactHooks": "React Hooks",
-  "technology": "Technology",
-  "lessons": "Lessons",
-  "lessonCount": "{{count}} lessons",
-  "topicCount": "{{count}} topics",
-  "noLessonsForTechnology": "No lessons are available for this technology yet.",
-  "notReady": "Lessons are not available yet",
-  "noLessonData": "There is no lesson data for this technology.",
-  "topics": "Lesson topics",
-  "topicNumber": "Topic {{number}}",
-  "information": "Information",
-  "explanation": "Explanation",
-  "example": "Example",
-  "practice": "Practice",
-  "watchVideo": "Watch video lesson",
-  "previous": "Previous",
-  "next": "Next",
-  "homework": "Homework"
-},
+    "title": "Lessons",
+    "loading": "Loading lessons...",
+    "loadError": "Error while loading lessons. Please try again.",
+    "reactHooks": "React Hooks",
+    "technology": "Technology",
+    "lessons": "Lessons",
+    "lessonCount": "{{count}} lessons",
+    "topicCount": "{{count}} topics",
+    "noLessonsForTechnology": "No lessons are available for this technology yet.",
+    "notReady": "Lessons are not available yet",
+    "noLessonData": "There is no lesson data for this technology.",
+    "topics": "Lesson topics",
+    "topicNumber": "Topic {{number}}",
+    "information": "Information",
+    "explanation": "Explanation",
+    "example": "Example",
+    "practice": "Practice",
+    "watchVideo": "Watch video lesson",
+    "previous": "Previous",
+    "next": "Next",
+    "homework": "Homework"
+  },
   "library": {
     "title": "Digital Library",
     "description": "Educational books for learning programming and modern technologies.",
@@ -905,8 +905,9 @@
     "free": "Free",
     "noResults": "No books found.",
     "filter": "Filter by technology",
-    "availableBooks": "Available books"
+    "availableBooks": "Available books",
+    "header.library": "Library",
+    "library.count": "Number of books: {{count}}",
+    "library.empty": "There are no books in the library yet."
   }
-
-
 }

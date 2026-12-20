@@ -67,7 +67,7 @@ function App() {
 
         <Route element={<ProtectedRoute />}>
           <Route path="/codespace" element={<CodeSpaceHome />} />
-          <Route path="/codespace/editor" element={<Editor />} />
+          <Route path="/codespace/editor/:framework" element={<Editor />} />
           <Route path="/codespace/react" element={<ReactEditor />} />
           <Route path="/codespace/tasks" element={<CodeTasks />} />
           <Route path="/codespace/tasks/:id" element={<CodeTaskDetails />} />
