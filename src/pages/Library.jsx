@@ -5,6 +5,7 @@ import { Search, BookOpen, FileText } from "lucide-react";
 import { API_URL } from "../config/api";
 
 const technologies = [
+  { id: "python", name: "Python" },
   { id: "html", name: "HTML" },
   { id: "css", name: "CSS" },
   { id: "tailwind", name: "Tailwind CSS" },
@@ -16,7 +17,7 @@ function Library() {
   const { t, i18n } = useTranslation();
 
   const [books, setBooks] = useState([]);
-  const [activeTechnology, setActiveTechnology] = useState("html");
+  const [activeTechnology, setActiveTechnology] = useState("python");
   const [search, setSearch] = useState("");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
@@ -48,8 +49,9 @@ function Library() {
 
         const data = await response.json();
 
-        setBooks(data.books || []);
-      } catch {
+        setBooks(Array.isArray(data.books) ? data.books : []);
+      } catch (error) {
+        console.error("Library fetch error:", error);
         setError(t("library.loadError"));
         setBooks([]);
       } finally {
@@ -63,9 +65,13 @@ function Library() {
   }, [activeTechnology, search, t]);
 
   const getLocalizedText = (value) => {
-    if (typeof value === "string") return value;
+    if (typeof value === "string") {
+      return value;
+    }
 
-    if (!value) return "";
+    if (!value || typeof value !== "object") {
+      return "";
+    }
 
     return (
       value[currentLanguage] ||
@@ -99,6 +105,7 @@ function Library() {
         {technologies.map((tech) => (
           <button
             key={tech.id}
+            type="button"
             onClick={() => setActiveTechnology(tech.id)}
             className={`px-5 py-3 rounded-xl font-semibold transition ${
               activeTechnology === tech.id
@@ -128,9 +135,11 @@ function Library() {
 
       <div className="flex items-center justify-between mb-5">
         <h2 className="font-bold text-xl text-gray-800">
-          {technologies.find(
-            (tech) => tech.id === activeTechnology
-          )?.name}
+          {
+            technologies.find(
+              (tech) => tech.id === activeTechnology
+            )?.name
+          }
         </h2>
 
         <span className="text-sm text-gray-500">
@@ -183,7 +192,8 @@ function Library() {
                 </p>
 
                 <p className="text-sm text-gray-600 mb-4">
-                  {t("library.author")}: {book.author || t("library.original")}
+                  {t("library.author")}:{" "}
+                  {book.author || t("library.original")}
                 </p>
 
                 <a
