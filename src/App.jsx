@@ -49,6 +49,16 @@ import FactDetails from "./pages/FrontHistory/FactDetails";
 import Architectures from "./pages/FrontHistory/Architectures";
 import Guide from "./pages/Guide";
 import Library from "./pages/Library";
+
+import CodeSpaceHome from "./pages/codespace/pages/CodeSpaceHome";
+import Editor from "./pages/codespace/pages/Editor";
+import ReactEditor from "./pages/codespace/pages/ReactEditor";
+import CodeTasks from "./pages/codespace/pages/Tasks";
+import CodeTaskDetails from "./pages/codespace/pages/TaskDetails";
+import MyProjects from "./pages/codespace/pages/MyProjects";
+import ProjectDetails from "./pages/codespace/pages/ProjectDetails";
+
+import "./pages/codespace/styles/codespace.css";
 function App() {
   return (
     <Routes>
@@ -56,6 +66,13 @@ function App() {
         <Route path="/" element={<Home />} />
 
         <Route element={<ProtectedRoute />}>
+          <Route path="/codespace" element={<CodeSpaceHome />} />
+          <Route path="/codespace/editor" element={<Editor />} />
+          <Route path="/codespace/react" element={<ReactEditor />} />
+          <Route path="/codespace/tasks" element={<CodeTasks />} />
+          <Route path="/codespace/tasks/:id" element={<CodeTaskDetails />} />
+          <Route path="/codespace/projects" element={<MyProjects />} />
+          <Route path="/codespace/projects/:id" element={<ProjectDetails />} />
           <Route path="/library" element={<Library />} />
           <Route path="/tests" element={<Tests />} />
           <Route path="/profile" element={<Profile />} />
