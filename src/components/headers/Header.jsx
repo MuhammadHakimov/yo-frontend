@@ -61,6 +61,7 @@ function Header() {
   const moreLinks = [
     { key: "figma", path: "/figma" },
     { key: "channels", path: "/channels" },
+    { key: "library", path: "/library" },
     { key: "history", path: "/history" },
     { key: "possibilities", path: "/posibles" },
     { key: "architecture", path: "/architecture" },

@@ -47,8 +47,8 @@ import HistoryLayout from "./Layouts/HistoryLayout";
 import Facts from "./pages/FrontHistory/Facts";
 import FactDetails from "./pages/FrontHistory/FactDetails";
 import Architectures from "./pages/FrontHistory/Architectures";
-import Guide from './pages/Guide';
-
+import Guide from "./pages/Guide";
+import Library from "./pages/Library";
 function App() {
   return (
     <Routes>
@@ -56,6 +56,7 @@ function App() {
         <Route path="/" element={<Home />} />
 
         <Route element={<ProtectedRoute />}>
+          <Route path="/library" element={<Library />} />
           <Route path="/tests" element={<Tests />} />
           <Route path="/profile" element={<Profile />} />
           <Route path="/tasks" element={<Tasks />} />

@@ -881,6 +881,33 @@
   "previous": "Гузашта",
   "next": "Баъдӣ",
   "homework": "Вазифаи хонагӣ"
-}
+},
+  "library": {
+    "title": "Китобхонаи электронӣ",
+    "description": "Китобҳои омӯзишӣ барои азхуд кардани барномасозӣ ва технологияҳои муосир.",
+    "search": "Ҷустуҷӯи китоб...",
+    "all": "Ҳама",
+    "html": "HTML",
+    "css": "CSS",
+    "tailwind": "Tailwind CSS",
+    "javascript": "JavaScript",
+    "react": "React",
+    "python": "Python",
+    "backend": "Backend",
+    "frontend": "Frontend",
+    "books": "Китобҳо",
+    "noBooks": "Дар ин бахш ҳоло китоб мавҷуд нест.",
+    "loading": "Китобҳо бор шуда истодаанд...",
+    "loadError": "Ҳангоми бор кардани китобҳо хато рӯй дод.",
+    "author": "Муаллиф",
+    "openBook": "Кушодани китоб",
+    "download": "Боргирии китоб",
+    "read": "Хондани китоб",
+    "pages": "саҳифа",
+    "free": "Ройгон",
+    "noResults": "Китоб ёфт нашуд.",
+    "filter": "Филтр аз рӯйи технология",
+    "availableBooks": "Китобҳои дастрас"
+  }
 
 }

@@ -879,5 +879,34 @@
   "previous": "Previous",
   "next": "Next",
   "homework": "Homework"
-}
+},
+  "library": {
+    "title": "Digital Library",
+    "description": "Educational books for learning programming and modern technologies.",
+    "search": "Search for a book...",
+    "all": "All",
+    "html": "HTML",
+    "css": "CSS",
+    "tailwind": "Tailwind CSS",
+    "javascript": "JavaScript",
+    "react": "React",
+    "python": "Python",
+    "backend": "Backend",
+    "frontend": "Frontend",
+    "books": "Books",
+    "noBooks": "There are no books in this section yet.",
+    "loading": "Loading books...",
+    "loadError": "An error occurred while loading books.",
+    "author": "Author",
+    "openBook": "Open book",
+    "download": "Download book",
+    "read": "Read book",
+    "pages": "pages",
+    "free": "Free",
+    "noResults": "No books found.",
+    "filter": "Filter by technology",
+    "availableBooks": "Available books"
+  }
+
+
 }
