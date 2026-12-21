@@ -13,34 +13,47 @@ import { downloadProject } from "../utils/downloadProject";
 
 export default function Editor() {
   const { framework: routeFramework } = useParams();
-  const framework = routeFramework === "tailwind" ? "tailwind" : "css";
+
+  const framework =
+    routeFramework === "tailwind" ? "tailwind" : "css";
 
   const editor = useCodeEditor(framework);
   const { saveProject } = useCodeProjects();
 
   const [projectName, setProjectName] = useState(
-    framework === "tailwind" ? "Лоиҳаи Tailwind" : "Лоиҳаи CSS"
+    framework === "tailwind"
+      ? "Лоиҳаи Tailwind"
+      : "Лоиҳаи CSS"
   );
+
   const [messages, setMessages] = useState([]);
+  const [saving, setSaving] = useState(false);
 
   const save = async () => {
+    if (saving) return;
+
+    setSaving(true);
+
     try {
       await saveProject({
-        name: projectName,
-        type: "html",
+        name: projectName.trim(),
+        description: "",
+        technology: "html",
         framework,
         files: editor.files
       });
 
       setMessages((current) => [
         ...current,
-        "Лоиҳа бомуваффақият сабт шуд."
+        "Лоиҳа бомуваффақият дар Backend сабт шуд."
       ]);
     } catch (error) {
       setMessages((current) => [
         ...current,
         error.message || "Хатои сабти лоиҳа."
       ]);
+    } finally {
+      setSaving(false);
     }
   };
 
@@ -58,6 +71,7 @@ export default function Editor() {
               ? "Tailwind CSS Editor"
               : "HTML / CSS / JavaScript Editor"}
           </h1>
+
           <p>
             {framework === "tailwind"
               ? "Лоиҳаҳои худро бо Tailwind CSS созед."
@@ -70,9 +84,17 @@ export default function Editor() {
         projectName={projectName}
         setProjectName={setProjectName}
         onSave={save}
-        onDownload={() => downloadProject(editor.files, projectName)}
+        onDownload={() =>
+          downloadProject(editor.files, projectName)
+        }
         onReset={editor.resetFiles}
       />
+
+      {saving && (
+        <p className="cs-status-message">
+          Лоиҳа сабт шуда истодааст...
+        </p>
+      )}
 
       <div className="cs-editor-controls">
         <DevicePreview

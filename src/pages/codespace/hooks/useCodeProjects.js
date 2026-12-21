@@ -1,22 +1,9 @@
+
 import { useCallback, useEffect, useState } from "react";
 import { codeSpaceApi } from "../services/codeSpaceApi";
 
-const STORAGE_KEY = "codespace_projects";
-
-const getLocalProjects = () => {
-  try {
-    const saved = localStorage.getItem(STORAGE_KEY);
-    const parsed = saved ? JSON.parse(saved) : [];
-
-    return Array.isArray(parsed) ? parsed : [];
-  } catch {
-    return [];
-  }
-};
-
 const getErrorMessage = (error) => {
   return (
-    error?.response?.data?.message ||
     error?.message ||
     "Пайвастшавӣ ба Backend ноком шуд."
   );
@@ -27,10 +14,6 @@ export default function useCodeProjects() {
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
 
-  const updateLocalStorage = (list) => {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
-  };
-
   const loadProjects = useCallback(async () => {
     setLoading(true);
     setError("");
@@ -38,21 +21,18 @@ export default function useCodeProjects() {
     try {
       const result = await codeSpaceApi.getProjects();
 
-      const list = Array.isArray(result)
-        ? result
-        : Array.isArray(result?.projects)
-          ? result.projects
-          : [];
+      if (!Array.isArray(result?.projects)) {
+        throw new Error(
+          "Формати маълумоти гирифташуда аз Backend нодуруст аст."
+        );
+      }
 
-      setProjects(list);
-      updateLocalStorage(list);
+      setProjects(result.projects);
+      return result.projects;
     } catch (err) {
-      const saved = getLocalProjects();
-
-      setProjects(saved);
-      setError(
-        `Backend дастрас нест: ${getErrorMessage(err)}`
-      );
+      setProjects([]);
+      setError(getErrorMessage(err));
+      return [];
     } finally {
       setLoading(false);
     }
@@ -63,17 +43,14 @@ export default function useCodeProjects() {
   }, [loadProjects]);
 
   const saveProject = async (project) => {
-    const isExistingProject =
-      project.id && !String(project.id).startsWith("local-");
-
-    const localProject = {
-      ...project,
-      id: project.id || `local-${Date.now()}`,
-      updated_at: new Date().toISOString(),
-    };
+    setError("");
 
     try {
       let result;
+
+      const isExistingProject =
+        project.id &&
+        !String(project.id).startsWith("local-");
 
       if (isExistingProject) {
         result = await codeSpaceApi.updateProject(
@@ -84,68 +61,33 @@ export default function useCodeProjects() {
         result = await codeSpaceApi.createProject(project);
       }
 
-      const savedProject =
-        result?.project ||
-        result?.data?.project ||
-        result;
-
-      if (!savedProject?.id) {
+      if (!result?.project?.id) {
         throw new Error(
-          "Backend лоиҳаро нигоҳ дошт, аммо ID-и онро барнагардонд."
+          "Backend маълумоти сабтшудаи лоиҳаро барнагардонд."
         );
       }
 
-      const finalProject = {
-        ...localProject,
-        ...savedProject,
-      };
+      await loadProjects();
 
-      setProjects((current) => {
-        const updated = [
-          finalProject,
-          ...current.filter(
-            (item) => String(item.id) !== String(finalProject.id)
-          ),
-        ];
-
-        updateLocalStorage(updated);
-        return updated;
-      });
-
-      setError("");
-      return finalProject;
+      return result.project;
     } catch (err) {
-      const message = getErrorMessage(err);
-
       setError(
-        `Лоиҳа ба Backend нигоҳ дошта нашуд. Нусхаи маҳаллӣ нигоҳ дошта шуд. Сабаб: ${message}`
+        `Лоиҳа ба Backend сабт нашуд: ${getErrorMessage(err)}`
       );
 
-      setProjects((current) => {
-        const updated = [
-          localProject,
-          ...current.filter(
-            (item) => String(item.id) !== String(localProject.id)
-          ),
-        ];
-
-        updateLocalStorage(updated);
-        return updated;
-      });
-
-      return localProject;
+      throw err;
     }
   };
 
   const deleteProject = async (id) => {
-    const isLocalProject = String(id).startsWith("local-");
+    setError("");
 
     try {
-      if (!isLocalProject) {
-        await codeSpaceApi.deleteProject(id);
-      }
+      await codeSpaceApi.deleteProject(id);
 
-      setError("");
+      await loadProjects();
+
+      return true;
     } catch (err) {
       setError(
         `Лоиҳа аз Backend нест карда нашуд: ${getErrorMessage(err)}`
@@ -153,17 +95,6 @@ export default function useCodeProjects() {
 
       return false;
     }
-
-    setProjects((current) => {
-      const updated = current.filter(
-        (item) => String(item.id) !== String(id)
-      );
-
-      updateLocalStorage(updated);
-      return updated;
-    });
-
-    return true;
   };
 
   return {
