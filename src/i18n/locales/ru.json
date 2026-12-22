@@ -937,5 +937,49 @@
     "header.library": "Библиотека",
     "library.count": "Количество книг: {{count}}",
     "library.empty": "В библиотеке пока нет книг."
+  },
+  
+"codespace": {
+  "editor": {
+    "title": "Файлы и редактор",
+    "addFile": "Новый файл",
+    "withoutHints": "Без подсказок",
+    "withHints": "С подсказками",
+    "deleteFile": "Удалить файл",
+    "emptyPlaceholder": "Напишите свой код с нуля...",
+    "hintsPlaceholder": "Введите свой код...",
+    "addFileTitle": "Добавить новый файл",
+    "fileNamePlaceholder": "Например: app.js",
+    "add": "Добавить",
+    "modeConfirmTitle": "Смена режима",
+    "modeConfirmMessage": "Текущий код будет заменён. Хотите продолжить?",
+    "deleteConfirmTitle": "Удаление файла",
+    "deleteConfirmMessage": "Вы действительно хотите удалить файл {{file}}?",
+    "duplicateTitle": "Файл уже существует",
+    "duplicateMessage": "Файл с таким именем уже существует. Выберите другое имя.",
+    "nameRequired": "Введите название проекта.",
+    "saved": "Проект сохранён на сервере.",
+    "saveError": "Ошибка сохранения проекта.",
+    "downloadReady": "Проект готов к скачиванию.",
+    "downloadError": "Ошибка скачивания проекта.",
+    "tailwindDescription": "Создавайте проекты с Tailwind CSS и просматривайте результат.",
+    "cssDescription": "Пишите код на HTML, CSS и JavaScript и просматривайте результат.",
+    "active": "Редактор активен",
+    "saving": "Сохранение проекта...",
+    "downloading": "Подготовка проекта...",
+    "resetTitle": "Перезапуск редактора",
+    "resetMessage": "Весь текущий код будет заменён начальными примерами. Продолжить?",
+    "resetConfirm": "Перезапустить"
+  },
+  "preview": {
+    "title": "Предпросмотр",
+    "refresh": "Обновить",
+    "open": "Открыть в новом окне"
+  },
+  "console": {
+    "title": "Консоль",
+    "clear": "Очистить",
+    "empty": "Сообщения JavaScript и консоли будут отображаться здесь."
   }
+}
 }

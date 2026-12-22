@@ -909,5 +909,50 @@
     "header.library": "Library",
     "library.count": "Number of books: {{count}}",
     "library.empty": "There are no books in the library yet."
+  },
+  
+"codespace": {
+  "editor": {
+    "title": "Files and Editor",
+    "addFile": "New File",
+    "withoutHints": "Without Hints",
+    "withHints": "With Hints",
+    "deleteFile": "Delete File",
+    "emptyPlaceholder": "Write your code from scratch...",
+    "hintsPlaceholder": "Write your code...",
+    "addFileTitle": "Add New File",
+    "fileNamePlaceholder": "For example: app.js",
+    "add": "Add",
+    "modeConfirmTitle": "Change Mode",
+    "modeConfirmMessage": "Your current code will be replaced. Do you want to continue?",
+    "deleteConfirmTitle": "Delete File",
+    "deleteConfirmMessage": "Do you want to delete the file {{file}}?",
+    "duplicateTitle": "File Already Exists",
+    "duplicateMessage": "A file with this name already exists. Choose another name.",
+    "nameRequired": "Enter the project name.",
+    "saved": "Project saved to the server.",
+    "saveError": "Error saving the project.",
+    "downloadReady": "The project is ready to download.",
+    "downloadError": "Error downloading the project.",
+    "tailwindDescription": "Build projects with Tailwind CSS and preview the result.",
+    "cssDescription": "Write HTML, CSS, and JavaScript code and preview the result.",
+    "active": "Editor is active",
+    "saving": "Saving project...",
+    "downloading": "Preparing project...",
+    "resetTitle": "Reset Editor",
+    "resetMessage": "All current code will be replaced with the starter examples. Do you want to continue?",
+    "resetConfirm": "Reset"
+  },
+  "preview": {
+    "title": "Preview",
+    "refresh": "Refresh",
+    "open": "Open in New Window"
+  },
+  "console": {
+    "title": "Console",
+    "clear": "Clear",
+    "empty": "JavaScript and console messages will appear here."
   }
+}
+
 }

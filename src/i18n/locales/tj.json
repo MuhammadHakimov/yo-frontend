@@ -911,5 +911,48 @@
     "header.library": "Китобхона",
     "library.count": "Шумораи китобҳо: {{count}}",
     "library.empty": "Дар китобхона ҳоло китобе мавҷуд нест."
+  },
+  "codespace": {
+    "editor": {
+      "title": "Файлҳо ва муҳаррир",
+      "addFile": "Файли нав",
+      "withoutHints": "Бе подсказка",
+      "withHints": "Бо подсказка",
+      "deleteFile": "Нест кардани файл",
+      "emptyPlaceholder": "Коди худро аз сифр нависед...",
+      "hintsPlaceholder": "Коди худро нависед...",
+      "addFileTitle": "Илова кардани файли нав",
+      "fileNamePlaceholder": "Масалан: app.js",
+      "add": "Илова кардан",
+      "modeConfirmTitle": "Иваз кардани режим",
+      "modeConfirmMessage": "Кодҳои ҳозира иваз мешаванд. Мехоҳед идома диҳед?",
+      "deleteConfirmTitle": "Нест кардани файл",
+      "deleteConfirmMessage": "Оё мехоҳед файли {{file}}-ро нест кунед?",
+      "duplicateTitle": "Файл аллакай вуҷуд дорад",
+      "duplicateMessage": "Файле бо ҳамин ном мавҷуд аст. Номи дигар интихоб кунед.",
+      "nameRequired": "Номи лоиҳаро ворид кунед.",
+      "saved": "Лоиҳа дар сервер сабт шуд.",
+      "saveError": "Хатои сабти лоиҳа.",
+      "downloadReady": "Лоиҳа барои зеркашӣ омода шуд.",
+      "downloadError": "Хатои зеркашии лоиҳа.",
+      "tailwindDescription": "Лоиҳаҳои худро бо Tailwind CSS созед ва натиҷаро бинед.",
+      "cssDescription": "Бо HTML, CSS ва JavaScript код нависед ва натиҷаро бинед.",
+      "active": "Муҳаррир фаъол аст",
+      "saving": "Лоиҳа сабт шуда истодааст...",
+      "downloading": "Лоиҳа омода шуда истодааст...",
+      "resetTitle": "Аз нав оғоз кардани муҳаррир",
+      "resetMessage": "Ҳамаи кодҳои ҳозира бо намунаҳои аввала иваз мешаванд. Идома медиҳед?",
+      "resetConfirm": "Аз нав оғоз кардан"
+    },
+    "preview": {
+      "title": "Пешнамоиш",
+      "refresh": "Навсозӣ",
+      "open": "Кушодан дар равзанаи нав"
+    },
+    "console": {
+      "title": "Консол",
+      "clear": "Тоза кардан",
+      "empty": "Паёмҳои JavaScript ва консол дар ин ҷо нишон дода мешаванд."
+    }
   }
 }
